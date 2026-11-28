@@ -91,3 +91,24 @@ Sources:
 2. Inspect 1860 image 139 and 1870 page 186/image 376 for John F. Isbell and Mary; transcribe the full households directly.
 3. Search the 1850 Russell County census for John Isbell and Mary Hurford to establish their earlier family and the parents' birthplaces.
 4. Locate the marriage record for Richard Whittle and Sarah Isbell, likely before the first reported child Edgar (1871), and compare ages, residences and parents.
+
+
+## 7. Russell County marriage-bond volume for Richard and Sarah located — 28 November 2026
+The Russell County marriage guide identifies **Marriage Bonds Volume 3 (1867–1875)** as containing an alphabetical groom index and the marriage bonds/certificates for that period. This is the likely first volume to check for **Richard Whittle × Sarah Isbell**, since their first reported child Edgar was born in 1871. The guide links directly to the FamilySearch volume; the image page begins at image 358:
+https://www.familysearch.org/ark:/61903/3:1:3QS7-8937-P813?cc=1804888&i=358&wc=QD3Q-4YG%3A1589735598
+
+The FamilySearch image page timed out during this session, so no index entry or marriage certificate has been transcribed. If no entry appears in Volume 3, check the end of Volume 2 (1854–1860) and the beginning of Volume 4 (1875–1878) for date/indexing variation, then search Sarah under Isbell and Whittle in the bride index where available.
+
+Source:
+- The Shy Genealogist, Russell County Marriages guide, lines identifying Volume 3 as 1867–1875: https://theshygenealogist.wordpress.com/russell-county-resources/russell-county-marriages/
+
+## 8. Sarah's birth family — new death-record and census evidence
+A WeRelate transcription of Sarah's Kentucky death record reports **Sarah E. Whittle, née Sarah E. Isbell**, born 28 November 1845 in Russell County and died 3 September 1912 in Russell County. It names her parents as **John F. Isbell** and **Mary Hurford** (also rendered Herriford in family compilations).
+
+The same page gives an 1860 Russell County household for John F. Isbell (47) and Mary (44), with Sarah E. Isbell age 14 and siblings G. T., Mary E., Nancy J., Emily N., William T., Eliza J., Roseline, Alvis H., Jacob B. and James C. It cites NARA M653-394, image 139. The 1870 Russell County household of John and Mary, NARA M593-497, page 186/image 376, no longer includes Sarah. These are derivative census transcriptions and still need image inspection.
+
+Sources:
+- WeRelate, Sarah Isbell: https://www.werelate.org/wiki/Person%3ASarah_Isbell_%281%29
+- WeRelate, John Isbell and Mary Herriford family: https://www.werelate.org/wiki/Family%3AJohn_Isbell_and_Mary_Herriford_%281%29
+
+This supports Sarah's identity and opens her maternal/paternal Isbell family for separate research, but it does not prove the Richard Whittle marriage or connect Stanton to Richard.
