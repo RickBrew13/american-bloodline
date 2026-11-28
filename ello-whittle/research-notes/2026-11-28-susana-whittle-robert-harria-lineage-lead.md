@@ -184,3 +184,18 @@ Source:
 - Miller County Museum, “W — Biographies of Miller County Persons,” section “The Whittle-Keeth Families”: https://www.millercountymuseum.org/bios/bio_w.html
 
 The Russell County Susana (age 24, born about 1826) is a different person from Susanna Kinser (born about 1800), even though both appear in Whittle family research. Do not merge them. The broader Edmonson County Whittle line may be related to other Kentucky Whittle families, but no direct connection to the Russell County household, Richard/Sarah, or Avery has been proved.
+
+
+## 15. Combined 1850 candidate couple: Robert Whittle (age 8) × Matilda F. Rexroat (age 2)
+The two separate 1850 Russell County households now produce a particularly testable hypothesis:
+- **Robert Whittle**, age 8 (born about 1842), appears in Susana Whittle's household 257 on page 257B.
+- **Matilda F. Rexroat**, age 2 (born about 1848), appears in George and Catherine Rexroat's household 361 on page 265B.
+- A 1936 Russell County marriage record states that **Harria Whittle**, age 47 (born about 1889), was the son of **Robert and Matilda Rexroat Whittle**.
+
+If the two 1850 children are the same Robert and Matilda named in Harria's 1936 record, they would have been about 28 and 22 in 1870, a plausible age for marriage, and Robert would have been about 47 when Harria was born. Both families lived in Russell County. This is a strong, specific hypothesis to test—not a proven identity.
+
+The 1850 census does not state relationships; the 1936 marriage record gives the parents' names but not their ages or birthplaces. There may have been other Robert Whittles and Matilda Rexroats in Kentucky. No marriage record linking these two people has yet been found.
+
+**Highest-priority next step:** Search the Russell County marriage indexes and original groom/bride indexes for Robert Whittle and Matilda Rexroat in volumes 3–8 (1867–1889), using the FamilySearch image routes listed in section 12. If a matching marriage is found, compare the ages, residences, parents, bondsman and officiant with the 1850 census and 1936 Harria marriage record.
+
+Do not add Robert and Matilda as a couple, or attach either 1850 child to Harria, until the marriage or another direct record establishes the identity.
