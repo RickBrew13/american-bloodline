@@ -133,3 +133,13 @@ https://ancestors.familysearch.org/en/MTCN-WZ2/joseph-austin-rexroat-1836-1886
 The marriage record confirms George and Catherine's marriage, but it does not name their children. The 1850 census places Matilda F. Rexroat, age 2, in their household; this makes her likely a daughter, but the relationship is not stated in the schedule. If she is the Matilda Rexroat Whittle named as Harria's mother in 1936, the path through George and Catherine is plausible but still needs a later census, marriage record to Robert Whittle, or Matilda's own death record.
 
 The older Adam Rexroat, age 79, in the 1850 household remains a possible father of George. Geneanet's compiled profile identifies George Washington Rexroat (1803–1886) as a son of Johann Adam Rexroat (about 1770–1859) and Sarah “Sally” McCord; the 1850 Adam's age and Pennsylvania birthplace are compatible, but no primary parent-child record has been found. Do not attach this generation as proven.
+
+
+## 11. Possible Rexroat sibling corroboration: Polly Rexroat's 1828 marriage
+The same Russell County Book 1 marriage transcription that records George Rexroat and Catherine Compton also lists **Willis Wilbourn × Polly Rexroat**, 14 February 1828, officiated by James Browder. A Geneanet compiled tree for the Rexroat family lists a daughter **Polly Rexroat** among the children of Johann Adam Rexroat and Sarah “Sally” McCord, the same couple it gives as George Washington Rexroat's parents.
+
+Source:
+- Rainwater Collection, Russell County Marriage Records, Book 1, ref. 2738: https://www.therainwatercollection.com/reference/ref2738.pdf
+- Geneanet, Rexroat family tree (compiled): https://gw.geneanet.org/mwaocdoc?lang=en&m=P&v=john
+
+If the Polly in the 1828 marriage record is the same Polly in the compiled sibling list, this supports the proposed Johann Adam/Sarah McCord family group. The marriage record itself does not state Polly's parents, and the Geneanet profile is not a primary source. Keep this as corroboration to investigate, not proof.
