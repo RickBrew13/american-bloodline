@@ -175,3 +175,12 @@ Possible connection to the 1850 household:
 - No Russell County Tucker–Whittle marriage was found in the 1840–1853 register transcription, and no marriage for this older Robert and Susana has been located.
 
 This is a useful possible bridge between the 1850 household and the broader Whittle family, but it is **not** proof that the older Robert was Susana's husband or the father of the children. Do not attach him to John Whittle of Casey County or to Avery's direct line without original records.
+
+
+## 14. Do not conflate this Susana with Susanna Kinser Whittle of Edmonson County
+A published Miller County Museum family history describes **Joseph and Susanna (Kinser) Whittle**, who lived in Edmonson County and moved to Miller County, Missouri about 1845. Susanna was born about 1800 and was the mother of children including Nancy (born about 1820), Lucinda (about 1824), John Levi (about 1825), Catherine (about 1828), Ann Eliza (about 1834) and Peter J. (about 1836). This woman is not the **Susana Whittle, age 24**, in Russell County's 1850 household 257.
+
+Source:
+- Miller County Museum, “W — Biographies of Miller County Persons,” section “The Whittle-Keeth Families”: https://www.millercountymuseum.org/bios/bio_w.html
+
+The Russell County Susana (age 24, born about 1826) is a different person from Susanna Kinser (born about 1800), even though both appear in Whittle family research. Do not merge them. The broader Edmonson County Whittle line may be related to other Kentucky Whittle families, but no direct connection to the Russell County household, Richard/Sarah, or Avery has been proved.
