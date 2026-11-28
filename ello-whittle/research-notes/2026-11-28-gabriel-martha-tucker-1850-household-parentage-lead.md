@@ -67,3 +67,22 @@ Sources:
 - FamilySearch, *United States, Census, 1840* collection with browse images: https://www.familysearch.org/en/search/collection/1786457
 
 The surname index is a finding aid only. The 1840 page image has not yet been read and no Gabriel Tucker identification is claimed.
+
+
+## 7. Tucker and Whittle households are adjacent in the 1850 enumeration — 28 November 2026
+The surname index confirms the precise page sequence:
+- Gabriel Tucker, age 50: page 257A, line 42.
+- Martha Tucker, age 45, and the younger Tucker children—including Eli, age 1—continue on page 257B, lines 1–7.
+- Orry Whittle, age 20: page 257B, line 17, living in the Andrew Miller household (family 254).
+- Susana Whittle, age 24, with Nancy 17, Ann 11, Robert 8 and Elizabeth 5 months: page 257B, lines 30–34 (family 257).
+
+Thus the Tucker household (family 252) and Susana Whittle's household (family 257) were only five household numbers apart in the same 1850 Russell County Second District enumeration. Orry Whittle was also in a nearby household. This is a useful neighborhood/family-cluster lead because a Tucker–Whittle marriage is possible, but the census does not state relationships and the partial Russell County marriage abstract searched so far does not show a Tucker–Whittle marriage.
+
+**Susana is not automatically identified as a daughter of Gabriel and Martha.** At age 24 she cannot be the biological mother of the 17-year-old Nancy in her household; she could be a stepmother, sister/guardian, or unrelated household head. No marriage or probate record yet connects her to the Tucker household. Orry may also be a separate Whittle relative or a boarder/laborer in the Miller household.
+
+Sources:
+- USGenWeb 1850 Russell County surname index, Whittle and Tucker entries: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/indx-w-z.txt and https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/indx-p-v.txt
+- USGenWeb 1850 page transcription: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0257a.txt
+- Partial Russell County marriage abstract: https://www.genealogytrails.com/ken/russell/russellco_marriages.html
+
+Next test: inspect the 1850 original image and search the complete 1826–1869 Russell County marriage abstracts and probate/guardian records for Susana/Susannah Tucker, Susana/Susannah Whittle, and the children in family 257. No connection has been added to the family tree.
