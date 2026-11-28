@@ -29,3 +29,13 @@ No inquiry has been sent and no fee paid. Contacting KDLA requires the user's ap
 
 ## Evidence status
 This is a promising original-record search route, not evidence of Stanton's parents. Do not attach Cordelia E. Tucker, Eli Tucker, Narcissus Popplewell, or any other proposed parents until the birth entry or independent primary records support the relationship.
+
+
+## Digital collection route confirmed — 28 November 2026
+Ancestry's collection **Kentucky, U.S., Birth Records, 1847–1911** explicitly covers Kentucky county birth records and says records may include the child's name, sex, race, date/place of birth, parents' names, parents' birthplaces and ages. Its original source is KDLA microfilm rolls **994027–994058**. This is the digital image collection to search for Stanton's 1893 birth entry; the public collection description is available here:
+https://www.ancestry.com/search/collections/1213
+
+The collection description confirms coverage and expected fields, but a record-level search for Stanton did not return a publicly readable result in this session. Access to Ancestry's name-level results/images may require a subscription or Ancestry Library Edition. KDLA's staff-search option remains available as an alternative, with user approval before contacting them.
+
+Source:
+- Ancestry, *Kentucky, U.S., Birth Records, 1847–1911*: https://www.ancestry.com/search/collections/1213
