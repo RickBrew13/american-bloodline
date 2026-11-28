@@ -51,3 +51,20 @@ Official sources:
 - NARA, 1940 Census dataset: https://www.archives.gov/developer/1940-census — describes the downloadable population schedules and ED maps/descriptions.
 
 No original page image was retrieved in this session; no transcription or parentage change is made.
+
+
+## 28 November 2026 — Official NARA 1940 ED descriptions narrowed the browse route
+The NARA 1940 Census metadata summary for Russell County gives the geographic descriptions for the four candidate EDs in Magisterial District 3:
+- **104-6:** Magisterial District 3, northwest of State Highway 80.
+- **104-7:** Magisterial District 3, southeast of State Highway 80 and northwest of the Jamestown–Pine Top Road route to the east county line via Holiness Church.
+- **104-8:** Magisterial District 3, southeast of the Jamestown–Eli Road to Dallo Road route via Holiness Church, and southwest of the Dallo–Jabez Road route to the south county line via Coffee Chapel; includes part of Jabez.
+- **104-9:** Magisterial District 3, southeast of the Pine Top–Eli Road and northeast of the Dallo–Jabez Road route to the south county line via Coffee Chapel; includes part of Jabez.
+
+The FamilySearch index record identifies Stanton's household as Magisterial District 3 but the accessible index excerpt does not provide a street address or exact ED. Therefore 104-6 through 104-9 remain the four candidate EDs; the correct one has not yet been narrowed to a single schedule.
+
+Official sources:
+- NARA 1940 Census AWS dataset and ED-description documentation: https://www.archives.gov/developer/1940-census
+- NARA 1940 Census research guide: https://www.archives.gov/research/census/1940/start-research
+- NARA 1940 Census online resources: https://www.archives.gov/research/census/online-resources
+
+NARA confirms that the 1940 census has no official name index; FamilySearch and Ancestry provide partner indexes, while the NARA population schedules are free to browse/download by ED. The exact original image still needs to be retrieved to verify the handwritten household names, including Imogene/Marie.
