@@ -54,3 +54,16 @@ Source for roll references: USGenWeb Census Project, Kentucky/Russell County inv
 - **Possible siblings:** Jackson, James, Nancy, Gabriel and Louisa Tucker, all unproven as Eli's siblings.
 - **Not established:** whether this Eli is the same Eli in the Tucker family group; whether Gabriel/Martha are his parents; whether any of these Tucker relatives connect to Stanton Bell Whittle.
 - No parentage or sibling relationships were added to the published family tree.
+
+
+## 4. 1840 Russell County census index narrows the earlier Tucker search — 28 November 2026
+A surname index to the 1840 Russell County census places **Tucker on stamped page 33** and **Whittle on stamped page 40**. The 1840 census itself records only household heads by name, with age/sex counts for other household members; it cannot name the children, but it can test whether the older Gabriel Tucker was already a Russell County household head before the 1850 household.
+
+The 1840 census is NARA microfilm **M704, roll 123**, which includes Rockcastle, Russell, Scott and Shelby counties. The original page 33 should be checked for the Tucker head(s), then compared to the 1850 Gabriel Tucker household. The same index page 40 should be checked for the earlier Whittle households as a separate branch lead.
+
+Sources:
+- S-K Publications, *1840 Census Index, Russell County, Kentucky* (Tucker p. 33; Whittle p. 40): https://www.skcensus.com/1840-census-index-russell-county-kentucky/
+- NARA, 1840 census microfilm catalog, M704 roll 123: https://www.archives.gov/research/census/microfilm-catalog/1790-1890/part-02
+- FamilySearch, *United States, Census, 1840* collection with browse images: https://www.familysearch.org/en/search/collection/1786457
+
+The surname index is a finding aid only. The 1840 page image has not yet been read and no Gabriel Tucker identification is claimed.
