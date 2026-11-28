@@ -38,3 +38,19 @@ A FamilySearch account, Ancestry access, or a library with the original T1047/T6
 
 ## New vital-record route (28 November 2026)
 A newly located 1878 Russell County birth register (KDLA roll #994054) may identify Cordella's parents directly before the census work. See [28 Nov 2026 — Cordelia 1878 birth-register route](2026-11-28-cordelia-1878-birth-register-route.md).
+
+
+## Additional 1900 Russell County census transcription located — 28 November 2026
+A published county-wide transcription/index of the 1900 population schedule is catalogued as:
+
+**Irma Miller Shepherd, *Russell County, Kentucky: Twelfth Census of the United States, Schedule No. 1: 1900—Population* (420 pages; published by I. M. Shepherd, 1969; later catalogued as Genealogy Heaven, c.1999).**
+
+WeRelate's source catalogue identifies the Family History Library and FamilySearch Catalog as repositories; a separate library-book listing confirms the 420-page publication. This may be a much faster way to identify the exact households and census page references than scanning all 3,566 Soundex images. The catalogue result does not expose a digital copy or an online page-level index, and the book itself was not viewed.
+
+Sources:
+- WeRelate source catalogue: https://www.werelate.org/wiki/Source%3ARussell%2C_Kentucky%2C_United_States._Russell_County%2C_Kentucky
+- LDSGenealogy, Russell County census records, which lists the county transcription as a FamilySearch Library holding: https://ldsgenealogy.com/KY/Russell-County-Census-Records.htm
+- Bibliographic listing for Irma Miller Shepherd's 420-page volume: https://mw.celebri.com/books/irma-miller-shepherd-twelfth-census-of-the-united-states-20344840
+- USGenWeb Census Project confirms original 1900 Russell County population schedule is NARA roll **T623-550**: https://www.us-census.org/states/kentucky/r-ky.htm
+
+**Next practical sequence:** first consult Shepherd's Russell County 1900 transcription (or request a lookup from a library holding it) for Eli Tucker, Cordelia/Cordella Tucker, Robert/R. S. “Bob” Whittle and Stanton Whittle; then use the cited household/page details to inspect the original T623-550 schedule image. The published transcription is a finding aid, not a replacement for the original schedule.
