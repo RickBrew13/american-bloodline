@@ -130,3 +130,22 @@ The WeRelate family compilation gives Thomas's parents as Godfrey Isbell and Han
 A local-history lead is June Baldwin Bork, *Wayne County, KY Pioneers: Biographical Sketches and Civil Court Records*, vol. 4, pages 140–144, reportedly covering Thomas Isbell and his children. A bibliographic entry is present in the Rainwater source catalogue. The book was not inspected in this pass; it may provide source references and context, but it remains a compiled history.
 
 **Connection boundary:** this Isbell ancestry is collateral to Avery unless Richard Whittle and Sarah Isbell are confirmed as the parents of Stanton. Keep it as a research lead only.
+
+
+## 10. Two William Whittle marriages fit the 1850 household chronology — 28 November 2026
+The partial Russell County marriage transcription from *Kentucky Ancestors* gives two William Whittle entries:
+- **19 February 1843:** William Whittle married **Dorcas Litrell**, page 40 of the abstract; minister listed as J. Bowlin, J.P.
+- **18 November 1846:** William Whittle married **Milly Stephens**, page 30 of the abstract; no officiant is supplied in this transcription.
+
+Source: Genealogy Trails, Russell County marriage certificates (partial transcription from *Kentucky Ancestors*, July 1965): https://www.genealogytrails.com/ken/russell/russellco_marriages.html
+
+These two entries could refer to one William Whittle who married twice, or to two men of the same name. The 1850 census household's William Whittle was 28 (born about 1822) and had three younger Whittle children:
+- Deby, 6 (born about 1844)
+- Richard, 4 (born about 1846)
+- James C., 1 (born about 1849)
+
+A possible chronology—**not proven**—is that Deby was born to Dorcas after the 1843 marriage, Dorcas died or the marriage ended, William married Milly in November 1846, and Richard and James were born to the second marriage. Richard's age 4 in September 1850 is compatible with a late-1846 birth after the 18 November marriage, though census ages are approximate. The 1850 household contains no adult woman, so the reason for her absence is unknown.
+
+The next step is to inspect the original 1843 and 1846 Russell County marriage bonds/returns in FamilySearch Marriage Book 1 (1826–1854), not rely on the partial abstract. Compare residences, ages, signatures, bondsmen, minister/return and any statement of prior marriage. The same original volume links were recorded earlier in this research note's William Whittle ancestry route.
+
+No wife or child relationship has been assigned from this proposed chronology.
