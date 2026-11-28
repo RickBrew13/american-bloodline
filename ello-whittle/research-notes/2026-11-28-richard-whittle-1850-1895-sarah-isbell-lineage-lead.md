@@ -112,3 +112,21 @@ Sources:
 - WeRelate, John Isbell and Mary Herriford family: https://www.werelate.org/wiki/Family%3AJohn_Isbell_and_Mary_Herriford_%281%29
 
 This supports Sarah's identity and opens her maternal/paternal Isbell family for separate research, but it does not prove the Richard Whittle marriage or connect Stanton to Richard.
+
+
+## 9. Sarah Isbell's possible earlier ancestry and a marriage-date conflict — 28 November 2026
+The WeRelate Isbell family compilation traces Sarah's father **John Francis Isbell (born 1813, Wayne County, Kentucky)** to **Thomas Isbell (about 1784–1862)** and **Leah Francis (born 5 October 1785, died before 17 February 1833)**. It lists John as their child and reports the couple's marriage on 4 December 1804 in Wayne County.
+
+A second transcription, Genealogy Trails' early Wayne County marriage list, instead gives **Thomas Isbel and Leah Frances, 30 June 1804**. The WeRelate page gives a more detailed bond abstract: surety Henry Francis, marriage by Rev. Elliott Jones, and an endorsement that John Francis Esq. was present and consented for his daughter Leah Francis. The two dates may reflect a transcription error or different bond/ceremony dates; no original bond or return has been inspected. **Do not choose one date yet.**
+
+Sources:
+- WeRelate, Thomas Isbell and Leah Francis family: https://www.werelate.org/wiki/Family%3AThomas_Isbell_and_Leah_Francis_%281%29
+- Genealogy Trails, Early Marriages of Wayne County, entry “Thomas Isbel — Leah Frances”: https://www.genealogytrails.com/ken/wayne/marriages.html
+- WeRelate, Thomas Isbell profile, which reports later marriages to Sarah “Sally” McBeath (7 February 1833) and Sarah Calhoun (9 May 1841): https://www.werelate.org/wiki/Person%3AThomas_Isbell_%282%29
+- “A Century of Wayne County, Chapter 10,” which reproduces the John Francis family Bible entries and gives Leah Francis's birth date as 5 October 1785: https://genealogytrails.com/ken/wayne/chapter_10.html
+
+The WeRelate family compilation gives Thomas's parents as Godfrey Isbell and Hannah (surname uncertain); Ancestry's compiled profile identifies them as Capt. Godfrey Isbell (1748–1815) and Hannah Clark (1756–1812). These are unverified compiled-tree claims and are not being attached. The same family compilation gives Leah's parents as John Francis and Nancy Ann Mounts, with a reported 12 May 1784 marriage; the 1804 consent notation supports her father being John Francis, but the original record should be obtained.
+
+A local-history lead is June Baldwin Bork, *Wayne County, KY Pioneers: Biographical Sketches and Civil Court Records*, vol. 4, pages 140–144, reportedly covering Thomas Isbell and his children. A bibliographic entry is present in the Rainwater source catalogue. The book was not inspected in this pass; it may provide source references and context, but it remains a compiled history.
+
+**Connection boundary:** this Isbell ancestry is collateral to Avery unless Richard Whittle and Sarah Isbell are confirmed as the parents of Stanton. Keep it as a research lead only.
