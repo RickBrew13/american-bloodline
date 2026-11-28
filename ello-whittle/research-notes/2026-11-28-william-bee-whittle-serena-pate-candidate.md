@@ -59,3 +59,17 @@ The 1967 *Kentucky Ancestors* continuation of the Russell County marriage-certif
 The two entries may represent successive marriages of one man or two different men named William Whittle. The 1850 Russell census family 290 has a William age 28 and Darius age 33 with three children, but no wife. The dates of the marriages and children's approximate birth years make it tempting to connect these entries to that household; the census does not identify which man was the father, and no original bond/license has yet been examined. Do not assign either woman as the mother of Deby, Richard or James C.
 
 Source: *Kentucky Ancestors*, Volume 2, Number 4 (April 1967), “Russell County, Kentucky Marriage Certificates,” continuation, [digital scan](https://www.kyhistory.com/digital/api/collection/p16602coll3/id/85/download), printed page 153.
+
+
+## FamilySearch original marriage volume route — 28 November 2026
+The Russell County marriage guide by The Shy Genealogist identifies the exact FamilySearch volumes that cover the two William Whittle marriage entries:
+- **Marriage Book 1 (1826–1854):** index to brides, grooms, ministers, witnesses and others. FamilySearch image link: https://www.familysearch.org/ark:/61903/3:1:3QS7-L937-L687?cc=1804888&i=5&wc=QD3Q-4YK%3A1589735602
+- **Marriage Records Volume 1:** register of marriages. FamilySearch image link: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G937-LXQ1?cc=1804888&i=20&wc=QD3Q-4YK%3A1589735602
+
+The source guide's description confirms that Volume 1 is a register of marriages, while the index book has separate bride, groom, minister, witness and other indexes. The direct FamilySearch image pages timed out in the web research session, so the original register entries were not transcribed. A free FamilySearch account may allow the user to view them directly; image restrictions can vary.
+
+For the **19 February 1843 William Whittle–Dorcus Litrell** and **18 November 1846 William Whittle–Milly Stephens** entries, inspect both the index and the original register. Record the book page, residence, ages, birthplace, prior-marriage/condition fields, officiant, witnesses and any remarks. These details may distinguish two men named William Whittle or show successive marriages of one man.
+
+Sources:
+- The Shy Genealogist, Russell County Marriages guide: https://theshygenealogist.wordpress.com/russell-county-resources/russell-county-marriages/
+- FamilySearch, Kentucky County Marriages, 1786–1965: https://www.familysearch.org/en/search/collection/1804888
