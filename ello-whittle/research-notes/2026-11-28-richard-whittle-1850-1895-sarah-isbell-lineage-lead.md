@@ -163,3 +163,47 @@ Official policy: https://kdla.ky.gov/Documents/Genealogical%20Reference%20Corres
 KDLA Archives reference: 502-564-1770 / KDLA.Archives@ky.gov.
 
 No request has been submitted and no fee paid. User approval is required before contacting KDLA.
+
+
+## 12. Second near-exact 1850 household match: James C. Whittle (1849–1902)
+A separate Coleman Cemetery family page identifies **James C. Whittle (1849–1902)**, buried at Coleman Cemetery, and his wife **Minerva E. Whittle (1844–1893)**. It lists their daughter **Effie Whittle Parmley (1882–1969)**. This is a strong chronological/name match for the **James C. Whittle, age 1**, listed in the 1850 Russell County household with William Whittle (28), Darius Whittle (33), Deby (6) and Richard (4).
+
+Sources:
+- PeopleLegacy, Minerva E. Whittle (1844–1893), spouse James C. Whittle (1849–1902), daughter Effie: https://peoplelegacy.net/minerva_e__whittle-3o2c1y
+- USGenWeb 1850 Russell County census transcription, page 260A, household 290: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0257a.txt
+
+This makes the 1850 William/Darius household a **strong candidate** for the early family group that later included Richard Whittle (1847–1895) and James C. Whittle (1849–1902). The 1850 schedule does not state relationships, so it still does not prove that William or Darius was their father. The 1843/1846 William Whittle marriages may fit the household chronology, but the original bonds and returns remain uninspected.
+
+**Important distinction:** Minerva E. Whittle (1844–1893) is reported as James C.'s wife, not as a sibling in the 1850 household. The child “Deby” age 6 in that household must not be relabelled Minerva without a source. The identity of Deby remains unresolved.
+
+## 13. Expanded Coleman Cemetery Whittle cluster
+The PeopleLegacy Coleman Cemetery index also lists:
+- Richard Whittle (1847–1895)
+- Sarah E. Isbell Whittle (1845–1912)
+- James C. Whittle (1849–1902)
+- Minerva E. Whittle (1844–1893)
+- Mary Whittle (born 1883)
+- Baby Whittle (28 April 1889)
+- Walter Whittle (1888–1982)
+- Frank Finley Whittle (1898–1957)
+- Ivy Whittle (1858–1930)
+- Viola Hill Whittle (1863–1955)
+- Lissie Stephens Whittle (1905–1933)
+
+The PeopleLegacy index identifies Baby Whittle (1889) as a child of Richard and Sarah, with siblings Edgar M. (1871–1933), Clancy (1873–1958), Minnie C. (1875–1922), Herbert (1879–1931), and Mary (born 1883). This confirms a substantial Richard/Sarah household in the secondary family compilation, but does not include Stanton among the listed children.
+
+Source:
+- PeopleLegacy, Coleman Cemetery burial list: https://peoplelegacy.net/cemetery/coleman_cemetery-6u7h/
+- PeopleLegacy, Baby Whittle: https://peoplelegacy.net/baby_whittle-0h2c1y
+
+The wider cemetery group should be treated as a cluster of Whittle families, not one nuclear family. In particular, Walter, Frank Finley, Ivy, Viola and Lissie are not attached to Richard or James C until individual records establish their relationships.
+
+## 14. New KDLA death-list target for James C. Whittle
+The KDLA Auditor's death lists cover 1891–1910. James C. Whittle's reported 1902 death falls within that range. A search for **James C. Whittle**, Russell County, death year 1902 (allow 1901–1903), may name his parents and provide a second independent test of the 1850 household.
+
+Combined KDLA request targets, if approved:
+- Stanton/Stanten Whittle, birth 1893 (allow 1892–1894), Russell County: father and mother's maiden name.
+- Richard Whittle, death 1895 (allow 1894–1896), Russell County: parents and informant.
+- James C. Whittle, death 1902 (allow 1901–1903), Russell County: parents and informant.
+
+No request has been submitted and no fee paid. User approval is required before contacting KDLA.
