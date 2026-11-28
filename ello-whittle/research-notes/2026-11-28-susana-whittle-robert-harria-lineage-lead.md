@@ -85,3 +85,32 @@ https://www.werelate.org/wiki/Person%3AJohn_Rexroat_%287%29
 5. If Matilda is confirmed as the 1850 child, identify George and Catharine's parents and the other Rexroat siblings only after primary records support the links.
 
 No Rexroat parentage has been attached to the family tree.
+
+
+## 8. Possible Rexroat ancestry for Matilda F. Rexroat — George Washington and Adam Rexroat
+The 1850 Russell County census transcription for page 265B, household/family 361, gives a larger Rexroat household:
+- **George Rexroat**, 46, born Pennsylvania.
+- **Catharine Rexroat**, 40, born Kentucky.
+- Mary J., 18; John A., 17; Sarah E., 13; Jeremiah F., 9; Eliza A., 6; **Matilda F., 2**; Riley W., one month.
+- **Adam Rexroat**, 79, born Pennsylvania, in the same household.
+
+A Geneanet compiled family tree identifies **George Washington Rexroat (10 September 1803–11 February 1886)** of Russell County as a son of **Johann Adam Rexroat (about 1770–1859)** and **Sarah “Sally” McCord (1780–1815)**. George's reported 1803 birth in Pennsylvania is consistent with the 1850 census age 46 and Pennsylvania birthplace. The same tree's Johann Adam Rexroat (about 1770–1859) is a plausible match for the 79-year-old Adam in the 1850 household, although the age/date variation is unresolved.
+
+Sources:
+- USGenWeb 1850 Russell County transcription, page 265B, household 361: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0265b.txt
+- Geneanet, George Washington Rexroat family-tree profile: https://gw.geneanet.org/tdowling?lang=en&n=rexroat&p=george+washington
+- FamilySearch, Johann Zacharias Rexroth (1744–1791) profile, which lists Johann Adam Rexroat among the children: https://ancestors.familysearch.org/en/L6L2-QXM/johann-zacharias-rexroth-1744-1791
+
+If Matilda F. Rexroat (age 2 in 1850) is the same Matilda Rexroat Whittle named as Harria's mother in the 1936 marriage record, George and Catharine could be her parents, and Adam could be her grandfather. This is a promising multi-generation hypothesis but remains unproved: the census does not state relationships, and the Geneanet/FamilySearch profiles are compiled trees rather than primary records.
+
+**Do not confuse this family with the separate John Rexroat and Catherine Kerns couple** described on WeRelate. That other couple's 1850 household and 1858 estate are a different Rexroat family group.
+
+## 9. Rexroat records to verify
+1. Inspect the original 1850 page 265B image to confirm the ages, spelling and whether Adam is in the same dwelling/family.
+2. Locate George Washington Rexroat's 1886 probate/estate file and cemetery/burial record; determine his wife and children.
+3. Locate the marriage record of George Rexroat and Catharine; obtain her maiden name.
+4. Locate Adam Rexroat's death/probate record and determine whether he was George's father.
+5. Find the 1860 and 1870 census households for George, Catharine and Matilda; follow Matilda into her marriage to Robert Whittle.
+6. Compare the 1936 Harria Whittle marriage record with Matilda's death record or obituary.
+
+No Rexroat relationships have been attached to Avery's family tree.
