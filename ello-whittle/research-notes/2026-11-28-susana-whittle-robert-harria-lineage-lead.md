@@ -160,3 +160,18 @@ Source guide:
 - The Shy Genealogist, Russell County Marriages, volumes 3–8: https://theshygenealogist.wordpress.com/russell-county-resources/russell-county-marriages/
 
 No marriage between Robert Whittle and Matilda Rexroat has been confirmed.
+
+
+## 13. Older Robert Whittle (born 1807–1818) query may concern the missing father of the 1850 household
+A 1996 Russell County genealogy query by Barbara Edwards asks for information about a **Robert Whittle of Wayne, Russell or Edmonson County, born about 1807–1818**, and proposes that he may connect to **John Whittle of Casey County (1794–1838)**, possibly as John's nephew. This is a researcher's query, not documentary proof, but it may concern the older Robert Whittle who was absent from the 1850 Susana Whittle household.
+
+Source:
+- KYGenWeb, Russell County Queries, 1996: https://kygenweb.net/russell/queries/queries-1996.html
+
+Possible connection to the 1850 household:
+- If Robert Whittle (born 1807–1818) was the husband/father in the Susana Whittle family, he would have been about 32–43 in 1850.
+- His reported son **Robert Whittle, age 8** would have been born about 1842 and could be the later Robert Whittle who, according to Harria Whittle's 1936 marriage record, was Harria's father.
+- Susana, age 24, could have been a second wife or another relative; the 17-year-old Nancy cannot be her biological daughter, so the household may be blended.
+- No Russell County Tucker–Whittle marriage was found in the 1840–1853 register transcription, and no marriage for this older Robert and Susana has been located.
+
+This is a useful possible bridge between the 1850 household and the broader Whittle family, but it is **not** proof that the older Robert was Susana's husband or the father of the children. Do not attach him to John Whittle of Casey County or to Avery's direct line without original records.
