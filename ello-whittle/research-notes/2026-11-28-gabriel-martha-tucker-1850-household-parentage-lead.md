@@ -86,3 +86,12 @@ Sources:
 - Partial Russell County marriage abstract: https://www.genealogytrails.com/ken/russell/russellco_marriages.html
 
 Next test: inspect the 1850 original image and search the complete 1826–1869 Russell County marriage abstracts and probate/guardian records for Susana/Susannah Tucker, Susana/Susannah Whittle, and the children in family 257. No connection has been added to the family tree.
+
+
+## 8. Russell County marriage-register transcription searched for Tucker–Whittle — 28 November 2026
+The Kentucky Historical Society digitized *Kentucky Ancestors*, Vol. 2, No. 4 (April 1967), “Russell County, Kentucky, Marriage Certificates,” which transcribes original Russell County marriage register pages 27–52 (marriages recorded from 1840 through 1853). A full-text search of the PDF finds the two William Whittle entries—Dorcus Litrell (19 February 1843, original book p. 40) and Milly Stephens (18 November 1846, original book p. 30)—but **no Tucker surname** and no Susana/Susannah Tucker–Whittle entry in this 1840–1853 register section.
+
+Source:
+- Kentucky Historical Society, *Kentucky Ancestors*, Vol. 2, No. 4 (April 1967), pp. 148–152: https://kyhistory.com/digital/api/collection/p16602coll3/id/85/download
+
+This negative result weakens the specific idea that Susana Whittle in the 1850 census was a daughter of Gabriel and Martha Tucker who married a Tucker–Whittle marriage in Russell County during 1840–1853. It does not rule out a marriage in another county, an earlier/later marriage book, a different maiden name, or an unrecorded marriage. The adjacent 1850 households remain a geographic cluster only; no relationship is attached.
