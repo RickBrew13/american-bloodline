@@ -199,3 +199,28 @@ The 1850 census does not state relationships; the 1936 marriage record gives the
 **Highest-priority next step:** Search the Russell County marriage indexes and original groom/bride indexes for Robert Whittle and Matilda Rexroat in volumes 3–8 (1867–1889), using the FamilySearch image routes listed in section 12. If a matching marriage is found, compare the ages, residences, parents, bondsman and officiant with the 1850 census and 1936 Harria marriage record.
 
 Do not add Robert and Matilda as a couple, or attach either 1850 child to Harria, until the marriage or another direct record establishes the identity.
+
+
+## 16. Lela Whittle and daughter Christine confirmed in the 1940 census transcription
+The Rainwater Collection's transcription of the 1940 U.S. Census includes a household in **Casey County, Kentucky**:
+- **ED 23-7**, Tate's, page **112B**, line 54.
+- **Mary Rainwater**, age 59, widowed, head of household.
+- **Lela Whittle**, age 27, daughter, married.
+- **Christine Whittle**, age 2, granddaughter.
+
+Source:
+- Rainwater Collection, “Rainwaters in the 1940 Census,” Kentucky section: https://www.therainwatercollection.com/1940.shtml
+
+This is an independent census transcription of the original microfilmed schedule and aligns with:
+- the 1936 Russell County marriage transcription for **Harria Whittle × Lela Rainwater**, which gives Lela's parents as **Monroe and Mary Baker Rainwater**;
+- the 1938 Kentucky birth-index entry for **Christine L. Whittle**, born 3 February 1938 in Russell County, with mother **Lela Rainwater**.
+
+Sources:
+- Rainwater Collection, Russell County marriage records, Harria Whittle–Lela Rainwater, 30 December 1936: https://www.therainwatercollection.com/marriage.shtml
+- Rainwater Collection, Kentucky Birth Records 1911–1940, Russell County entry for Christine L. Whittle: https://www.therainwatercollection.com/birth.shtml
+
+Together these records strongly support that Lela Rainwater became Lela Whittle, and that Christine was her daughter. Harria is the likely father because of the 1936 marriage and Christine's Whittle surname, but the 1940 census transcription does not name the father. The 1940 household is in Casey County with Lela's mother Mary; Harria is not listed in that household. Lela is marked married, not widowed, in the transcription. His 1940 residence and later life remain unknown.
+
+**Original-image route:** 1940 census, Casey County, ED 23-7, page 112B, line 54. The transcription says it was made from the original census scans available at FamilySearch and Ancestry. The original schedule image should be checked for the exact handwriting, ages, marital status and household relationships.
+
+This confirms Harria's immediate family, but it does not yet prove that his father Robert is the Robert Whittle age 8 in the 1850 Russell County household.
