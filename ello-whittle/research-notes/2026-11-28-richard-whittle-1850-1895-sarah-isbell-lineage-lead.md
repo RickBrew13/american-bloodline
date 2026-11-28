@@ -149,3 +149,17 @@ A possible chronology—**not proven**—is that Deby was born to Dorcas after t
 The next step is to inspect the original 1843 and 1846 Russell County marriage bonds/returns in FamilySearch Marriage Book 1 (1826–1854), not rely on the partial abstract. Compare residences, ages, signatures, bondsmen, minister/return and any statement of prior marriage. The same original volume links were recorded earlier in this research note's William Whittle ancestry route.
 
 No wife or child relationship has been assigned from this proposed chronology.
+
+
+## 11. KDLA's 1891–1910 Auditor death lists may identify Richard's parents
+The same KDLA *Genealogical Reference Correspondence Policy* that covers Stanton's 1893 birth search also confirms that Archives staff can search the Auditor's death lists for **1891–1910**. Richard's reported death in 1895 falls within this series. A targeted search for **Richard Whittle**, Russell County, death year 1895 (allow 1894–1896 and spelling variants), may return his death entry and parent information or lead to a county return.
+
+Suggested combined research request, if approved:
+- Birth list: Stanton/Stanten Whittle, Russell County, reported 10 July 1893; search 1892–1894 and report father and mother's maiden name.
+- Death list: Richard Whittle, Russell County, reported 1895; search 1894–1896 and report date, age, birthplace, parents, residence, and any certificate/reference number.
+- Ask whether the 1891–1910 Auditor lists include both entries and whether a county return or related certificate survives.
+
+Official policy: https://kdla.ky.gov/Documents/Genealogical%20Reference%20Correspondence%20Policy.PDF  
+KDLA Archives reference: 502-564-1770 / KDLA.Archives@ky.gov.
+
+No request has been submitted and no fee paid. User approval is required before contacting KDLA.
