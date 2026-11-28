@@ -32,10 +32,10 @@ This is a promising original-record search route, not evidence of Stanton's pare
 
 
 ## Digital collection route confirmed — 28 November 2026
-Ancestry's collection **Kentucky, U.S., Birth Records, 1847–1911** explicitly covers Kentucky county birth records and says records may include the child's name, sex, race, date/place of birth, parents' names, parents' birthplaces and ages. Its original source is KDLA microfilm rolls **994027–994058**. This is the digital image collection to search for Stanton's 1893 birth entry; the public collection description is available here:
+Ancestry's collection **Kentucky, U.S., Birth Records, 1847–1911** explicitly covers Kentucky county birth records and says records may include the child's name, sex, race, date/place of birth, parents' names, parents' birthplaces and ages. Its original source is KDLA microfilm rolls **994027–994058**. This collection's general description covers 1847–1911, but the Russell County-specific holdings listed in a county records catalogue do not include 1893. It should not be treated as a confirmed digital source for Stanton's 1893 birth entry; the public collection description is available here:
 https://www.ancestry.com/search/collections/1213
 
-The collection description confirms coverage and expected fields, but a record-level search for Stanton did not return a publicly readable result in this session. Access to Ancestry's name-level results/images may require a subscription or Ancestry Library Edition. KDLA's staff-search option remains available as an alternative, with user approval before contacting them.
+The collection description confirms the general record series and expected fields. However, the Russell County-specific catalogue lists county birth registers only for 1852–1859, 1874–1875, 1878, 1903–1906 and 1909–1910; it does not list a 1893 Russell County register. The 1893 Auditor's birth list described in KDLA's policy is a separate state-held series. KDLA's staff-search option is therefore the strongest route for Stanton's 1893 entry, with user approval before contacting them.
 
 Source:
 - Ancestry, *Kentucky, U.S., Birth Records, 1847–1911*: https://www.ancestry.com/search/collections/1213
@@ -48,3 +48,14 @@ The correct digital search route remains Ancestry's *Kentucky, U.S., Birth Recor
 
 Source:
 - FamilySearch collection scope and description: https://www.familysearch.org/en/search/collection/2531527?collectionNameFilter=false
+
+
+## Important Russell County coverage correction — 28 November 2026
+A county-specific records catalogue lists Russell County's digitized/held county birth registers in the Ancestry 1847–1911 collection as **1852–1859, 1874–1875, 1878, 1903–1906 and 1909–1910**. It does **not** list 1893. The collection's overall title and general coverage should not be mistaken for continuous year coverage in every county. Thus, the Ancestry county-register collection is not presently a confirmed source for Stanton's 1893 Russell County birth.
+
+Sources:
+- LDSGenealogy, Russell County birth-record holdings: https://mail.ldsgenealogy.com/KY/Russell-County-Birth-Records.htm
+- KDLA County Records Inventory: https://kdla.ky.gov/Archives-and-Reference/Documents/County%20Records.pdf
+- KDLA Genealogical Reference Correspondence Policy, which separately confirms Auditor's birth/death lists for 1891–1910: https://kdla.ky.gov/Documents/Genealogical%20Reference%20Correspondence%20Policy.PDF
+
+The state Auditor's 1891–1910 list remains a distinct lead and may include Stanton even though no 1893 Russell County county-register volume is listed. No claim is made that the entry exists until KDLA searches it.
