@@ -53,3 +53,35 @@ The 1850 index also lists **Orry Whittle, age 20**, living in the Andrew Miller 
 - **Possible identity:** the Robert Whittle age 8 in the 1850 Susana household may be Harria's father.
 - **Unproven:** Susana's relationship to Robert; Robert's parents; any connection to the Richard/James C or William/Darius households; any connection to Avery's direct ancestry.
 - No relationships were added to the family tree.
+
+
+## 6. Possible parents of Harria's mother Matilda Rexroat — 1850 census lead
+The 1850 Russell County surname index also lists a **Matilda F. Rexroat, age 2**, on page 265B, line 15. In the same Rexroat household are:
+- **George Rexroat**, 46, born Pennsylvania.
+- **Catharine Rexroat**, 40, born Kentucky.
+- John A. Rexroat, 17.
+- Mary J. Rexroat, 18.
+- Sarah E. Rexroat, 13.
+- Jeremiah F. Rexroat, 9.
+- Eliza A. Rexroat, 6.
+- **Matilda F. Rexroat, 2.**
+- Riley W. Rexroat, 1 month.
+
+If Matilda F. Rexroat (born about 1848) is the same woman recorded in the 1936 Harria Whittle marriage as **Matilda Rexroat Whittle**, then George and Catharine Rexroat may be her parents. This is a promising age/name/county match, but it is not proven. The 1850 census has no relationship column; the original schedule image has not been inspected; and no later census or marriage record has yet connected Matilda F. to Robert Whittle.
+
+Source:
+- USGenWeb Census Project, 1850 Russell County surname index, Rexroat entries (page 265B, line 15): https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/indx-p-v.txt
+- 1850 Russell County schedule transcription, NARA M432-217, page 265B: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0265b.txt
+- Rainwater Collection, Harria Whittle and Lela Rainwater marriage, 30 December 1936: https://www.therainwatercollection.com/marriage.shtml
+
+A separate compiled Rexroat profile for John A. Rexroat reports his 1853 marriage to Minerva Jane Gosser and cites the 1860 Russell County census, page 749/105, dwelling 133/family 133. This may help identify the older Rexroat family in the 1860 schedule, but the compiled profile does not explicitly name George and Catharine as John A.'s parents:
+https://www.werelate.org/wiki/Person%3AJohn_Rexroat_%287%29
+
+## 7. Next tests for Matilda
+1. Inspect the 1850 page 265B image to confirm the transcription and whether Matilda's middle initial is F.
+2. Locate George and Catharine Rexroat in the 1860 and 1870 census; determine whether Matilda remains in their household.
+3. Locate Matilda Rexroat's marriage to Robert Whittle; compare her age, birthplace, parents and residence.
+4. Search for Matilda's own death record/obituary and for the 1900/1910 household of Robert and Matilda.
+5. If Matilda is confirmed as the 1850 child, identify George and Catharine's parents and the other Rexroat siblings only after primary records support the links.
+
+No Rexroat parentage has been attached to the family tree.
