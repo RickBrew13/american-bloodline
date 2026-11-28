@@ -157,3 +157,48 @@ See the [research-notes folder](../research-notes/) for full transcriptions, sou
 - [The Russell County Newspapers, Mark Anthony Hopper obituary, January 2026](https://www.russellcountynewspapers.com/2026/01/05/mark-anthony-hopper-46-russell-springs/) — names maternal grandparents Irvin and Ilith Whittle.
 - [Irwin Whittle and Ilith Coffey family / sixth-child lead research note](../research-notes/2026-11-28-irwin-whittle-ilith-coffey-family-and-sixth-child-lead.md) — documents the descendant branch and the unproven possibility that Irwin was the unnamed sixth child in Cordella's 1951 obituary.
 
+
+
+## Additional source and photo leads added 28 November 2026
+
+### Richard Whittle, Sarah Isbell and the 1850 Whittle households
+- [USGenWeb 1850 Russell County census transcription, page 257A/257B and 260A](https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0257a.txt) — Susana Whittle household 257 and William/Darius Whittle household 290; schedule transcription, not an original image.
+- [USGenWeb 1850 Russell County surname index, Whittle entries](https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/indx-w-z.txt) — locates the Russell County Whittle entries by page/line.
+- [USGenWeb 1850 Russell County census transcription, page 265B](https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0265b.txt) — George and Catharine Rexroat, children including Matilda F. (age 2), and Adam Rexroat (age 79) in household 361.
+- [USGenWeb 1850 Russell County surname index, P–V](https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/indx-p-v.txt) — Rexroat household entries including Matilda F. Rexroat.
+- [Kentucky Historical Society digital archive, Kentucky Ancestors, Vol. 2, No. 4 (April 1967), “Russell County, Kentucky, Marriage Certificates,” pp. 148–152](https://kyhistory.com/digital/api/collection/p16602coll3/id/85/download) — published transcription of original Russell County register entries: William Whittle–Dorcus Litrell (1843, original register p. 40) and William Whittle–Milly Stephens (1846, original register p. 30).
+- [Rainwater Collection, Russell County Marriage Book 1 transcription, reference 2738](https://www.therainwatercollection.com/reference/ref2738.pdf) — George Rexroat–Catherine Compton (25 September 1828) and Willis Wilbourn–Polly Rexroat (14 February 1828); transcription, not original bonds.
+- [Rainwater Collection, Russell County marriage records](https://www.therainwatercollection.com/marriage.shtml) — Harria Whittle–Lela Rainwater (30 December 1936, Book 35, p. 71); names Harria's parents as Robert and Matilda Rexroat Whittle.
+- [PeopleLegacy, Coleman Cemetery burial list](https://peoplelegacy.net/cemetery/coleman_cemetery-6u7h/) — secondary cemetery aggregation for Richard Whittle, Sarah E. Isbell Whittle, James C. Whittle, Minerva E. Whittle and other Whittle burials.
+- [PeopleLegacy, Baby Whittle (1889)](https://peoplelegacy.net/baby_whittle-0h2c1y) — secondary family grouping names Richard Whittle and Sarah E. Isbell Whittle as parents and lists children Edgar, Clancy, Minnie, Herbert and Mary; Stanton is not listed.
+- [PeopleLegacy, Minerva E. Whittle (1844–1893)](https://peoplelegacy.net/minerva_e__whittle-3o2c1y) — secondary cemetery/family aggregation identifies James C. Whittle (1849–1902) as spouse and Effie Whittle Parmley as daughter.
+- [WeRelate, Sarah E. Isbell Whittle](https://www.werelate.org/wiki/Person:Sarah_Isbell_%281%29) — compiled profile cites Kentucky death certificate no. 31165 and gives parents John F. Isbell and Mary Herriford; parents remain unverified from the original certificate.
+- [WeRelate, Thomas Isbell and Leah Francis](https://www.werelate.org/wiki/Family%3AThomas_Isbell_and_Leah_Francis_%281%29) — compiled family group; reports a 1804 marriage date that conflicts with the Genealogy Trails transcription.
+- [Genealogy Trails, Early Marriages of Wayne County](https://www.genealogytrails.com/ken/wayne/marriages.html) — transcribes Thomas Isbel–Leah Frances as 30 June 1804, conflicting with WeRelate's 4 December 1804.
+- [A Century of Wayne County, Chapter 10](https://genealogytrails.com/ken/wayne/chapter_10.html) — reproduces John Francis family Bible entries, including Leah Francis's birth date.
+- [Geneanet, George Washington Rexroat family profile](https://gw.geneanet.org/tdowling?lang=en&n=rexroat&p=george+washington) — compiled tree proposes George's parents as Johann Adam Rexroat and Sarah “Sally” McCord; not a primary record.
+- [FamilySearch, Joseph Austin Rexroat (1836–1886)](https://ancestors.familysearch.org/en/MTCN-WZ2/joseph-austin-rexroat-1836-1886) — community family tree gives parents George Washington Rexroat and Catherine Compton and lists siblings; compare with the 1850 census, noting Joseph is not present in the George household transcription.
+- [FamilySearch, Johann Zacharias Rexroth (1744–1791)](https://ancestors.familysearch.org/en/L6L2-QXM/johann-zacharias-rexroth-1744-1791) — compiled profile lists Johann Adam Rexroat among children; not proof of the 1850 Adam's identity.
+- [KYGenWeb, Russell County Queries 1996](https://kygenweb.net/russell/queries/queries-1996.html) — researcher asks about a Robert Whittle born about 1807–1818 and a possible connection to John Whittle of Casey County; lead only.
+- [Miller County Museum, Whittle–Keeth family history](https://www.millercountymuseum.org/bios/bio_w.html) — describes Joseph and Susanna (Kinser) Whittle of Edmonson County, later Miller County; do not conflate Susanna (born about 1800) with Susana Whittle, age 24, in Russell County in 1850.
+- [Shy Genealogist, Russell County Marriages guide](https://theshygenealogist.wordpress.com/russell-county-resources/russell-county-marriages/) — FamilySearch original marriage-volume routes for Russell County, volumes 3–8, 1867–1889.
+- [U.S. National Archives, 1950 Census](https://1950census.archives.gov/) — official free name-search and original schedule images; possible route to resolve the 1940 “Imogene” versus 1977 “Marie Stacy” identity.
+
+### Yearbook and family photographs
+- [New Castle Henry County Public Library, 1973 New Castle Chrysler High School yearbook](https://nchcpl.org/wp-content/uploads/2023/08/1973.pdf) — printed p. 50, The Grads, includes a portrait captioned Robert Stanley Whittle; probable match to Avery's son Rob.
+- [1974 New Castle Chrysler yearbook](https://nchcpl.org/wp-content/uploads/2023/08/1974.pdf) — Jeff Whittle name lead.
+- [1975 New Castle Chrysler yearbook](https://nchcpl.org/wp-content/uploads/2023/08/1975.pdf) — printed p. A(B)CDE/95, includes a headshot captioned Jeff Whittle.
+- [1976 New Castle Chrysler yearbook](https://nchcpl.org/wp-content/uploads/2023/08/1976.pdf) — senior listing for Jeffrey Glen Whittle; large PDF.
+- [1979 New Castle Chrysler yearbook](https://nchcpl.org/wp-content/uploads/2023/08/1979.pdf) — senior list includes Cynthia Marie Whittle and Gary Michael Whittle; Lauretta Whittle also appears in a student listing.
+- [1981 New Castle Chrysler yearbook](https://nchcpl.org/wp-content/uploads/2023/08/1981.pdf) — lists Vanessa Gayle Whittle; relationship to Avery's family not established.
+- [New Castle Henry County Public Library, digital resources](https://nchcpl.org/resources/digital/) — yearbook collection and archive holdings. Yearbook portraits are linked, not rehosted, because reuse permission is not stated.
+
+### New research notes added to Avery's folder
+- [Stanton Bell Whittle 1893 birth-list route](../research-notes/2026-11-28-stanton-bell-whittle-1893-birth-list-route.md)
+- [Robert Stanley Whittle 1973 yearbook photo lead](../research-notes/2026-11-28-robert-stanley-whittle-1973-yearbook-photo-lead.md)
+- [New Castle yearbook portrait leads for Avery's children](../research-notes/2026-11-28-new-castle-yearbook-portrait-leads-for-avery-children.md)
+- [Imogene / Marie Stacy identity resolution](../research-notes/2026-11-28-imogene-marie-stacy-1940-1950-identity-resolution.md)
+- [Richard Whittle and Sarah Isbell lineage lead](../research-notes/2026-11-28-richard-whittle-1850-1895-sarah-isbell-lineage-lead.md)
+- [Gabriel and Martha Tucker 1850 household lead](../research-notes/2026-11-28-gabriel-martha-tucker-1850-household-parentage-lead.md)
+- [Susana Whittle, Robert and Harria lineage lead](../research-notes/2026-11-28-susana-whittle-robert-harria-lineage-lead.md)
+- [Stanton and Louvenia census/birth-record route](../research-notes/2026-11-26-stanton-louvenia-census-birth-date-route.md)
