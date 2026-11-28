@@ -39,3 +39,12 @@ The collection description confirms coverage and expected fields, but a record-l
 
 Source:
 - Ancestry, *Kentucky, U.S., Birth Records, 1847–1911*: https://www.ancestry.com/search/collections/1213
+
+
+## Clarification on FamilySearch's “Kentucky Vital Record Indexes” page — 28 November 2026
+The FamilySearch collection page is titled *Kentucky, Vital Record Indexes, 1911–1999* and its actual scope states that its searchable indexes cover January 1911–July 1999. The same page separately describes older surviving lists/returns for 1893–1910 as records held at the State Archives in Frankfort, arranged by county. **Those 1893–1910 records are not part of the online 1911–1999 index merely because they appear in the collection description.** Do not search the FamilySearch 1911–1999 index as if it includes Stanton's 1893 birth.
+
+The correct digital search route remains Ancestry's *Kentucky, U.S., Birth Records, 1847–1911* collection (which cites KDLA rolls 994027–994058), or KDLA's physical Auditor's birth list/rolls and staff search. FamilySearch's 1911–1999 page is useful only for explaining the archive's historical record series and the kinds of details such records may contain.
+
+Source:
+- FamilySearch collection scope and description: https://www.familysearch.org/en/search/collection/2531527?collectionNameFilter=false
