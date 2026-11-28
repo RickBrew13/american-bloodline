@@ -1,0 +1,56 @@
+# Avery Ello Whittle — Gabriel and Martha Tucker household: possible parents of Eli Tucker
+**Research date:** 28 November 2026  
+**Scope:** Followed the 1850 Russell County census into the possible parents of Eli Tucker, the reported father of Cordelia E. Tucker Whittle.
+
+## 1. New 1850 census lead
+The USGenWeb transcription of the 1850 Russell County, Kentucky census identifies a Tucker household on population schedule page **257B**, household/family **252**, in the Second District, enumerated 31 August 1850 by N. McClure. It lists:
+- **Gabriel Tucker**, age 50, farmer, born Kentucky.
+- **Martha Tucker**, age 45, born Tennessee.
+- Jackson Tucker, 22, Kentucky.
+- James Tucker, 19, Kentucky.
+- Nancy Tucker, 17, Kentucky.
+- Gabriel Tucker, 12, Kentucky.
+- Louisa Tucker, 9, Kentucky.
+- **Eli Tucker, 1, Kentucky.**
+
+The youngest Eli is an excellent chronological candidate for the Eli Tucker reported born 23 or 25 December 1849, who later married Narcissus “Arsis” Popplewell and was reported as the father of Cordelia E. Tucker Whittle. If this is the same Eli, Gabriel and Martha are possible parents, and the older children in the household may be his siblings.
+
+**This is a new working hypothesis, not a proven parent-child relationship.** The 1850 census has no relationship-to-head column; it only records names in household order. The 1850 transcription is derivative and the original schedule image has not yet been inspected. A one-year-old Eli in the right county and birth period is strong circumstantial evidence, but another Eli Tucker could exist.
+
+Source:
+- USGenWeb Census Project, 1850 Russell County, page 257B, household 252, NARA roll M432-217, lines 70–82: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0257a.txt
+
+## 2. Wider Whittle households in the same 1850 enumeration
+The same 1850 census index/transcription reveals several Whittle households in the same Russell County Second District:
+- **Household 257, page 257B:** Susana Whittle, 24; Nancy, 17; Ann, 11; Robert, 8; Elizabeth, 5 months. No adult male Whittle is listed in this household.
+- **Household 287, page 260A:** Nancy Whittle, 44; William Brummet, 14; Richard Garret, 7; Elizabeth Brummet, 25; James Brummet, 9; Mason Brummet, 3. The mixed surnames suggest a blended or extended household, but the relationships are not stated.
+- **Household 290, page 260A:** William Whittle, 28, farmer; Darius Whittle, 33; Deby, 6; Richard, 4; James C., 1. The census does not identify which adult was the father or how the two men were related.
+
+These groups should not be merged. They may be connected to Avery's Whittle ancestry, but no link to Stanton, Robert S. “Bob” Whittle, or the Tucker household has been proven. The exact household details are preserved in the USGenWeb transcript.
+
+Source:
+- USGenWeb Census Project, 1850 Russell County index and transcript, NARA M432-217: https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/indx-w-z.txt and https://www.us-census.org/pub/usgenweb/census/ky/russell/1850/pg0265b.txt
+
+## 3. Next census and record tests
+1. Locate Gabriel and Martha Tucker in the **1860 Russell County census** (NARA M653-394); see whether Eli, about 11, remains in their household and whether the other children match.
+2. Locate Eli Tucker in the **1870 census** (NARA M593-497), when he should be about 21; check for Gabriel/Martha and any marriage or separate household.
+3. Check 1880 Russell County census households for Eli Tucker, Narcissus and their children.
+4. Search Gabriel Tucker's Russell County deeds, tax lists, will/probate and death records for named heirs and family relationships.
+5. Search for marriages of the older Tucker children (Jackson, James, Nancy, Gabriel and Louisa) to establish the family group independently.
+6. Compare the 1850 Tucker family with the 1998 Paula Kite query and later cemetery records. The 1998 query gives Eli's birth as 23 or 25 December 1849 and his parents' reported marriage as Narcissus Popplewell and Eli “Ell” Tucker; it does not name Eli's own parents.
+
+Russell County census roll references:
+- 1850: NARA M432-217.
+- 1860: NARA M653-394.
+- 1870: NARA M593-497.
+- 1880: NARA T9-441.
+- 1900: NARA T623-550.
+
+Source for roll references: USGenWeb Census Project, Kentucky/Russell County inventory: https://www.us-census.org/states/kentucky/r-ky.htm
+
+## Evidence status
+- **New lead:** Eli Tucker (age 1 in 1850) may be the Eli born in 1849 who later married Narcissus Popplewell.
+- **Possible parents:** Gabriel Tucker and Martha Tucker, both unproven as Eli's parents.
+- **Possible siblings:** Jackson, James, Nancy, Gabriel and Louisa Tucker, all unproven as Eli's siblings.
+- **Not established:** whether this Eli is the same Eli in the Tucker family group; whether Gabriel/Martha are his parents; whether any of these Tucker relatives connect to Stanton Bell Whittle.
+- No parentage or sibling relationships were added to the published family tree.
