@@ -207,3 +207,16 @@ Combined KDLA request targets, if approved:
 - James C. Whittle, death 1902 (allow 1901–1903), Russell County: parents and informant.
 
 No request has been submitted and no fee paid. User approval is required before contacting KDLA.
+
+
+## 15. Original marriage-register page references verified in Kentucky Ancestors — 28 November 2026
+The full digitized *Kentucky Ancestors*, Volume 2, No. 4 (April 1967), article “Russell County, Kentucky, Marriage Certificates,” pages 148–152, is now directly accessible through the Kentucky Historical Society digital archive. It confirms both William Whittle entries and gives their **original register page references**:
+- **Original register p. 40:** William Whittle × Dorcus Litrell, joined 19 February 1843 by J. Bowlin, J.P.
+- **Original register p. 30:** William Whittle × Milly Stephens, joined 18 November 1846. The minister column uses a ditto mark from the preceding entry, which identifies J. Bowlin, J.P.
+
+The same article contains both entries; it is a published transcription of the original register, not the original bonds or licenses. The common officiant and same county are consistent with one William marrying twice, but do not prove it; two men of the same name remain possible.
+
+Source:
+- Kentucky Historical Society digital archive, *Kentucky Ancestors*, Vol. 2, No. 4 (April 1967), “Russell County, Kentucky, Marriage Certificates,” printed pp. 148–152: https://kyhistory.com/digital/api/collection/p16602coll3/id/85/download
+
+This source corrects the earlier shorthand: the 1843 and 1846 entries are not just an unsourced online abstract; they are transcribed from the Russell County marriage register with original book-page references. The original register and marriage bonds should still be inspected for the groom's identity, ages, residence, bondsmen and any prior-marriage notation.
