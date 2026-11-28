@@ -143,3 +143,20 @@ Source:
 - Geneanet, Rexroat family tree (compiled): https://gw.geneanet.org/mwaocdoc?lang=en&m=P&v=john
 
 If the Polly in the 1828 marriage record is the same Polly in the compiled sibling list, this supports the proposed Johann Adam/Sarah McCord family group. The marriage record itself does not state Polly's parents, and the Geneanet profile is not a primary source. Keep this as corroboration to investigate, not proof.
+
+
+## 12. Exact Russell County marriage-bond volumes to search for Robert Whittle × Matilda Rexroat
+The Shy Genealogist's Russell County marriage guide confirms that the following original volumes contain alphabetical groom indexes:
+- **Volume 3, 1867–1875**, FamilySearch starting image 358: https://www.familysearch.org/ark:/61903/3:1:3QS7-8937-P813?cc=1804888&i=358
+- **Volume 4, 1875–1878**, starting image 5: https://www.familysearch.org/ark:/61903/3:1:3QS7-8937-5HZ5?cc=1804888&i=5
+- **Volume 5, 1876–1880**, starting image 146: https://www.familysearch.org/ark:/61903/3:1:3QSQ-G937-5HKD?cc=1804888&i=146
+- **Volume 6, 1880–1883**, starting image 480: https://www.familysearch.org/ark:/61903/3:1:3QS7-8937-5ZM9?cc=1804888&i=480
+- **Volume 7, 1883–1886**, starting image 5: https://www.familysearch.org/ark:/61903/3:1:3QS7-L937-5WCG?cc=1804888&i=5
+- **Volume 8, 1886–1889**, starting image 348: https://www.familysearch.org/ark:/61903/3:1:3QS7-L937-5Q2R?cc=1804888&i=348
+
+The exact year of Robert and Matilda's marriage is not known. Harria's 1889 birth means the marriage could fall in any of these volumes. Search the groom index for Robert Whittle (and spelling variants), then inspect the bond/application/return for the bride's full name, age, residence, parents, bondsman and officiant. FamilySearch image pages timed out in this research session, so no entry has been transcribed.
+
+Source guide:
+- The Shy Genealogist, Russell County Marriages, volumes 3–8: https://theshygenealogist.wordpress.com/russell-county-resources/russell-county-marriages/
+
+No marriage between Robert Whittle and Matilda Rexroat has been confirmed.
