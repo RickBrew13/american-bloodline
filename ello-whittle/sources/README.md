@@ -202,3 +202,10 @@ See the [research-notes folder](../research-notes/) for full transcriptions, sou
 - [Gabriel and Martha Tucker 1850 household lead](../research-notes/2026-11-28-gabriel-martha-tucker-1850-household-parentage-lead.md)
 - [Susana Whittle, Robert and Harria lineage lead](../research-notes/2026-11-28-susana-whittle-robert-harria-lineage-lead.md)
 - [Stanton and Louvenia census/birth-record route](../research-notes/2026-11-26-stanton-louvenia-census-birth-date-route.md)
+
+
+### Harria Whittle and Lela Rainwater collateral family
+- [Rainwater Collection, Russell County marriage records](https://www.therainwatercollection.com/marriage.shtml) — Harria Whittle (47, widowed) married Lela Rainwater (23) on 30 December 1936, Russell County Marriage Book 35, p. 71; lists Harria's parents as Robert and Matilda Rexroat Whittle and Lela's parents as Monroe and Mary Baker Rainwater.
+- [Rainwater Collection, Kentucky Birth Records 1911–1940](https://www.therainwatercollection.com/birth.shtml) — Christine L. Whittle, born 3 February 1938, Russell County, mother Lela Rainwater (index entry; father not named).
+- [Rainwater Collection, “Rainwaters in the 1940 Census”](https://www.therainwatercollection.com/1940.shtml) — Casey County, ED 23-7, page 112B, line 54: Mary Rainwater (59), daughter Lela Whittle (27, married), granddaughter Christine Whittle (2); transcription from original census images.
+- [Full research note: Susana Whittle, Robert and Harria lineage lead](../research-notes/2026-11-28-susana-whittle-robert-harria-lineage-lead.md) — evaluates whether Robert Whittle (age 8 in 1850) and Matilda F. Rexroat (age 2 in 1850) were Harria's parents.
