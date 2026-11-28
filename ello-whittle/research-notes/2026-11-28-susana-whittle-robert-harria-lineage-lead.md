@@ -114,3 +114,22 @@ If Matilda F. Rexroat (age 2 in 1850) is the same Matilda Rexroat Whittle named 
 6. Compare the 1936 Harria Whittle marriage record with Matilda's death record or obituary.
 
 No Rexroat relationships have been attached to Avery's family tree.
+
+
+## 10. George Rexroat and Catherine Compton's 1828 marriage record located
+A Russell County marriage transcription in the Rainwater Collection gives:
+- **George Rexroat × Catherine Compton**
+- **25 September 1828**
+- Officiant: **James Browder**
+
+Source:
+- Rainwater Collection, Russell County Marriage Records, Book 1 transcription, reference PDF 2738: https://www.therainwatercollection.com/reference/ref2738.pdf
+
+This is independent marriage evidence for the couple named together in the 1850 Russell County census (George Rexroat, 46; Catharine Rexroat, 40). It supports the identification of the 1850 Catherine as **Catherine Compton**, the same mother named in the FamilySearch compiled profile for Joseph Austin Rexroat (1836–1886), which gives George Washington Rexroat and Catherine Compton as his parents and lists siblings including Mary J., John Ashley, Sarah Emaline and Jeremiah Franklin.
+
+FamilySearch compiled profile:
+https://ancestors.familysearch.org/en/MTCN-WZ2/joseph-austin-rexroat-1836-1886
+
+The marriage record confirms George and Catherine's marriage, but it does not name their children. The 1850 census places Matilda F. Rexroat, age 2, in their household; this makes her likely a daughter, but the relationship is not stated in the schedule. If she is the Matilda Rexroat Whittle named as Harria's mother in 1936, the path through George and Catherine is plausible but still needs a later census, marriage record to Robert Whittle, or Matilda's own death record.
+
+The older Adam Rexroat, age 79, in the 1850 household remains a possible father of George. Geneanet's compiled profile identifies George Washington Rexroat (1803–1886) as a son of Johann Adam Rexroat (about 1770–1859) and Sarah “Sally” McCord; the 1850 Adam's age and Pennsylvania birthplace are compatible, but no primary parent-child record has been found. Do not attach this generation as proven.
