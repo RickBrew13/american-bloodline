@@ -55,3 +55,11 @@ Sources:
 - The Shy Genealogist, Russell County Resources — 1880 Census: https://theshygenealogist.wordpress.com/2017/11/07/russell-county-resources-1880-census/
 - FamilySearch, United States Census, 1880, collection 1417683: https://www.familysearch.org/search/collection/1417683
 - Internet Archive, 1880 census microfilm T9-441, item 10thcensus0441unit: https://archive.org/stream/10thcensus0441unit
+
+
+## KDLA staff-search option for the 1878 birth entry — 28 November 2026
+KDLA's published Genealogical Reference Correspondence Policy confirms that Archives staff can search the Auditor's birth lists for **1874–1879**, which includes Cordelia's reported 1878 birth. The policy also states that staff can search indexed local records and county court records. This creates an alternative to obtaining Ancestry Library access or personally handling roll 994054: a targeted staff inquiry can request a search for Cordelia/Cordella Tucker, born 14 May 1878, Russell County, with a request to report the father, mother's maiden name, residence and remarks exactly as written.
+
+Official source: KDLA, *Genealogical Reference Correspondence Policy*: https://kdla.ky.gov/Documents/Genealogical%20Reference%20Correspondence%20Policy.PDF
+
+The KDLA website identifies the Archives reference phone as 502-564-1770 and email as KDLA.Archives@ky.gov. No inquiry has been sent and no fee paid. This remains an access-dependent step requiring the user's approval before contacting the institution.
