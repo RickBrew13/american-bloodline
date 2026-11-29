@@ -10,7 +10,7 @@ Jesse (Jessey) Doughman and Margery A. (Stiles) Doughman are now treated as Geor
 - Warren County marriage-consent index: “Doughman, Jessey / Stiles, Marger / 1862 / p. 118.” The original consent page (which might name a parent/guardian or witnesses) remains unchecked.
 - Edenton Cemetery inscription transcription calls “Margery A.” the wife of “Jessey Doughman” and gives years 1842–1914.
 - A county military-history compilation transcribes Jesse’s 1919 Ohio death certificate as widowed and names “George Doughman, Pleasant Plain, Ohio” as informant. It does not state that George was his son.
-- FamilySearch’s public contributor tree for Alton Clayton Doughman places George Franklin among Jesse and Margery’s ten children. This is a shared-tree assertion, not direct proof.
+- FamilySearch’s public contributor tree for Alton Clayton Doughman places George Franklin among Jesse and Margery’s multiple children. This is a shared-tree assertion, not direct proof.
 
 This combination makes the couple a reasonable working assignment but leaves an identity/relationship gap. George’s family stone gives 20 Jan 1864; the shared tree estimates 1863. The death certificate transcription reports Jesse age 56 in 1919 (implying birth about 1863), while the same military compilation says he enlisted in 1862 at age 20, and the family tree gives c.1842. Keep these age conflicts visible; do not silently choose one.
 

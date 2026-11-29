@@ -19,7 +19,7 @@ Jesse (Jessey) Doughman and Margery A. (Stiles) Doughman are now a **working par
 
 The combination makes Jesse and Margery plausible as George’s parents, but a documentary bridge is still missing. George’s family marker gives 20 Jan 1864; the contributor tree estimates 1863. Jesse’s 1919 death-certificate transcription gives age 56 (implying birth about 1863), while the same military compilation reports enlistment in 1862 at age 20, and the tree gives Jesse birth about 1842. Preserve all conflicts; do not silently harmonize them.
 
-The accessible FamilySearch page reports ten children in Jesse and Margery’s family, including George, William Ellsworth (1865–1951), an unnamed infant (1868), Mary Jane (1870–1930), Rachel A. (1872–1944), and Alton Clayton (1879–1936), plus five children not individually named on the accessible summary. These are **tree-reported sibling leads**, not independently verified parent-child links. George’s profile now lists the named leads with that qualification.
+The accessible FamilySearch page reports multiple children in Jesse and Margery’s family, including George, William Ellsworth (1865–1951), an unnamed infant (1868), Mary Jane (1870–1930), Rachel A. (1872–1944), and Alton Clayton (1879–1936), plus additional children not individually named on the accessible summary. These are **tree-reported sibling leads**, not independently verified parent-child links. George’s profile now lists the named leads with that qualification.
 
 ## Etta’s parentage and siblings
 
