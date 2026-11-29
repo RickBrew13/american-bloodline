@@ -34,3 +34,8 @@ The West Woodville family marker visibly names George F. Doughman (20 Jan 1864â€
 - For Etta: her own birth entry or an original pre-marriage census/marriage/death record naming parents; distinguish her from same-name Etta Longs.
 - For children: original census schedules and direct vital records for Stanley, Floyd, Myrtle, and Lola; identify Paul Edward and test the likely Myrtle connection.
 - The full Virgil register page is reported by the existing research note as $1 (Warren County Genealogical Society, $5 minimum) and has not been ordered; no paid records were purchased.
+
+
+## Correction to the first profile draft
+
+The initial draft misread the OHGenWeb side annotation and treated Paul Edward as a possible son of Myrtle, then listed him as an unresolved lead. Re-reading the cemetery index shows the annotation quotes Myrtleâ€™s 31 Dec 2006 email: Paul Edward Smith was her stillborn son; Myrtle was married to Joseph Smith. The profile and this note have been corrected. Paul is not listed as a child of George and Etta.
