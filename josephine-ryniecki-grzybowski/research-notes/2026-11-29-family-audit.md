@@ -26,11 +26,11 @@ Frank’s Find a Grave memorial 234343446 and Josephine’s 183817722 each repor
 - The FamilySearch 1920/1930/1940 indexes support the household, spouses, and children; no original census images were inspected.
 - A Warsaw/Mazowieckie Geneteka search for Jozefa/Józefa Ryniecka/Ryniecki in 1891–1895 returned no exact baptism match. Search was for indexed entries only; Geneteka coverage is incomplete.
 - A Warsaw Geneteka search for Franciszek Grzybowski in 1845–1870 produced six results total, only one shown as a Warsaw parish entry (1867); it is not identified as Frank Sr and is not attached. Searches for Albert Ryniecki in the same Warsaw index around 1850–1875 produced no results. Absence in those indexes does not prove a person or record did not exist.
-- The 1942 death-record index identifies Frank’s father by given name but not Frank’s mother. Josephine’s memorial does not name her mother. Further original Polish baptism/marriage records or Detroit civil/church records would be needed to identify the missing parents and siblings.
+- The 1942 death-record index identifies Frank’s father by given name but not Frank’s mother. Wladyslawa’s 1925 death-record transcription names her mother “Jozefa Rynski”; this is preserved as a name variant, not treated as an independently proven maiden-name identity. Josephine’s memorial does not name her mother. Further original Polish baptism/marriage records or Detroit civil/church records would be needed to identify the missing parents and siblings.
 
 ## Sources
 
 - [Frank Grzybowski, 1942 Michigan death record index](https://www.familysearch.org/ark:/61903/1:1:KFWC-1K9)
-- [1920 census index](https://www.familysearch.org/ark:/61903/1:1:MZWR-NP5) · [1930 census index](https://www.familysearch.org/ark:/61903/1:1:X791-Y2J) · [1940 census index](https://www.familysearch.org/ark:/61903/1:1:KH9N-FP4)
+- [1920 census index for Eleanora](https://www.familysearch.org/ark:/61903/1:1:MZWR-NP5) · [1920 census index for George, relationship “Brother”](https://www.familysearch.org/ark:/61903/1:1:MZWR-NPY) · [1930 census index](https://www.familysearch.org/ark:/61903/1:1:X791-Y2J) · [1940 census index](https://www.familysearch.org/ark:/61903/1:1:KH9N-FP4)
 - [Eleanore’s Social Security NUMIDENT index](https://www.familysearch.org/ark:/61903/1:1:6KQQ-TM2J)
-- [Frank memorial 234343446](https://www.findagrave.com/memorial/234343446/frank-grzybowski) · [Josephine memorial 183817722](https://www.findagrave.com/memorial/183817722/jozefa-grzybowski)
+- [Wladyslawa memorial / 1925 death-index transcription](https://www.findagrave.com/memorial/234343543/wladyslawa-grzybowski) · [Frank memorial 234343446](https://www.findagrave.com/memorial/234343446/frank-grzybowski) · [Josephine memorial 183817722](https://www.findagrave.com/memorial/183817722/jozefa-grzybowski)
