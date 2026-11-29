@@ -34,7 +34,7 @@ h2{font:700 clamp(18px,2.4vw,25px) var(--serif);color:var(--brown);margin:0;lett
 .generation-heading p{font-size:15px;color:var(--brown-soft);margin:3px 0 0}
 .surname-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;list-style:none;padding:0;margin:0}
 .surname-grid li{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 12px;text-align:center;background:var(--cream);border:1px solid rgba(176,141,87,.55);border-radius:3px;color:var(--brown);font:600 11px/1.45 var(--serif);letter-spacing:.045em;overflow-wrap:anywhere;box-shadow:0 2px 0 rgba(176,141,87,.13);transition:transform .18s ease,border-color .18s ease,background .18s ease}
-.surname-grid li:hover{transform:translateY(-2px);border-color:var(--gold);background:#fff}
+.surname-grid li a{display:flex;align-items:center;justify-content:center;width:100%;min-height:100%;color:inherit;text-decoration:none}.surname-grid li:hover{transform:translateY(-2px);border-color:var(--gold);background:#fff}
 footer{background:var(--ink);color:rgba(239,226,200,.62);text-align:center;padding:28px 18px;border-top:1px solid rgba(176,141,87,.3);font:11px var(--serif);letter-spacing:.14em}
 @media(max-width:560px){nav{padding:13px 17px}.nav-link{font-size:9px}.generation{padding:32px 0}.generation-heading{justify-content:flex-start;gap:13px}.roman{font-size:24px;min-width:54px;padding:8px 10px}.surname-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.surname-grid li{font-size:10px;min-height:44px;padding:8px 6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
