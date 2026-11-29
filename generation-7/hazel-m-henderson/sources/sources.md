@@ -6,3 +6,5 @@
 - Social Security NUMIDENT, Irene Jordan: https://www.familysearch.org/ark:/61903/1:1:6K39-36GN. Names Hazel M. Henderson as Irene’s mother.
 - Ohio Death Index, Irene Jordan: https://www.familysearch.org/ark:/61903/1:1:VKGJ-YYJ. Lists parents as Everhart/Henderson.
 - Find a Grave memorial for Irene Jordan, user-submitted family-member lead for Hazel Marie Henderson Everhart, 1895–1958. Not independently verified: https://www.findagrave.com/memorial/153879102/irene-jordan
+
+- No parent-naming source or verified childhood-household record for Hazel Henderson has been identified as of 29 November 2026; no proposed parents assigned.
