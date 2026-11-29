@@ -1,0 +1,8 @@
+# Source register — Jesse (Jessey) Doughman
+
+- Warren County Genealogical Society, marriages 1861–1867 index: “STILES, Marger / DOUGHMAN, Jesse / 1862 / p. 50.” Derivative index to an abstract; original register not inspected. https://wcgsoh.org/Marriages-1861-1867-Brides.htm
+- Warren County Genealogical Society, marriage-consent index 1803–1903: “Doughman, Jessey / Stiles, Marger / 1862 / p. 118.” Underlying consent page not inspected; may identify parent/guardian and witnesses. https://www.wcgsoh.org/marriageconsents.htm
+- Warren County OHGenWeb, “Civil War Soldiers & Sailors,” Jesse/Jessey Doughman entry: compiled service summary, pension details, and transcription of Ohio Death Certificate #36959 (1919); reports age 56, widowed, died Wayne Township, buried Edenton, George Doughman of Pleasant Plain as informant. Secondary transcription, not original certificate/service record. https://warren.ohgenweb.org/military/cwd.htm
+- Clermont County Genealogical Society, Edenton Cemetery “New Inscriptions”: transcription “Margery A. wife of Jessey Doughman, 1842–1914.” https://sites.rootsweb.com/~ohclecgs/cemeteries/edenton/newinscriptions.html
+- FamilySearch contributor tree for Alton Clayton Doughman: lists Jesse and Margery as parents and George Franklin among the children. Shared-tree evidence only. https://ancestors.familysearch.org/en/9VQ3-BQ8/alton-clayton-doughman-1879-1936
+- Blanchester Area Historical Society, 1908 Woodville School photograph. Caption names Stanley, Frank, and Virgil Doughman, but does not identify Jesse or establish relationships. https://www.facebook.com/groups/blanchesterohiohistoryandgenealogy/posts/2602284783405054/

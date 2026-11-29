@@ -1,41 +1,55 @@
-# George F. Doughman and Etta May (Long) Doughman — source review
+# George F. Doughman and Etta May (Long) Doughman — family and parentage review
 
-Research date: 29 November 2026. No Google Docs were edited. The existing Generation VII couple card remains unchanged. No Gen VIII parent couple was added because neither spouse’s own parents are sufficiently established.
+Research date: 29 November 2026. No Google Docs were edited. The Generation VII couple card and count remain unchanged.
 
 ## Direct parent evidence for Virgil
 
 - The Warren County, Ohio, Probate Birth Register, vol. 3, p. 41, as transcribed by the Warren County Genealogical Society, lists “Doughman | Wm. Virgil Harley Dewey | 1898 | 41 | Doughman, George F. | Doughman, Etta May.” This is a register index entry; the original register page was not inspected.
-- FamilySearch’s index to Virgil’s 24 May 1941 Ohio death record (file 28362; https://www.familysearch.org/ark:/61903/1:1:XZK8-NM8) lists father George Doughman and mother Etta May Long. The certificate image was not inspected. These two records provide support for George and Etta as Virgil’s parents and for Long as Etta’s reported maiden name. Neither identifies George’s parents or Etta’s parents.
+- FamilySearch’s index to Virgil’s 24 May 1941 Ohio death record (file 28362, https://www.familysearch.org/ark:/61903/1:1:XZK8-NM8) lists father George Doughman and mother Etta May Long. The certificate image was not inspected. These two index entries support George and Etta as Virgil’s parents and support Long as Etta’s reported maiden name. Neither identifies George’s or Etta’s own parents.
 
-## George’s parent and sibling leads
+## George’s probable parents and sibling leads
 
-A public FamilySearch contributor-tree page for Alton Clayton Doughman (9VQ3-BQ8; https://ancestors.familysearch.org/en/9VQ3-BQ8/alton-clayton-doughman-1879-1936) lists Jesse E. Doughman and Margery A. “Margie” Stiles as Alton’s parents and George Franklin Doughman among ten siblings. It gives George birth year 1863, while the West Woodville family stone reads 20 Jan 1864. This page is a shared-tree compilation. No birth, census, probate, marriage, or death record directly linking George to Jesse and Margery was located in this review. Keep Jesse/Margery as a lead and leave George’s public parent boxes unknown. The shared tree’s further sibling names include William Ellsworth, an unnamed Doughman who died in 1868, Mary Jane, Rachel A., and five additional children; none was independently bridged to George here.
+Jesse (Jessey) Doughman and Margery A. (Stiles) Doughman are now a **working parent assignment at about 65% confidence**, not a proven relationship. The evidence is indirect:
+
+- Warren County marriage index: “STILES, Marger / DOUGHMAN, Jesse / 1862 / p. 50.”
+- Warren County marriage-consent index: “Doughman, Jessey / Stiles, Marger / 1862 / p. 118.” The original consent-book page has not been inspected; it may name a parent/guardian or witnesses.
+- Clermont County cemetery-inscription transcription: “Margery A. wife of Jessey Doughman, 1842–1914.” The stone image itself was not inspected.
+- Warren County OHGenWeb’s military compilation transcribes Jesse’s 1919 Ohio death certificate as widowed and names “George Doughman, Pleasant Plain, Ohio” as informant. The transcription does not state that George was Jesse’s son.
+- A FamilySearch contributor-tree page for Alton Clayton Doughman (9VQ3-BQ8, https://ancestors.familysearch.org/en/9VQ3-BQ8/alton-clayton-doughman-1879-1936) places George Franklin in Jesse and Margery’s family. This is shared-tree evidence, not a parent-naming record.
+
+The combination makes Jesse and Margery plausible as George’s parents, but a documentary bridge is still missing. George’s family marker gives 20 Jan 1864; the contributor tree estimates 1863. Jesse’s 1919 death-certificate transcription gives age 56 (implying birth about 1863), while the same military compilation reports enlistment in 1862 at age 20, and the tree gives Jesse birth about 1842. Preserve all conflicts; do not silently harmonize them.
+
+The accessible FamilySearch page reports ten children in Jesse and Margery’s family, including George, William Ellsworth (1865–1951), an unnamed infant (1868), Mary Jane (1870–1930), Rachel A. (1872–1944), and Alton Clayton (1879–1936), plus five children not individually named on the accessible summary. These are **tree-reported sibling leads**, not independently verified parent-child links. George’s profile now lists the named leads with that qualification.
 
 ## Etta’s parentage and siblings
 
-Etta’s maiden name Long comes from Virgil’s 1941 death index and is consistent with the birth-register index’s name Etta May Doughman. The family marker gives her dates as 25 Mar 1874–26 Oct 1932. No independent birth, marriage, death, or census record tying Etta to a named Long parent couple or siblings was located in the accessible material reviewed. Do not attach same-surname Ohio Long families by name/date proximity alone.
+Etta’s parents and siblings remain unknown. Her maiden name Long comes from Virgil’s 1941 death index. The family marker reports Etta’s dates as 25 Mar 1874–26 Oct 1932. The Warren County Genealogical Society’s online child-birth index for 1872–1879 was checked for Etta Long and has no matching entry. This is only a bounded result from one county’s index; it does not establish where she was born or prove records are absent elsewhere. Do not attach same-surname Long families by name or locality alone.
 
-## George and Etta’s reported children; other leads
+## George and Etta’s children and related leads
 
-- Virgil: strongest link; two parent-naming record indexes noted above.
-- Stanley M. and Floyd F.: listed in the FamilySearch shared tree and existing research. They served in the same military company as Virgil, but service in the same company alone does not establish sibling relationship. No direct parent-naming record was reviewed here.
-- Myrtle (Doughman) Smith: family marker includes Myrtle’s name/dates (10 May 1906–24 Dec 1930) on the same monument and the shared tree lists her among the family. The marker itself does not state that she was George and Etta’s daughter; no independent parent-naming record was reviewed. Keep relationship qualified.
-- Lola (born 1912): FamilySearch shared-tree lead; her profile cites a 1920 census household but the original image and an independent parent-naming record were not inspected.
-- Mamie Doughman (1913–1978) and Leona Marjorie Doughman (1916–1996): additional shared-tree leads only.
-- Paul Edward: the right end of the shared family marker, directly below Myrtle Smith’s panel, reads “SON PAUL EDWARD.” No dates or parent names appear. Its layout suggests a possible son of Myrtle, but that is not established. Do not add Paul to George/Etta’s children based solely on this inscription. No identifying birth, death, or obituary record was located in this search.
+- Virgil: strongest link; the two parent-naming index entries above.
+- Stanley M. and Floyd F.: reported in the FamilySearch shared tree and earlier research; serving in the same WWI company as Virgil does not prove siblinghood. No parent-naming record was inspected in this review.
+- Myrtle (Doughman) Smith: the family marker gives her name and dates (10 May 1906–24 Dec 1930) but does not state her parentage. Shared-tree and census-household leads remain qualified.
+- Lola (born 1912): the FamilySearch contributor tree links her to George/Etta and cites a 1920 household index; the census image and relationship column were not directly inspected.
+- Mamie Doughman (1913–1978) and Leona Marjorie Doughman (1916–1996): shared-tree-only leads.
+- A 1908 Woodville School group-photo caption lists Stanley, Frank, and Virgil Doughman as students. The photo is not proof of siblinghood; Frank is not added as a child from this caption alone.
 
-## Marker, image, and dates
+## Paul Edward correction
 
-The West Woodville family marker visibly names George F. Doughman (20 Jan 1864–6 Jan 1943), Etta May (25 Mar 1874–26 Oct 1932), and Myrtle Smith (10 May 1906–24 Dec 1930). It also bears “SON PAUL EDWARD” at the right end. The stone does not state the parent-child relationships among them. The existing photo’s folder/source label and OHGenWeb page date the photo 29 Dec 2006; the image EXIF date is 18 Dec 2006. Both public profiles now use the shared marker as an explicitly labeled cemetery image, not as a portrait, with the discrepancy preserved. Photo page: https://warren.ohgenweb.org/Cemetery/westwoodville/da.htm#VirgilDoughman
+The OHGenWeb West Woodville cemetery index annotates a 31 Dec 2006 email from Myrtle Doughman Smith. It says she was buried with her stillborn son Paul Edward and was married to Joseph Smith, brother of Estie Smith. This resolves the side inscription “Son Paul Edward Smith” as Myrtle’s child, not a child of George and Etta. The email is family testimony quoted by the cemetery index, not a vital record and not proof of Myrtle’s parentage. The correction has been published on both profiles.
 
-## Next evidence to seek
+## Photographs and dates
 
-- For George: original 1870/1880 census household if identity can be bridged from the Warren County adult to Jesse and Margery; birth, marriage, probate, or death record naming his parents. Resolve 1863 tree estimate vs 20 Jan 1864 marker.
-- For Etta: her own birth entry or an original pre-marriage census/marriage/death record naming parents; distinguish her from same-name Etta Longs.
-- For children: original census schedules and direct vital records for Stanley, Floyd, Myrtle, and Lola; identify Paul Edward and test the likely Myrtle connection.
-- The full Virgil register page is reported by the existing research note as $1 (Warren County Genealogical Society, $5 minimum) and has not been ordered; no paid records were purchased.
+The shared family marker names George, Etta, and Myrtle; the image’s OHGenWeb listing attributes it to Cheryl Jordan and dates the photo 29 Dec 2006, while the embedded EXIF reads 18 Dec 2006. Both dates remain attributed and unresolved. The shared stone is a cemetery monument, not a portrait.
 
+A separate 1908 Woodville School group photograph is posted by the Blanchester, Ohio History and Genealogy group with credit “Courtesy of Blanchester Area Historical Society” (https://www.facebook.com/groups/blanchesterohiohistoryandgenealogy/posts/2602284783405054/). Its caption lists Mabel Long and, in a second row, Stanley, Frank, and Virgil Doughman. It does not identify George, Etta, or the parentage of any student. The profiles link to the source rather than re-hosting the historical society’s image.
 
-## Correction to the first profile draft
+## Next high-value records
 
-The initial draft misread the OHGenWeb side annotation and treated Paul Edward as a possible son of Myrtle, then listed him as an unresolved lead. Re-reading the cemetery index shows the annotation quotes Myrtle’s 31 Dec 2006 email: Paul Edward Smith was her stillborn son; Myrtle was married to Joseph Smith. The profile and this note have been corrected. Paul is not listed as a child of George and Etta.
+1. Inspect Warren County marriage-consent book p. 118 for Jesse/Jessey Doughman and Marger Stiles; it may identify the person who consented and witnesses.
+2. Locate and inspect Jesse/Margery’s 1870/1880 census households to test the reported children.
+3. Inspect Ohio Death Certificate #36959 (1919) and the 79th Ohio Infantry service/pension file; verify Jesse’s age and whether the informant’s relationship is stated.
+4. Search Etta in pre-marriage censuses and vital records in her actual place of birth; current evidence does not identify her parents or siblings.
+5. Inspect original census/vital records for Stanley, Floyd, Myrtle, and Lola; keep Frank as a photo caption lead only.
+
+The full Virgil birth-register page is available by paid copy through the Warren County Genealogical Society; it has not been ordered, and no paid records were purchased.
