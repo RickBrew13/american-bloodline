@@ -1,0 +1,8 @@
+# Source register — George F. Doughman
+
+- Warren County, Ohio, Probate Birth Register, vol. 3, p. 41, Warren County Genealogical Society index: “Doughman | Wm. Virgil Harley Dewey | 1898 | 41 | Doughman, George F. | Doughman, Etta May.” Index entry reviewed; original page not inspected.
+- William Virgil Harley Dewey Doughman, “Ohio, Deaths, 1908–1953,” 24 May 1941, file 28362: https://www.familysearch.org/ark:/61903/1:1:XZK8-NM8 — index names George Doughman as father and Etta May Long as mother; certificate image not inspected.
+- West Woodville Cemetery photo index, Doughman entry: https://warren.ohgenweb.org/Cemetery/westwoodville/da.htm#VirgilDoughman — contributed family-stone photo naming George F., Etta May, Myrtle Smith; photo page dates to 29 Dec 2006. Image EXIF says 18 Dec 2006. Marker adds “SON PAUL EDWARD” beneath Myrtle’s panel; no relationship/date established.
+- Alton Clayton Doughman, FamilySearch public contributor-tree profile: https://ancestors.familysearch.org/en/9VQ3-BQ8/alton-clayton-doughman-1879-1936 — lists Jesse E. Doughman and Margery A. “Margie” Stiles as parents and George Franklin among siblings; shared-tree clue only, not a direct George parent record.
+- William Virgil Harley Dewey Doughman, FamilySearch public contributor-tree profile: https://ancestors.familysearch.org/en/L677-3CX/william-virgil-harley-dewey-doughman-1898-1941 — group of siblings and parents is tree data, not a contemporaneous record.
+- Existing Ohio WWI service records indicate Stanley, Floyd, and Virgil served in the same company; this is not proof of sibling relationships.
