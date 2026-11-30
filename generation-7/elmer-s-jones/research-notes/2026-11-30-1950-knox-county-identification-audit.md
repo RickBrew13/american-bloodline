@@ -13,7 +13,7 @@ The page lists:
 - Doris Jones, daughter, age 12, born Indiana.
 - Warren Jones, son, age 9, born Indiana.
 
-The NARA machine-extracted index gives several names on the same sheet as OCR errors; these household readings above were taken from the handwritten original image. The image does not supply Elmer's parents or Bessie's maiden name.
+The NARA machine-extracted index gives several names on the same sheet as OCR errors; these household readings above were taken from the handwritten original image. The image does not supply Elmer's parents or Bessie's maiden name. A full-resolution copy is preserved at [the Elmer project archive](../documents/1950-census-washington-knox-elmer-jones.jpg).
 
 **Source:** [NARA 1950 Census search for Elmer Jones, Knox County, Indiana](https://1950census.archives.gov/search/?state=IN&county=Knox&name=Elmer%20Jones); [original population schedule image, ED 42-59, sheet 24](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-114594%2F43290879-Indiana-114594-0026.jpg/full/1500,/0/default.jpg). NARA's search-result metadata identifies the same image as schedule 1540152, ED 42-59. A copy is preserved at [Elmer's project document archive](../documents/1950-census-washington-knox-elmer-jones.jpg).
 
