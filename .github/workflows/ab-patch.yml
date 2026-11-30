@@ -1,23 +1,11 @@
-name: ab-patch
-on:
-  push:
-    paths:
-      - "_patch/queue.json"
+name: ab-patch (retired)
+# Retired 30 Nov 2026 after the Generation 5 research pass completed.
+# Kept for reference only; no longer triggers on push.
+on: workflow_dispatch
 permissions:
-  contents: write
+  contents: read
 jobs:
-  patch:
+  noop:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - name: Apply research patch
-        run: python3 _patch/apply.py _patch/queue.json
-      - name: Commit
-        run: |
-          git config user.name "ab-patch-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A
-          git commit -m "Apply research patch batch" || echo "nothing to commit"
-          git push
+      - run: echo 'Retired. See _patch/ for the one-off research patch tooling.'
