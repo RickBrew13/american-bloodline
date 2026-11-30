@@ -28,15 +28,9 @@ def apply_queue(qpath='_patch/queue.json'):
         print('NOTES',np)
 
         p=f'{slug}/index.html'
-        if item.get('restore_from'):
-            import subprocess
-            src=item['restore_from']
-            out=subprocess.run(['git','show',f'{src}:{p}'],capture_output=True,text=True)
-            if out.returncode==0 and out.stdout:
-                open(p,'w',encoding='utf-8').write(out.stdout)
-                print('RESTORED',p,'from',src)
-            else:
-                print('NORESTORE',p,out.stderr[:100])
+        if item.get('write_content'):
+            open(p,'w',encoding='utf-8').write(item['write_content'])
+            print('WROTE',p)
         if not os.path.exists(p):
             print('MISSING',p); continue
         h=open(p,encoding='utf-8').read(); orig=h
