@@ -36,6 +36,13 @@ def apply_queue(qpath='_patch/queue.json'):
         srcs=['<li>'+linkify(s)+'</li>' for s in md_section(md,'Sources')]
         notes=['<li>'+linkify(s)+'</li>' for s in md_section(md,'Findings')+md_section(md,'Still unresolved')]
 
+        for r in item.get('replace', []):
+            if r['old'] in h:
+                h = h.replace(r['old'], r['new'], 1)
+                print('REPLACED', p)
+            else:
+                print('NOREPLACE', p, r['old'][:50])
+
         for anchor,close,payload in [(sa,sc,''.join(srcs)),(na,nc,''.join(notes))]:
             if not payload: continue
             i=h.find(anchor)
