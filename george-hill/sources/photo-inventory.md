@@ -1,0 +1,1 @@
+# Photo inventory — George Hill\n\nNo verified portrait or identifiable grave marker. FamilySearch compiled George profile PJ7G-GV9 has zero historical source attachments and no photos/memories. Find a Grave searches for George Hill (reported 1820–1907), exact dates and Milford/Clermont locality found no matching memorial. Same-name results excluded.\n

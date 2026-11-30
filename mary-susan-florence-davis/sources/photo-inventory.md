@@ -1,0 +1,1 @@
+# Photo inventory — Mary Susan (Florence) Hill\n\nNo verified portrait or individually identified headstone. Find a Grave 143251004 expressly says No grave photo; the gallery includes census/document uploads. None is identified as a portrait or grave-marker photo.\n

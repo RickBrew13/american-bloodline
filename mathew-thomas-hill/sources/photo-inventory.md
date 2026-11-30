@@ -1,0 +1,1 @@
+# Photo inventory — Mathew Thomas Hill\n\nNo verified portrait or identifiable grave marker. Find a Grave 278784508 expressly says No grave photo and Burial Details Unknown. The one uploaded image is a record-like scan, not evidence of a portrait. The veteran headstone record is a document about a presumed burial, not a grave photograph.\n
