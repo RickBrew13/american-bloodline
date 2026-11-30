@@ -11,7 +11,7 @@
 - No source-backed parent couple or sibling for Nancy was identified. Search results for Nancy Hall with a birth range around 1895–1899 and a Vigo County residence did not surface a plausible family record; this broad query is not an exhaustive search and does not rule out records under another name/place.
 - No marriage record for Nancy Hall and Elmer Jones and no death record for Nancy were found in the sources reviewed. Her death before the 1930 enumeration is an inference from the project's transcription that Elmer was then widowed, not a located death record; date, place, and burial remain unknown.
 - The Vigo County Public Library's public database advertises Vigo County marriage records from 1818–1958. Its server-side search could not be submitted through the available route in this follow-up, so no negative marriage-index result is claimed.
-- The later FamilySearch search-result lead for an Elmer Jones in Knox County in 1950 (spouse Bessie; children Doris and Warren) is not evidence about Nancy or a second marriage until Elmer's identity continuity is verified. Keep it separate from Nancy's established family.
+- A later review of the NARA 1950 original census schedule (ED 42-59, sheet 24, household 220) found an Elmer Jones, age 58, born Indiana, in Washington Township, Knox County, with wife Bessie and children Doris (12) and Warren (9). His age and locality make him a strong probable match (~75%) to the Elmer recorded widowed in 1930, but an intervening identity bridge is still missing. This later household does not identify Nancy Hall's parents, siblings, marriage, death, or burial, and its younger children are not assigned to her.
 
 ## Next steps
 
