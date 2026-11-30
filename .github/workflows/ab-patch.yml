@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Apply research patch
         run: python3 _patch/apply.py _patch/queue.json
       - name: Commit
