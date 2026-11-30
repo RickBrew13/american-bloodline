@@ -15,7 +15,9 @@ The page lists:
 
 The NARA machine-extracted index gives several names on the same sheet as OCR errors; these household readings above were taken from the handwritten original image. The image does not supply Elmer's parents or Bessie's maiden name.
 
-**Source:** [NARA 1950 Census search for Elmer Jones, Knox County, Indiana](https://1950census.archives.gov/search/?state=IN&county=Knox&name=Elmer%20Jones); [original population schedule image, ED 42-59, sheet 24](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-114594%2F43290879-Indiana-114594-0026.jpg/full/1500,/0/default.jpg). NARA's search-result metadata identifies the same image as schedule 1540152, ED 42-59.
+**Source:** [NARA 1950 Census search for Elmer Jones, Knox County, Indiana](https://1950census.archives.gov/search/?state=IN&county=Knox&name=Elmer%20Jones); [original population schedule image, ED 42-59, sheet 24](https://1950census.archives.gov/iiif/2/1950census%2F43290879-Indiana%2F43290879-Indiana-114594%2F43290879-Indiana-114594-0026.jpg/full/1500,/0/default.jpg). NARA's search-result metadata identifies the same image as schedule 1540152, ED 42-59. A copy is preserved at [Elmer's project document archive](../documents/1950-census-washington-knox-elmer-jones.jpg).
+
+FamilySearch’s 1950 census search result for Warren Jones, born about 1941 in Indiana, independently indexes Bessie Jones and Elmer Jones as his parents in this same Knox County household. This supports the internal 1950 family grouping; it does not itself bridge the adult Elmer to the 1930 widower. [FamilySearch search result](https://www.familysearch.org/search/record/results?count=50&q.givenName=Warren&q.surname=Jones&q.birthLikeDate.from=1940&q.birthLikeDate.to=1942&q.birthLikePlace=Indiana)
 
 ## Relationship to the Elmer in the 1930 project transcription
 
