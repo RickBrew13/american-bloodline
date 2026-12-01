@@ -17,8 +17,12 @@ The Gen VII profile of Hiram Marcum links this person and spouse Jarvis Marcum a
 
 ## Dates, burial, image
 
-The dates and burial place above come from the Find a Grave memorial and, where specifically described, the grave marker image. The displayed image is the memorial image and its type/uncertainty are stated in its caption. The source host blocks direct archival download from this session; the image remains hotlinked to the source rather than represented as a locally archived photograph.
+Dates and burial are attributed to the cited Find a Grave memorial and, where a dated marker is present, checked against its inscription. All photographs/documents located on the memorial photo tabs were downloaded, checked visually, archived in this person folder, and credited in `img/README.md` or the corresponding document transcription. Profile image selection follows the project convention: identified family/portrait photo where available; otherwise the correctly dated personal grave marker. Separate surname stones are retained in galleries but not mislabeled as personal markers.
 
 ## Next records
 
 Seek original household census images, birth/death certificates, marriage records, and local obituary/newspaper accounts that identify this couple’s children and relationship to Hiram Marcum. Preserve source wording and dates when records conflict. Do not infer a parent link solely from shared surnames.
+
+## Complete photo review — 1 Dec 2026
+
+All three items in Jemima’s Find a Grave photo tab were examined and archived. The 2021 couple photo is captioned as Jarvis and Jemima; the 2009 shared headstone image has their matching names and dates; the 2015 black-and-white portrait shows an older woman and has the caption “Rest in peace Mrs. Marcum.” It is a possible portrait associated with this memorial, not an independent identity proof. No separate original vital, census, or marriage record for Jemima was obtained in this pass.

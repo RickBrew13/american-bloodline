@@ -1,7 +1,5 @@
-# Image source note — Jarvis Marcum
+# Jarvis Marcum — image archive and provenance
 
-Shared couple photo: https://images.findagrave.com/photos/2022/69/39802306_20fb3904-d29b-453e-a62e-9698e18fa5ad.jpeg?size=photos250
-
-Find a Grave’s photo caption identifies the pictured couple as “Great Great grandpa Jarvis and Great Great grandma Jemima Marcum”; contributor dpbray added it 10 March 2022. It is a family-attributed couple photograph, not an independently verified individual portrait. The image is hotlinked because Find a Grave blocked direct archival download in this session.
-
-A 2009 marker photo on Jarvis’s memorial has inscriptions for different Jarvis/Jemima dates (1879–1963 and 1845–1996), so it is explicitly excluded from this profile.
+- `family-photos/Jarvis-and-Jemima-Marcum-couple-photo.jpg`: Find a Grave photo tab for memorial 39802306. Caption on source: “Great Great grandpa Jarvis and Great Great grandma Jemima Marcum”; contributor dpbray, added 10 Mar 2022. This is a family-attributed couple photograph. It is used as Jarvis’s profile image and is archived under both spouses for convenience. Source: https://www.findagrave.com/memorial/39802306/jarvis-marcum/photo
+- `headstones/Jarvis-and-Jemima-Marcum-shared-marker.jpg`: Find a Grave memorial 39802306 photo, added by Kenneth A. Allgood 23 Jul 2009. Visible inscription identifies Jemima S. (9 Nov 1875–11 Sep 1950) and Jarvis (6 Aug 1871–10 Aug 1965), “In loving memory of Mammy and Pa.” The marker is correct for this couple and the inscription agrees with the linked cemetery memorial dates. Source: https://www.findagrave.com/memorial/39802306/jarvis-marcum/photo
+- `../documents/clippings/Ancestry-photo-of-America-Marcum-Linden-diary-excerpt.jpg`: screenshot of a historical family-history clipping attached to the same memorial by dpbray49 on 24 Oct 2021. It cites Dr. John J. Dickey’s diary and recounts America Marcum Linden’s account of her Marcum relatives. The connection of the account’s Hiram/Thomas Marcums to this Jarvis line is not established; preserved as a collateral lead, not used to prove this profile’s relationships. See the dated transcript in `../documents/clippings/Ancestry-photo-of-America-Marcum-Linden-diary-excerpt-transcription.md`.

@@ -1,5 +1,4 @@
-# Image source note — Angeline Cornett Owens
+# Angeline Cornett Owens — image archive and provenance
 
-The profile displays the image at the original Find a Grave URL: https://images.findagrave.com/photos/2012/166/82980740_133978050671.jpg?size=photos250
-
-Attribution and limits: Angeline Owens grave-marker photograph, credited to SWF on Find a Grave. Dates are shown on the stone/memorial; this is a marker, not a portrait. The image is not mirrored in this folder because Find a Grave’s image host blocked direct archival retrieval during the review; the profile links to the hosted source. Do not treat the visual identification as stronger than the memorial association.
+- `headstones/Angeline-Cornett-Owens-marker.jpg`: Find a Grave memorial 82980740 marker photo; contributor SWF, 15 Jun 2012. Inscription reads Angeline Owens, Oct. 18, 1880–Aug. 2, 1952. Used as profile image; no verified portrait was located. Source: https://www.findagrave.com/memorial/82980740/angeline-owens/photo
+- `headstones/Owens-family-surname-marker.jpg`: separate family surname stone in the same photo tab; contributor SWF, 15 Jun 2012. It is not an individual marker. Source: https://www.findagrave.com/memorial/82980740/angeline-owens/photo

@@ -1,7 +1,5 @@
-# Image source note — Jemima Spurlock Marcum
+# Jemima Spurlock Marcum — image archive and provenance
 
-Possible portrait: https://images.findagrave.com/photos/2015/261/39802342_1442687996.jpg?size=photos250
-
-This black-and-white photograph shows an older woman. Find a Grave’s Jemima memorial photo tab captions it “Rest in peace Mrs. Marcum” and credits it to contributor Combs26 (19 September 2015). Treat its identification as an attributed memorial association, not a separately verified identification. The image is hotlinked because Find a Grave blocked direct archival download in this session.
-
-The same photo tab also displays a shared Jarvis–Jemima photograph with a caption identifying them as “Great Great grandpa Jarvis and Great Great grandma Jemima Marcum”; that image is documented in Jarvis’s source notes and profile.
+- `family-photos/Jarvis-and-Jemima-Marcum-couple-photo.jpg`: Find a Grave photo tab for memorial 39802342. Caption: “Great Great grandpa Jarvis and Great Great grandma Jemima Marcum”; contributor Veronica Jean Brown, added 7 Jun 2021. The same photo is in Jarvis’s memorial, credited there to dpbray. Family-attributed couple photograph, not independently identified. Source: https://www.findagrave.com/memorial/39802342/jemima-marcum/photo
+- `portraits/Jemima-Spurlock-Marcum-possible-portrait.jpg`: black-and-white image of an older woman attached to this memorial photo tab; caption “Rest in peace Mrs. Marcum,” contributor Combs26, added 19 Sep 2015. Likely portrait association, but the caption does not give her full identity; label as possible rather than certain. Source: https://www.findagrave.com/memorial/39802342/jemima-marcum/photo
+- `headstones/Jarvis-and-Jemima-Marcum-shared-marker.jpg`: Find a Grave memorial photo visibly names both people and dates; source added by Kenneth A. Allgood, 23 Jul 2009. It is the shared cemetery marker and confirms the couple-specific stone. Source: https://www.findagrave.com/memorial/39802342/jemima-marcum/photo

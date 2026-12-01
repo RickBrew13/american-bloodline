@@ -17,8 +17,15 @@ The Gen VII profile of Bertha Owens Marcum links this person and spouse Elbert B
 
 ## Dates, burial, image
 
-The dates and burial place above come from the Find a Grave memorial and, where specifically described, the grave marker image. The displayed image is the memorial image and its type/uncertainty are stated in its caption. The source host blocks direct archival download from this session; the image remains hotlinked to the source rather than represented as a locally archived photograph.
+Dates and burial are attributed to the cited Find a Grave memorial and, where a dated marker is present, checked against its inscription. All photographs/documents located on the memorial photo tabs were downloaded, checked visually, archived in this person folder, and credited in `img/README.md` or the corresponding document transcription. Profile image selection follows the project convention: identified family/portrait photo where available; otherwise the correctly dated personal grave marker. Separate surname stones are retained in galleries but not mislabeled as personal markers.
 
 ## Next records
 
 Seek original household census images, birth/death certificates, marriage records, and local obituary/newspaper accounts that identify this couple’s children and relationship to Bertha Owens Marcum. Preserve source wording and dates when records conflict. Do not infer a parent link solely from shared surnames.
+
+## Image and record audit — 1 Dec 2026
+
+All three photos attached to Angeline’s Find a Grave memorial were examined and archived: her dated individual marker, the separate Owens surname stone, and a photographed Kentucky death certificate. The certificate image supplies the reported birth/death details and parents William Cornett and Martha Combs. The record image was posted to the memorial by SWF on 7 Jul 2022; it was retrieved and archived from that attached photo and is not a new certified state copy. The death certificate materially supports Angeline’s identity and her parent assignment. The Perry County marriage-book transcription names the bride “Fannie Angeline Cornett” and groom Elbert B. Owens, married 7 Dec 1899; preserve that as a derivative transcript until the original book/license is inspected.
+
+
+**Parent identity confidence:** about 90% that Fannie Angeline’s parents were William Cornett and Martha Combs as written on the 1952 death certificate image. The expansion of “William Cornett” to “William Grigsby Cornett” (the identity on the Find a Grave family-group page) is lower confidence, about 75%, pending an original bridge. The marriage-book transcription plus the death record strongly support that Fannie Angeline Cornett and Angeline/Fannie Angeline Owens are the same woman.

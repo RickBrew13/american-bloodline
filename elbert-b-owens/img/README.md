@@ -1,5 +1,4 @@
-# Image source note — Elbert B. Owens
+# Elbert B. Owens — image archive and provenance
 
-The profile displays the image at the original Find a Grave URL: https://images.findagrave.com/photos/2012/166/82980761_133978043114.jpg?size=photos250
-
-Attribution and limits: Elbert B. Owens grave-marker photograph, credited to SWF on Find a Grave. Dates are taken from the stone/memorial; this is a marker, not a portrait. The image is not mirrored in this folder because Find a Grave’s image host blocked direct archival retrieval during the review; the profile links to the hosted source. Do not treat the visual identification as stronger than the memorial association.
+- `headstones/Elbert-B-Owens-marker.jpg`: marker photo on Find a Grave memorial 82980761; contributor SWF, 15 Jun 2012. Inscription reads Elbert B. Owens, Nov. 5, 1876–Oct. 7, 1948. Used as profile image because no verified portrait was located. Source: https://www.findagrave.com/memorial/82980761/elbert_b-owens/photo
+- `headstones/Owens-family-surname-marker.jpg`: separate Owens surname stone in the same memorial photo tab; contributor SWF, 15 Jun 2012. It is not an individual grave marker and does not prove relationships by itself. Source: https://www.findagrave.com/memorial/82980761/elbert_b-owens/photo
