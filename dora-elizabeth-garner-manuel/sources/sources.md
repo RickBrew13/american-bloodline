@@ -1,0 +1,6 @@
+# Dora Elizabeth Garner Manuel — sources and evidence
+
+- [Edna Mae Garner Moore, Find a Grave memorial 119984378](https://www.findagrave.com/memorial/119984378/edna-mae-moore) — lists Dora Garner Manuel as Edna’s mother; links Nellie Marie Garner Frank and Talmadge Wade Garner as siblings.
+- [Edna Mae Garner, FamilySearch public profile L561-2ZP](https://ancestors.familysearch.org/en/L561-2ZP/edna-mae-garner-1902-1992) — lists Dora Elizabeth Garner as mother and father as Unknown Male; source titles include North Carolina birth index, 1920 census, and county marriage. The cited original images were not inspected.
+- [Dora Elizabeth Garner, FamilySearch public profile LVWQ-7TR](https://ancestors.familysearch.org/en/LVWQ-7TR/dora-elizabeth-garner-1875-1964) — reports birth/death dates, parents Richard Page Garner and Lundy Carrick, spouse entries including Buck Garner, marriage to George Washington Manuel Jr (8 May 1915), and children including Edna. Collaborative profile; cited record images not independently audited.
+- [1950 U.S. census, Edna Moore, FamilySearch 6FM9-P9C9](https://www.familysearch.org/ark:/61903/1:1:6FM9-P9C9) — lists Edna in Wiley J. Moore’s household as wife, but supplies no parentage.
