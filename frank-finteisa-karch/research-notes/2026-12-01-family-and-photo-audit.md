@@ -4,7 +4,7 @@
 
 ## Name and parentage
 
-The SortedByName page transcribes Mari Karch Lavanier’s 1942 and 1943 SS-5 applications (Forms 65330125679 and 65330125680) as naming her father “Frank Karch,” while the public FamilySearch tree uses “Finteisa Karch.” The family project identifies him as Frank Finteisa Karch. No original SS-5 form or other original record has been read, the source forms are preserved as written while this profile uses the family-identified full name. The profile uses Frank Karch as a source-attributed working label and keeps the conflict visible.
+The SortedByName page transcribes Mari Karch Lavanier’s 1942 and 1943 SS-5 applications (Forms 65330125679 and 65330125680) as naming her father “Frank Karch,” while the public FamilySearch tree uses “Finteisa Karch.” The family project identifies him as Frank Finteisa Karch. No original SS-5 form or other original record has been read. The source forms are preserved as written while this profile uses the family-identified full name.
 
 ## Children and siblings
 
