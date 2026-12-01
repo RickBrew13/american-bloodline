@@ -1,0 +1,4 @@
+# Mike Stephens — image archive
+
+- `headstones/Mike-Stephens-Harness-Memorial-Cemetery-marker.jpg`: Find a Grave memorial 59558905, photo by Thunderbird added 3 Oct 2010. Individual marker gives 15 May 1879–19 Feb 1954. Used as profile image; no portrait or family photo identified as Mike was found. Source: https://www.findagrave.com/memorial/59558905/mike-stephens/photo
+- `../documents/record-images/Mike-Stephens-Tennessee-death-certificate-1954.jpg`: photographed certificate attached to the same Find a Grave photo tab, added 21 Jan 2015. It reports James A. Stephens and Liza Stephens as parents; this conflicts with the 1880 census household naming Andrew M. Stevens and Elisa as parents of Mical. It is kept as a source document, not a portrait. Source: https://www.findagrave.com/memorial/59558905/mike-stephens/photo
