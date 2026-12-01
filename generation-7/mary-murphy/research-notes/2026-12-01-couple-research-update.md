@@ -24,3 +24,6 @@ No parents or siblings for Mary have been identified from the reviewed material.
 4. The Oregonian, 8 May 1982, Leroy Moore obituary, FamilySearch ARK https://www.familysearch.org/ark:/61903/1:1:Q5MQ-61M6.
 5. Oregon Death Index, FamilySearch ARK https://www.familysearch.org/ark:/61903/1:1:VZ4B-NBG.
 6. Prior census notes for Butte County and Leroy’s linked 1940/1950 census profile at https://rickbrew13.github.io/american-bloodline/leroy-c-moore/.
+
+## Namesake excluded from this family
+An Ancestry public-profile page (https://www.ancestry.co.uk/genealogy/records/mary-murphy-moore-24-3zvt46) reports Mary Murphy Moore, born 29 March 1835 in New Ross, County Wexford, Ireland, died 11 May 1907 in Syracuse, Onondaga County, New York, with parents John Moore and Mary Murphy and eight listed children. The page is a derivative tree/profile and does not connect this woman to Leroy Moore, Butte/Belle Fourche, or the South Dakota family. Keep her separate unless a documentary bridge appears; neither her parents nor her children are assigned to the target Mary Murphy.

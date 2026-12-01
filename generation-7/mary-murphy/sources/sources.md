@@ -11,3 +11,5 @@
 
 ## Records not found or not inspected
 No marriage record, death record, cemetery memorial, obituary, or portrait for either John or Mary was identified in the reviewed searches. The FamilySearch record-entry pages redirected to sign-in during this review, so no original record image was inspected. No family-tree or shared Google Docs records were used.
+
+- Ancestry public profile, “Mary Murphy Moore,” https://www.ancestry.co.uk/genealogy/records/mary-murphy-moore-24-3zvt46 — derivative profile reports 1835 New Ross, Ireland birth, 1907 Syracuse, New York death, parents John Moore and Mary Murphy, and eight children. Not linked to Leroy’s mother; recorded as an excluded namesake lead only. Underlying source records/tree provenance were not reviewed.
