@@ -18,6 +18,8 @@ The transcription's webpage title calls it “Township 2,” but the schedule he
 
 Family 59, immediately following, lists Mack Nye, 19, a wood chopper, with Lavenia Nye, 15, and infant Florence Nye. This is a separate household. Mack may be related to March, but proximity and surname alone do not establish the relationship.
 
+The 1850 Baldwin County mortality schedule and 1860 Baldwin County mortality schedule were also checked; neither transcription contains a Nye entry. These schedules only list people who died in the year preceding the census, so this is a limited negative finding, not evidence that the family was absent from the county.
+
 ## Parentage status
 March's parents remain **unknown**. The 1870 age suggests birth about 1817–1818 in Alabama. No record naming his parents has been located. Do not create Generation 8 parent profiles until supported by evidence.
 
@@ -31,6 +33,8 @@ March's parents remain **unknown**. The 1870 age suggests birth about 1817–181
 ## Sources
 - 1870 Baldwin County census transcription, Family 58 and Family 59: https://genealogytrails.com/ala/baldwin/1870census1.html
 - Major Nye, Alabama Deaths, 1908–1974 (1921), FamilySearch index: https://www.familysearch.org/ark:/61903/1:1:JKQZ-3M2
+- 1850 Baldwin County mortality schedule transcription: https://genealogytrails.com/ala/baldwin/1850mortality.html
+- 1860 Baldwin County mortality schedule transcription: https://genealogytrails.com/ala/baldwin/1860mortality.html
 
 ## Evidence caution
 This note distinguishes the 1921 death-record parent statement from the 1870 census transcription. The census entry is a strong lead for March and Sarah but is not, by itself, proof that every child in the household is correctly identified or that “Mayo” is Major.
