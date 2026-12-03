@@ -12,12 +12,16 @@ The 1850 census transcription, Division 2, Family 84, lists:
 - Ann Vaughn, age 52, born Alabama
 - Sarah A. Vaughn, age 17, born Alabama
 
-Ann is a possible mother for Sarah, but this is only a lead. If the 1850 Sarah A. is the same person as the 1870 Sarah Nye, her age differs by about eight years (17 in 1850 versus 45 in 1870). That discrepancy must be resolved before identifying Ann as Sarah's mother.
+The immediately preceding household, Family 83, lists James M. Vaughan (Vaughn), age 33, and Lucinda Vaughan, age 31. This creates a plausible family cluster around Ann and Sarah, although the census does not state their relationships.
 
-The 1830 and 1840 Baldwin County census transcriptions list William C. Vaughn as a household head. The 1840 transcription also lists James M. Vaughn separately. These are statistical census records and do not name the household members. They do not prove that William C. Vaughn was Sarah's father or Ann's husband.
+The 1830 Baldwin County transcription lists William C. Vaughn as a household head with a female age 30–40 and several younger females. The 1840 transcription again lists William C. Vaughn, with a female age 40–50 and girls in age bands that could include Sarah A. (born about 1833). These are aggregate age counts, not named family members. The 1850 Ann age 52 is consistent with the 1840 female age 40–50. This sequence makes Ann a stronger candidate for Sarah's mother and William C. a possible father, but it still does not prove either relationship.
+
+The 1870 transcription gives Sarah Nye as age 45, which conflicts with Sarah A. Vaughn's age 17 in 1850. If the 1870 age were 35 rather than 45, the dates would align much better. The original 1870 census image must be inspected to verify the age.
+
+The 1830 and 1840 Baldwin County census transcriptions list William C. Vaughn as a household head, and the 1840 transcription separately lists James M. Vaughn. The household age distributions are compatible with a family containing Ann and a young Sarah, but the census does not name those individuals. A William C. Vaughn is also listed in the Baldwin County will index as Will Book A, page 94 (AL-2-A-94). The will itself has not been read. This is a promising record to test whether William C. was Ann's husband and Sarah's father.
 
 ## Parentage status
-Sarah's parents remain **unknown**. William C. Vaughn and Ann are a working research hypothesis only. Do not create Generation 8 parent profiles until a record connects the correct Sarah to those parents.
+Sarah's parents remain **unconfirmed**. The leading working hypothesis is that she is Sarah A. Vaughn, daughter of Ann Vaughn and possibly William C. Vaughn. The 1830–1850 Vaughn household sequence supports this possibility, but the identity link to Sarah Nye in 1870 remains uncertain because of the age discrepancy. Do not create Generation 8 parent profiles until the original census images and William C. Vaughn's will establish the relationships.
 
 ## Research leads
 1. Inspect the original 1850 census image for Family 84 to verify Sarah's age and the exact household.
