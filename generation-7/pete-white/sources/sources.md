@@ -1,4 +1,9 @@
-# Pete White — sources
+# Pete White — source register
 
-- Alabama Deaths, 1908–1974, Rosa Belle Pugh, FamilySearch ARK 1:1:J6QM-K56 (died 1951, Birmingham; father Pete White, mother Sallie Parker; certificate cn 16719).
-- Alabama County Marriages, Peter White × Sallie Smith, 2 December 1903, Autauga County (index entry; no ARK captured).
+- **Rosa Belle Pugh, Alabama Deaths, 1908–1974, FamilySearch J6QM-K56.** The existing project profile reports her 1951 Birmingham death at age 46 and parents Pete White and Sallie Parker (certificate 16719). [Record index](https://www.familysearch.org/ark:/61903/1:1:J6QM-K56). The original certificate image was not inspected in this review.
+- **Autauga County marriage index, 2 December 1903:** reported entry for Peter White and Sallie Smith. This citation is preserved from prior project notes; no ARK, original license image, or exact courthouse volume/page was recovered in this review. It is a likely match to Pete and Sallie based on the later daughter death record, but not yet an independently verified identity bridge.
+- **1930 U.S. Census, FamilySearch 32XF-FPZ / 32XF-JPZ.** Indexes Rosabelle Pugh, age 22, as wife of Cornelius Pugh, with Ruby M. Pugh, age 7, as daughter in household 208, sheet 13B, Birmingham. [Rosabelle entry](https://www.familysearch.org/ark:/61903/1:1/32XF-FPZ) · [Ruby entry](https://www.familysearch.org/ark:/61903/1:1/32XF-JPZ). This establishes context for Rosa’s household, not Pete and Sallie’s household.
+- **Ruby Mae Pugh and Joseph Collins, 1939 Alabama marriage index, FamilySearch VZVK-B1Q.** Reports Ruby’s mother as Rosabelle Grant; Ruby’s record, not Rosabelle’s marriage. [Index](https://www.familysearch.org/ark:/61903/1:1/VZVK-B1Q).
+- **Ruby Mae Pugh and George Moore, 1945 Alabama marriage index, FamilySearch 29NV-B74.** Reports Ruby’s mother as Rosa Bell White; Ruby’s record, not Rosabelle’s marriage. [Index](https://www.familysearch.org/ark:/61903/1:1/29NV-B74).
+
+**Not established from these sources:** Pete’s or Sallie’s parents and siblings; an original marriage license; original 1910/1920 census household; or parentage of the reported Ell, Buster, and Gladys Bell White.
