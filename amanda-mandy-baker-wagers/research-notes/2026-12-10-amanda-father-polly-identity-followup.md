@@ -37,3 +37,8 @@ For Amanda’s mother, the only identified name and relationship in a record rev
 ## Next research targets
 
 Seek Polly in 1900–1910 Clay/Laurel and adjacent counties under Baker and name variants, and search marriage/death records for Amanda Helton and Polly Baker with original images where accessible. A candidate husband should only be connected if a direct or coherent independent documentary chain identifies him as Polly’s partner during Amanda’s conception/birth period and links him to Amanda. Reassess the M2H8-XCS identity only if records independently bridge the two women.
+
+
+## Reassessment — 10 December 2026
+
+A separate descendant post by Denise Gentry-Cook, dated 18 April 2019, was located in the Clay County, Kentucky Historical Society & Museum group. It reports that the author’s grandmother Amanda Baker was raised by Jess and Dorothy Helton, and that an uncle identified Polly as Amanda’s biological mother and John Baker as her father. Since the place context and named mother Polly agree with Amanda Helton’s 1919 marriage register, the grandmother is probably Amanda “Mandy” Baker Wagers. The post does not explicitly give Wagers, dates, or other unique identifiers, and this John is not independently identified. Therefore the project now has a clearly tentative working John Baker father assignment, not a proved identity or paternity. A John Baker profile and folder, a Polly co-parent link, and a linked-name-only Gen VII entry were added to preserve the family testimony while flagging its limits. No marriage between Polly and John has been found.
