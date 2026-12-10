@@ -7,7 +7,7 @@
 
 A public post by **Denise Gentry-Cook**, dated **18 April 2019**, in the Clay County, Kentucky Historical Society & Museum Facebook group says that the author’s grandmother Amanda Baker “was raised by Jess and Dorothy Helton” and that, after speaking with an uncle, the author learned “Polly, her real mother died young as well as her father John Baker.” This is significant **descendant oral testimony**, but it is reported secondhand (the poster’s uncle’s account), not a contemporary record.
 
-The grandmother is **probably Amanda “Mandy” Baker Wagers (about 1901–1984)**, but the post does not state “Wagers,” an age, a death date, a spouse, or other identifying details. The likely identification is supported by the Clay County context and by the exact maternal name Polly Baker: Amanda Helton’s 7 August 1919 Laurel County marriage register names Polly Baker as Amanda’s mother. The poster’s account may therefore add a working family-history claim that this Amanda’s father was John Baker and that Jess and Dorothy Helton raised her. Identity and paternity are not independently established, so do not enter John as a proved father or create/link a John Baker profile or Gen VII index entry on this evidence alone.
+The grandmother is **probably Amanda “Mandy” Baker Wagers (about 1901–1984)**, but the post does not state “Wagers,” an age, a death date, a spouse, or other identifying details. The likely identification is supported by the Clay County context and by the exact maternal name Polly Baker: Amanda Helton’s 7 August 1919 Laurel County marriage register names Polly Baker as Amanda’s mother. The poster’s account may therefore add a working family-history claim that this Amanda’s father was John Baker and that Jess and Dorothy Helton raised her. Identity and paternity are not independently established, so John is placed as a **tentative working father assignment** at the project’s stated probable threshold, not as a proved father; his identity and paternity remain explicitly uncertain.
 
 ## Corroboration and limits
 
@@ -23,9 +23,13 @@ Denise Gentry-Cook, post in the Clay County, Kentucky Historical Society & Museu
 
 ## Archival decision
 
-- Keep Polly Baker as Amanda’s documented mother (1919 register), and add this descendant account as attributed oral testimony on the Amanda and Polly profiles.
-- Keep Amanda’s father listed as **Unknown** in her Immediate Family box. Mention John Baker only in the research narrative as a family-history lead; do not create a John profile or place a John link on the Gen VII index absent a documentary bridge or additional independent corroboration.
+- Keep Polly Baker as Amanda’s documented mother (1919 register); record the descendant account as attributed oral testimony on Amanda’s and Polly’s profiles and link John as a tentative working co-parent.
+- List John Baker in Amanda’s Immediate Family as a **tentative working father assignment**, clearly qualified in the narrative and source list. Create his profile and folder and place him with Polly Baker in Gen VII as requested, while explicitly stating that John’s individual identity, biological paternity, and marriage/partnership with Polly are unverified. This is a working family-history assignment based on descendant oral testimony plus the probable identity match, not a proved fact.
 - Do not create profiles for Jess/Jesse or Dorothy Helton or attach FamilySearch GW47-LV7 to this family.
 - Continue searching for records that identify Polly’s marriage/partner and connect an individual John Baker to the Amanda who married Shirley Wagers. Consider seeking the descendant’s clarifying identifiers/source if appropriate, but current evidence already warrants preserving the reported testimony with full attribution.
 
 **Existing related record references:** 1919 marriage F4S9-RFY; Amanda death index V439-QCR; existing dated FamilySearch pass (26 November 2026); existing father/Polly identity follow-up (10 December 2026).
+
+## Project update — 10 December 2026
+
+Following the full comparison of the 18 April 2019 descendant post with Amanda Helton’s 1919 marriage record and the Clay County context, the project now uses John Baker as a **tentative working father assignment** at its stated probable threshold. The match between the post’s grandmother and Amanda “Mandy” Baker Wagers is probable, not explicit; the John name is secondhand oral testimony and no independent record identifies this individual or proves paternity. His profile and archive folder were created with these qualifications. Polly Baker is shown as the reported partner/co-parent; **no marriage between them is established**. The Gen VII card lists linked names only; uncertainty is documented in the profiles and this note.
