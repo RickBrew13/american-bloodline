@@ -57,3 +57,6 @@ She was last seen alive in the 1950 census, age 69, widowed, mother-in-law in th
 - **Mary's death: NOT FOUND.** Last seen alive 10 April 1950, Cincinnati.
 - **Vine Street Hill 30 Nov 1979: RESOLVED** — Irene Heck's burial card, not William's or Mary's dates.
 - **Left for Rick:** whether to merge Mamie Bogart (G9CF-RBD) into Mary E. Bogart (L2QY-4W1) on FamilySearch, and the wrong Walter G. Jordan attachment in the tree (L2QY-H65).
+
+## Addendum — 10 December 2026 (merges completed)
+Rick ordered the merge the same evening. Mamie Bogart (G9CF-RBD) was merged into Mary E. Bogart (L2QY-4W1) on FamilySearch, verified: Mary survived with 15 sources, birth 1880 Newport, Campbell, Kentucky, marriage 3 Nov 1897, nickname "Mamie Bogart" kept as an alternate name. The merge automatically attached Jacob H. Bogart (MS16-CDR) × Nancy Alice Newman (99VR-Q63) as Mary's parents — left in place, they are her parents. The stub William Jordan (P46H-J9T, 1877) was also merged into William J. Jordan (L2QY-4W3), verified. Flag: the tree shows William J.'s birth as 1879, but his 1936 death certificate image says 17 June 1878 — conflict, not yet settled.
