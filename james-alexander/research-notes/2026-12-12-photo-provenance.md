@@ -1,3 +1,3 @@
 # Photo provenance — James Alexander
 
-No portrait, personal photograph, grave marker, or clipping positively identified as James Alexander was located in the sources reviewed. The attached image on Alonzo Alexander’s memorial is an unrelated John A. Baldwin document and is excluded. Do not substitute another James Alexander’s photograph.
+Reviewed the Lewis Hensley, Alonzo Alexander and James Pharoah Hensley Find a Grave galleries and searched the family/cemetery names. The images are attached to other named memorials, and the image attached to Alonzo’s memorial is described in its record as an unrelated John A. Baldwin document. No portrait, family/couple image, grave marker or clipping positively identified as Lewis’s father James Alexander. Keep no image rather than use a namesake.
