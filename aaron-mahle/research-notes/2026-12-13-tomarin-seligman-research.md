@@ -12,7 +12,7 @@ Profiles: Aaron (Adron) Tomarin, recorded as Aaron Mahle, and Kati (Kate) Tahmal
 
 ## Gershko Tamarchenko as Aaron's father
 - 1884 image: "Aaron son of Gersh[k]o", Gomel townsman. Gershko Leibovich Tamarchenko, Gomel townsman, died Kishinev 28 Sep 1904 aged 93 (image read: DGS 004032853 image 210, record 519). Same town of registration, same name. No record states "Aron son of Gershko Leibovich" outright.
-- Perlya, wife of Gershko, died 15 Jul 1891 aged 64 (image read: DGS 005610474 image 512, record 287). Not shown to be Aaron's mother; Aaron's birth year is unknown.
+- Perlya, wife of Gershko, died 15 Jul 1891 aged 64 (image read: DGS 005610474 image 512, record 287). She is listed as Aaron's mother because she was his father's wife; no record yet names Aaron's mother, so check whether one turns up. Profile: https://rickbrew13.github.io/american-bloodline/generation-8/perlya-tamarchenko/
 
 ## Kati Tahmali = Chasia Tomarin (probable)
 - William's SS-5 names his mother Kessia; Chasia/Kessia are one name, and Kate is a usual American form.
