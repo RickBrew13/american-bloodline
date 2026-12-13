@@ -1,10 +1,5 @@
-# Rosina Wright — parentage research
+# Rosina Wright — Flora parent link
 
-FamilySearch gives Rosina’s parents as Adonirum Wright and Polly Allen Wright and lists eight siblings. Johial’s profile gives his parents as William Thompson IV and Sarah Ella Cook, with ten siblings. The couple’s candidate daughter Flora is given as born about 1856 in FamilySearch, versus 28 Nov 1855 on Flora’s marker; retain both source dates. Rosina’s profile cites 1870 and 1880 census entries but public thumbnails retrieved here were too small for full transcription. The parents and siblings shown here derive from compiled FamilySearch profiles; no original birth or marriage entry directly connecting Flora to Rosina and Johial has been inspected.
+FamilySearch’s compiled family group lists Flora Thompson (about 1856) as a daughter. Her identification with Flora Edith Thompson Beach (marker reports 28 Nov 1855) is a likely working match (~70%), supported by the near birth-year fit and the family’s New York/Pennsylvania/Ohio movements, but no original record directly connecting them has been read.
 
-Sources checked:
-- [FamilySearch, Rosina Wright (96BB-88H)](https://ancestors.familysearch.org/en/96BB-88H/rosina-wright-1817-1896)
-- [FamilySearch, Johial Thompson (LCV5-Y2R)](https://ancestors.familysearch.org/en/LCV5-Y2R/johial-thompson-1816-1900)
-- [FamilySearch, Adonirum Wright (LZTX-W5J)](https://ancestors.familysearch.org/en/LZTX-W5J/adonirum-wright-1792-1875)
-- [FamilySearch, Polly Allen Wright (G7JK-QTZ)](https://ancestors.familysearch.org/en/G7JK-QTZ/polly-allen-wright-1794-1866)
-- [Find a Grave, Flora Edith Thompson Beach, marker dated 1855–1915](https://www.findagrave.com/memorial/122668080/flora_edith-beach)
+Keep the assignment reciprocal with Flora Edith Thompson Beach’s Generation VIII profile. This remains a working parent assignment, not a proven birth relationship.
