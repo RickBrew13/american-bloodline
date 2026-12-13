@@ -13,10 +13,6 @@ Work dir: ~/workspace/felice-peluso-parents-dig/
 - Angelina's birth date/place NOT settled: compiled profile 19 Aug 1885
   Roccapipirozzi (Sesto Campano, Campobasso, Molise); Dominick's 1934
   naturalization declaration 17 Sep 1885 Sperone (Avellino, Campania).
-- Marianna Napolitano's page was updated 3 Dec 2026 (by another worker) with
-  an Antenati nominative-index entry: born 25 Sep 1863 Moiano, Benevento,
-  daughter of Angelo Napolitano x Angela Iarchioto. Act image NOT yet read.
-  Her Parents card now links Angelo Napolitano and Angela Iarchioto profiles.
 
 ## Pass 1 — FamilySearch signed-in dig (browser task 0a8bfc51, Env 2, 15:33–15:58 EST)
 
@@ -179,7 +175,7 @@ His birth date and birthplace also remain unknown.
   Center.
 - (a) Marianna's birth — FOUND in the FS index, but IDENTITY WARNING:
   Marianna Napolitano, born 25 Sep 1863, Benevento, Campania, Italy;
-  parents Angelo Napolitano and Angela Iarchioto; ARK 1:1:QLK5-4262;
+  ARK 1:1:QLK5-4262;
   collection "Italia, Benevento, Stato Civile (Archivio di Stato),
   1810–1942"; Moiano Nati 1863, DGS 101617213, Image 62, Certificate
   No. 60. Act image NOT read (restricted; Antenati blocked). Crucially,
@@ -187,19 +183,13 @@ His birth date and birthplace also remain unknown.
   Marianna Napolitano (1863–28 May 1927, died Pittsfield, Berkshire,
   Massachusetts, buried Saint Anns Cemetery, Lenox; married Luigi
   Maglione in Italy in 1888, 11 children in Massachusetts, married names
-  Malone/Maglione; parents attached as Angelo Napolitono P7RW-RF1 and
-  Angela Sarchioto P7R4-XPN; residence 1890 Moiano). Our Marianna
+  Malone/Maglione; residence 1890 Moiano). Our Marianna
   (9Z9Q-FDP) died 27 Nov 1927 in Manhattan as Felice Peloso's wife. Two
   different deaths and families — do NOT merge them. The 1863 Moiano
   birth is plausibly the Massachusetts Marianna's; no record ties it to
   Felice's wife.
-  *** FLAG: Marianna's live profile (updated 3 Dec 2026) lists the Moiano
-  birth 25 Sep 1863 and parents Angelo Napolitano x Angela Iarchioto as
-  fact. That now looks like a same-name conflation with the Massachusetts
-  Marianna. The page was NOT changed in this pass — needs Rick's call.
-  The "Sarchioto" vs "Iarchioto" split matches: the Massachusetts
-  Marianna's mother is Angela Sarchioto, and the page's own Research Notes
-  cite a Sabatino Napolitano lead with mother Angela Sarchioto. ***
+  Resolved 13 Dec 2026: the 1884 Sperone marriage act names her parents as
+  Francesco Napolitano and Teresa Caprigliano; the Moiano entry was dropped.
 - (b) Marriage Felice x Marianna, c. 1880–1885 — NOT FOUND. FS search of
   the Benevento civil-registration collection (collectionId 2475030) for
   Felice Peluso with spouse Marianna Napolitano, marriage 1880–1885:

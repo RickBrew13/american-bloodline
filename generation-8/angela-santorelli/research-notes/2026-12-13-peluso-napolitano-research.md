@@ -18,4 +18,3 @@ Profiles: Felice Peluso and Marianna Napolitano (Generation VII); Pasquale Pelus
 - Santa Ferraiuolo's surname, parents and death (Sperone Morti 1883-1884).
 - Other children of Felice and Marianna in Sperone births 1886-1899; a Pasquale Peluso (born about 1889, died Queens 1926, parents "Felipa Peluso" and "Marianna Nafalitana") is a possible son, unproven.
 - A different couple of Cimitile, Felice ("Felicio Pelusso") and Carmina Napolitano, with son Antonio (b. about 1877), is a separate family; do not merge.
-- Marianna Napolitano born 25 Sep 1863 at Moiano, daughter of Angelo Napolitano and Angela Iarchioto (Antenati index), is a different woman with the same name: the 1884 act gives Marianna's birthplace as Sperone and her parents as Francesco Napolitano and Teresa Caprigliano.
