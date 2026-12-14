@@ -11,3 +11,12 @@ The Palermo City Marriage Index transcription lists Ignazia Fanara on 27 Septemb
 
 ## Next records
 Read the original Palermo marriage act (1851, volume 317, no. 262); search the Palermo civil birth/death indexes for both spouses and all children; seek marriage banns/supporting papers for age, residence, and parental details.
+
+## Additional child and sibling leads from indexed marriages
+
+The index lists Salvatore Fanara, son of Pasquale and Palazzo Rosa, marrying 30 November 1849 (the OCR reads an invalid date “80 November”; volume 299, no. 0803). It also lists Matteo Fanara, son of Pasquale and Palazzo Rosa, marrying 30 January 1856 (vol. 360, no. 0020). Rosa may be the same woman as Matta named in Ignazia’s 1851 entry, but that identity is unproved. These are indexed child/sibling leads only.
+
+These entries are from Hugh Tornabene’s OCR index, not inspected original marriage acts. Do not treat the sibling identities as established until the original records are checked.
+
+## Further investigation
+The 1846–1855 and 1856–1865 OCR marriage-index entries name possible additional children of Pasquale Fanara and a Palazzo wife: Salvatore in 1849 and Matteo in 1856. Both use Palazzo Rosa as the wife/mother, while Ignazia’s 1851 marriage entry uses Palazzo Matta. This may be an OCR/name variant or a different wife; do not merge without the original acts. The 1820–1845 index pass did not identify a confidently attributable marriage for Pasquale or her own parents/siblings.

@@ -11,3 +11,12 @@ The Palermo City Marriage Index transcription lists Angelo as “Carbonare” on
 
 ## Next records
 Read the original Palermo marriage act (1851, volume 317, no. 262); search the Palermo civil birth/death indexes for both spouses and all children; seek marriage banns/supporting papers for age, residence, and parental details.
+
+## Additional child and sibling leads from indexed marriages
+
+The 1846–1855 index also lists Francesca (16 July 1849, vol. 300 [OCR may render 030], no. 0049; groom surname Carbonare), Angelo (27 September 1851, vol. 317, no. 0262; same groom surname variant), and Carmelo (25 April 1851, vol. 322, no. 0022; groom surname Carbonare) with father Paolo and mother Angela Lo Cicero. A later 1856 entry names Francesco Carbonaro son of Paolo and Lo Cicero Angela; a 1862 entry gives the same parent pair for Francesco, but it may be a second marriage/index duplicate. These are indexed sibling candidates, not independently verified identities. The index maker warns of OCR errors, especially surname forms.
+
+These entries are from Hugh Tornabene’s OCR index, not inspected original marriage acts. Do not treat the sibling identities as established until the original records are checked.
+
+## Further investigation
+The 1846–1855 OCR marriage index shows several marriages with father Paolo and mother Angela Lo Cicero: Francesca (1849), Angelo (1851; surname transcribed Carbonare), and Carmelo (1851; surname transcribed Carbonare). A later 1856 entry lists Francesco Carbonaro with this parent pair; a 1862 Francesco entry may be a repeat/later marriage or a different person. These are plausible additional children, not proven siblings until original acts are inspected. Searches of the 1820–1845 marriage-index OCR text did not surface a clearly attributable marriage for Paolo and Angela or a named sibling set for either.
