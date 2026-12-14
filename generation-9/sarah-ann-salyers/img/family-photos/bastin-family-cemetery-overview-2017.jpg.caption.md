@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source / caption
 
-Bastin Family Cemetery overview, contributor Brenda Sanders; context, not a Sarah marker.
+Bastin Family Cemetery overview, contributor Brenda Sanders, 8 July 2017; cemetery context, not an individual marker.

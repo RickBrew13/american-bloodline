@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source / caption
 
-Overview of Bastin Family Cemetery; contributor Brenda Sanders on Find a Grave. Cemetery context only.
+Bastin Family Cemetery overview; Find a Grave contributor Brenda Sanders, 8 July 2017. Cemetery context, not an individual marker.

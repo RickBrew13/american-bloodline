@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source / caption
 
-Salyers Cemetery dedication sign, added by Scott Ingram; states Hiram and Nancy Salyers donated land in 1892.
+Salyers Cemetery dedication sign; Find a Grave photo by Scott Ingram, 2 July 2007.

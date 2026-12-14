@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source / caption
 
-Second photograph of Sarah Ann Stephens Bastin’s named marker, Find a Grave memorial 14583162, photo by tcarman. Not a portrait.
+Second photo attached to memorial 14583162 by contributor tcarman. The picture is the same named marker, not a portrait.
