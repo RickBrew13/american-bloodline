@@ -1,6 +1,6 @@
-# Liboria Mistretta — sources
-Date: 28 November 2026.
+# Liboria Mistretta — source follow-up
 
-- San Cataldo baptism records, Joseph Carruba, baptised 14 October 1892 — ARK 1:1:X936-8HRH (image read).
-- 1920 U.S. Census, Millport, Lamar County, Alabama, ED 116, Sheet 1B, household 19 — ARK 1:1:MXDB-XLB (image read; relationship re-read at maximum zoom).
-- Alabama, Jefferson County, Marriage Records, Joseph Carruba and Mary Schillaci, 17 June 1922 — ARK 1:1:QKZS-HDGF.
+- [Ancestry compiled Salvatore profile](https://www.ancestry.com/genealogy/records/salvatore-carrubba-24-13d5bq6) — candidate parentage and life dates only, not original record review.
+- [Antenati San Cataldo registers](https://antenati.cultura.gov.it/search-registry/?localita=San+Cataldo) — official register portal; specific original entries for Salvatore, Liboria, or their children remain to be examined.
+- [FamilySearch Caltanissetta State Archive civil registration collection](https://www.familysearch.org/en/search/collection/1986780) — collections guide; images needed for primary confirmation.
+- [Antenati Italiani name index for Liborio/Liboria Mistretta](https://www.antenati-italiani.org/en/individuals/35456_Liborio_Mistretta) — multiple same-name entries; one reports a Salvatore Carrubba spouse and seven sons but it is not individually resolved to this Liboria.
