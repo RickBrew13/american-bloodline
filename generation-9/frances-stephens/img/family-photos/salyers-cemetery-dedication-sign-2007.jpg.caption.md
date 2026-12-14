@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Salyers Cemetery dedication sign; added by Find a Grave contributor Scott Ingram, 2 July 2007.
+Salyers Cemetery dedication sign, Find a Grave contributor Scott Ingram (2007).

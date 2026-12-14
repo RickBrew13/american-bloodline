@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Low-resolution FamilySearch thumbnail attached to the compiled 1835 marriage record.
+Low-resolution FamilySearch source preview attached to compiled 24 Dec. 1835 marriage entry.

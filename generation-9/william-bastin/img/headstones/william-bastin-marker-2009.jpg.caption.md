@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Second photo in William Bastin memorial 14583178, contributor June Kennedy; partial marker inscription. Not a portrait.
+Second marker photo on William Bastin memorial 14583178, contributor June Kennedy; partial inscription. Marker image, not portrait.

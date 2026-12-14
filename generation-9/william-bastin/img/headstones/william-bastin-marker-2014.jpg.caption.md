@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-William B. Bastin’s marker: 12 Apr 1823–15 Mar 1870. Find a Grave memorial 14583178, photo contributor Ronda Dalton Hines. Marker is not a portrait.
+Headstone reads WILLIAM B. BASTIN / APRIL 12, 1823 / MAR. 15, 1870; Find a Grave memorial 14583178, contributor Ronda Dalton Hines. Marker image, not portrait.

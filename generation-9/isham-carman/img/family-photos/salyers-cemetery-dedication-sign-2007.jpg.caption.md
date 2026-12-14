@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Dedication sign photographed at Salyers Cemetery, added to Find a Grave by Scott Ingram, 2 July 2007; describes land donation by Hiram and Nancy Salyers in 1892.
+Salyers Cemetery sign, Find a Grave contributor Scott Ingram (2007); it records Hiram and Nancy Salyers’s 1892 land donation.

@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Second photo attached to memorial 14583162 by contributor tcarman. The picture is the same named marker, not a portrait.
+Second photo of the same named Sarah Ann Stephens Bastin marker; contributor tcarman. Headstone, not portrait.

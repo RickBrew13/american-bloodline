@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source and caption
 
-Original death certificate for daughter Sarah Jane; names her parents as William Bastin and Sarah Ann Salyers.
+Daughter Sarah Jane’s own certificate names parents William Bastin and Sarah Ann Salyers.

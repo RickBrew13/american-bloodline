@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source and caption
 
-Original 1900 schedule for daughter Sarah J. Carmon with Daniel N. Carmon; Roscoe is not visible in the shown lines.
+Original descendant 1900 household of Daniel N. Carmon and Sarah J.; Roscoe is not visible on lines shown.

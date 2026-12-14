@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source and caption
 
-Printed genealogy clipping; p.167 entry J3E6 names Ruth as daughter of Daniel and Sarah Jane (Bastin) Carman, supporting the daughter-line name.
+Austin family-history clipping, Aug. 1985, p.167 J3E6, naming Daniel and Sarah Jane (Bastin) as parents of Ruth; derivative source.

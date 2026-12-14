@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source and caption
 
-Sarah’s own Kentucky death certificate; records her name and parents William Bastin and Sarah Ann Salyers. Birth date/place differ from compiled profile.
+Sarah Jane Carman’s own certificate names William Bastin and Sarah Ann Salyers as parents; reported birth data conflicts with compiled profile.

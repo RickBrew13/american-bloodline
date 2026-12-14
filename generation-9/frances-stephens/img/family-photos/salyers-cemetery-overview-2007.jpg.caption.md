@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Salyers Cemetery overview, from Find a Grave cemetery memorial 75912; contextual image only, not evidence of Frances’s burial.
+Salyers Cemetery, Casey County, landscape photo from Find a Grave cemetery memorial 75912; contextual only and not proof Frances was buried there.

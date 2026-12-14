@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Bastin Family Cemetery entrance photo, contributor Ronda Dalton Hines. Uploader noted uncertainty that this very small cemetery is associated; contextual lead only.
+Bastin cemetery entrance photo, contributor Ronda Dalton Hines; uploader expressed uncertainty about this small cemetery’s association.

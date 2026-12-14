@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Salyers Cemetery overview from cemetery memorial 75912, added 5 March 2007; not an individual grave image.
+Salyers Cemetery overview, Find a Grave cemetery page photo (2007); cemetery context only.

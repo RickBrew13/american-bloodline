@@ -1,3 +1,3 @@
-# Provenance and caption
+# Source and caption
 
-Original 1910 schedule for daughter Sarah J. Carman, widowed, in Walltown, Casey County.
+Original 1910 schedule for widowed daughter Sarah J. Carman.

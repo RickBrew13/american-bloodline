@@ -1,3 +1,3 @@
-# Source / caption
+# Source and caption
 
-Bastin Family Cemetery gate/sign, contributor Ronda Dalton Hines. Uploader questions whether this tiny cemetery is associated; retain as uncertain context.
+Bastin Family Cemetery gate photo, contributor Ronda Dalton Hines; uploader says association with this small site is uncertain.
