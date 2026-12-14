@@ -11,3 +11,7 @@
 - World War II draft card, Cornelius Pugh, FamilySearch ARK 1:1:X9TX-3LJS (born 6 October 1902, Bullock County).
 - Deaths of state convicts, 1884-1951; deaths of county convicts, 1885-1922, FamilySearch catalog koha:410567 (DGS 7625357): no Brent.
 - William M. Brent, Birmingham, FamilySearch ARK 1:1:3LH9-3T2 (born 1854 VA; parents James Brent and Louise Smith): a different man, not merged.
+
+Added 14 December 2026:
+- Third Biennial Report of the Inspectors of Convicts to the Governor, from October 1, 1888, to September 30, 1890 (Montgomery, 1890), page 171 (https://babel.hathitrust.org/cgi/pt?id=uiug.30112044299102&seq=185) (HathiTrust). In the list of state convicts on hand, coloured males: “91 Brent, Will. Bullock. Burglary. Feb. 21, 90. 2 [years] 34 Farmer.”
+- Alabama Department of Archives and History, volume listing prisoners at the Wetumpka State Penitentiary leased to companies, 1884–1890 (SG007617A), pages 346–347 (https://digital.archives.alabama.gov/digital/collection/incarceration/id/2627). Under convicts employed by the Tennessee Coal, Iron and Railroad Company (Pratt Mines): “Brent, Will”, class 2, hire $13.50 a month, delivered 26 February 1890. No return, discharge, escape or death is entered.

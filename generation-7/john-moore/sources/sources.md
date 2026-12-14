@@ -12,3 +12,7 @@
 
 ## Removed
 - The South Dakota school-record entry (FamilySearch QK79-1LF3) and the Day County school records once listed here were removed on 13 December 2026. They belong to Clinton Leroy Moore (born 16 April 1897, Webster, Day County, son of Fred Clinton Moore and Jennie Frances Cloyd), a different person.
+
+Added 14 December 2026:
+- 1940 census, John J A Moore, FamilySearch VYH3-FMG (https://www.familysearch.org/ark:/61903/1:1:VYH3-FMG). Mason Valley Township (Yerington), Lyon County, Nevada, enumeration district 10-3 (Yerington city, the Lyon County Jail, and the Lyon County Poor House and Hospital), sheet 11A, line 14: John J A Moore, head, 70, widowed, born Virginia; lived at Lander, Fremont County, Wyoming, in 1935. His son Leroy Moore (https://www.familysearch.org/ark:/61903/1:1:VYH3-F9D), 40, born South Dakota, is on the same sheet (line 34), on image 3QSQ-G9M1-CWX7 (https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9M1-CWX7).
+- Find a Grave memorial 188615264, Mary G. Murphy Moore (https://www.findagrave.com/memorial/188615264/mary-g-moore). Born 16 December 1869, New York; died 15 February 1931, Casper, Natrona County, Wyoming; buried Highland Cemetery, Casper, plot 80-15-4. Biography: “Married (1) 1887 George Whitney, and (2) John J. Moore.” Linked child: Charles Benjamin “Banjo” Whitney. Created by Barb Walker, 7 April 2018. No photograph.
