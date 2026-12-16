@@ -1,1 +1,0 @@
-This folder records the externally hosted memorial image shown in the profile; see ../../sources/photo-register.md for URL, credit, caption, and source limits. No external photo has been copied or represented as an individual portrait.

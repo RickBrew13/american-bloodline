@@ -1,3 +1,0 @@
-# Photo provenance — Lewis Alexander (later Hensley)
-
-Reviewed Find a Grave galleries for Lewis (memorial 221832036), his son Alonzo Alexander (221840673), and James Pharoah Hensley (182736232), plus searches for local cemetery and family images. Lewis’s own gallery has one image typed Other, not a verified portrait or identified headstone; excluded. Alonzo’s one-photo memorial does not identify its photo as Lewis. James Pharoah’s image is attached to his own memorial and is not Lewis. No positively attributed portrait, couple/family photograph, grave marker, or clipping for Lewis was located. Leave hero without image rather than using an unrelated item.

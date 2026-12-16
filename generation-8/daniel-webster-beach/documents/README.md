@@ -1,1 +1,0 @@
-Scans from Abbott & Abbott, The Shinkle Genealogy (Cincinnati, 1897), printed pp. 253–254, Family 471. Retrieved from Internet Archive item shinklegenealogy00abbo on 13 Dec. 2026. These pages name Daniel W. Beach, his two reported marriages, and the unresolved child list/date conflict.

@@ -1,5 +1,0 @@
-# Dague family audit sources — 16 December 2026
-
-- Carrie M. Dague, *The History and Genealogy of the Dague Family* (Welch Publishing, 1938), printed pp. 111–121. [Internet Archive full text](https://archive.org/stream/DagueFamilyHistoryAndGenealogy/Dague_djvu.txt). Scanned pages 118–121 visually reviewed; source is a family-submitted compiled genealogy and its preface admits unresolved conflicts/spelling issues.
-- [Dague Cemetery warranty-of-deed register transcription (received 9 Feb 1946)](https://genealogybug.net/Franklin_Cemeteries/jefferson/Ayers_Dague_Havens.pdf), page 2: Daniel Dague (age 50, died 15 Nov 1850); Susanna Dague (age 75, died 8 Oct 1879; wife of D. Dague); later Dague family burials, including Miles at row 7 plot 10. Derivative transcription, not original deed or grave photos.
-- [Miles Dague, Ohio Deaths, 1908–1953, FamilySearch X6WN-SY7](https://www.familysearch.org/ark:/61903/1:1:X6WN-SY7?lang=en): index record gives parents David Dague and Mary Dimore, death 8 Aug 1935, cemetery Dague, burial 12 Aug 1935, file 48181; digital folder 004001931, image 1164, microfilm 2022524. Viewer did not allow original image inspection.

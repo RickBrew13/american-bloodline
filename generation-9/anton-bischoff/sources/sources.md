@@ -1,5 +1,0 @@
-# Anton Bischoff — sources
-
-- Find a Grave, “Anton Bischoff” (23 Feb 1821–12 Jul 1889), Memorial ID 162498776: https://www.findagrave.com/memorial/162498776/anton-bischoff. Memorial includes a grave-marker image, a transcribed German inscription, and an excerpt attributed to Cincinnati Archdiocese archives naming wife Maria Anna Dickel and St. John the Baptist. It cites Cincinnati Health Department death records, but the original death/burial entries were not inspected.
-- Find a Grave, “Anna Maria Dickel Bischoff” (16 Apr 1829–21 Oct 1905), Memorial ID 162498760: https://www.findagrave.com/memorial/162498760/anna_maria-bischoff. Memorial gives inscription/transcribed dates and links Anton as spouse in same cemetery plot.
-- Find a Grave, “John Adam Cossmann” (7 Jan 1884–25 Aug 1958), Memorial ID 107149979: https://www.findagrave.com/memorial/107149979/john_adam-cossmann. Memorial bio says his mother Sophia was daughter of Anton Bischoff and Mary Anna Dickel. Secondary memorial biography, not a primary parentage record.

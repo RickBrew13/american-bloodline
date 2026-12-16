@@ -1,1 +1,0 @@
-[WikiTree, Dillion Asher (Asher-189)](https://www.wikitree.com/wiki/Asher-189) names John Asher and Emelia Nunnally as parents, Henrietta Bowling as wife (married 9 Apr 1816) and Blevins among children; reported death about 1866. The Muncy Family Database reports death 1858. Preserve the year conflict. Compiled sources only; do not call the parentage proved.
