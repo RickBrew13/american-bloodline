@@ -1,0 +1,28 @@
+name: Restore revert b6fb900
+"on":
+  push:
+    branches:
+      - revert-b6fb900-restore
+permissions:
+  contents: write
+jobs:
+  revert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Revert b6fb900 on main
+        run: |
+          set -euo pipefail
+          echo "main HEAD: $(git rev-parse HEAD)"
+          echo "parent: $(git rev-parse HEAD^)"
+          case "$(git rev-parse HEAD)" in b6fb900*) ;; *) echo "main HEAD is not b6fb900, aborting"; exit 1;; esac
+          test "$(git rev-parse HEAD^)" = "75803f5f25bfaeef2e943b5f035dbc8d30a2e0ac"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git revert --no-edit HEAD
+          echo "new HEAD: $(git rev-parse HEAD)"
+          test "$(git rev-parse 'HEAD^{tree}')" = "$(git rev-parse '75803f5f25bfaeef2e943b5f035dbc8d30a2e0ac^{tree}')"
+          git push origin HEAD:main
