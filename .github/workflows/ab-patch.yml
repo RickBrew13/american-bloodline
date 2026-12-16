@@ -1,11 +1,11 @@
-name: ab-patch
-on:
-  issues:
-    types: [opened]
+name: ab-patch (retired)
+# Retired 30 Nov 2026 after the Generation 5 research pass completed.
+# Kept for reference only; no longer triggers on push.
+on: workflow_dispatch
 permissions:
-  contents: write
-  issues: write
+  contents: read
 jobs:
-  patch:
-    if: github.event.issue.user.login == github.repository_owner
-    uses: RickBrew13/ab-patch/.github/workflows/patch.yml@main
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Retired. See commit history.'
