@@ -1,7 +1,7 @@
 name: probe
-on:
-  push:
-    paths: ['_probe.txt']
+on: workflow_dispatch
 jobs:
-  probe:
-    uses: RickBrew13/ab-patch/.github/workflows/probe.yml@main
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
