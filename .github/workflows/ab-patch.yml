@@ -1,0 +1,11 @@
+name: ab-patch
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  patch:
+    if: github.event.issue.user.login == github.repository_owner
+    uses: RickBrew13/ab-patch/.github/workflows/patch.yml@main
