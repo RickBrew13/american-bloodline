@@ -1,0 +1,7 @@
+name: probe
+on:
+  push:
+    paths: ['_probe.txt']
+jobs:
+  probe:
+    uses: RickBrew13/ab-patch/.github/workflows/probe.yml@main
