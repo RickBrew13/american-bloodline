@@ -22,7 +22,11 @@ jobs:
           test "$(git rev-parse HEAD^)" = "75803f5f25bfaeef2e943b5f035dbc8d30a2e0ac"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git revert --no-edit HEAD
+          git revert --no-commit HEAD
+          git rm -f .github/workflows/ab-patch.yml .github/workflows/probe.yml
+          git commit -m 'Revert "Doughman side: rebuild Jesse & Margery on Homer template; add Gen IX Stiles parents Alonzo..."' -m 'This reverts commit b6fb900. The two workflow files are restored separately because the Actions token cannot update workflow files.'
           echo "new HEAD: $(git rev-parse HEAD)"
-          test "$(git rev-parse 'HEAD^{tree}')" = "$(git rev-parse '75803f5f25bfaeef2e943b5f035dbc8d30a2e0ac^{tree}')"
+          git diff --name-status 75803f5f25bfaeef2e943b5f035dbc8d30a2e0ac HEAD
+          test "$(git diff --name-only 75803f5f25bfaeef2e943b5f035dbc8d30a2e0ac HEAD)" = "$(printf '.github/workflows/ab-patch.yml\n.github/workflows/probe.yml')"
+          if git diff --name-only HEAD^ HEAD | grep -q '^\.github/workflows/'; then echo "workflow file in revert diff, aborting"; exit 1; fi
           git push origin HEAD:main
