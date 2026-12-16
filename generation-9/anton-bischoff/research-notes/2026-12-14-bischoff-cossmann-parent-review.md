@@ -1,0 +1,9 @@
+# Bischoff/Cossmann parent review — 14 December 2026
+
+Working Gen IX couple for Sophia Bischoff: Anton Bischoff × Anna Maria Dickel (also memorialized as Anna Maria Dickel Bischoff). Sophia’s son’s Find a Grave biography identifies Sophia as daughter of Anton Bischoff and Mary Anna Dickel. Anton’s Find a Grave memorial reproduces an Archdiocese excerpt naming wife Maria Anna Dickel and a burial at St. John the Baptist; the linked Anna Maria memorial gives dates 1829–1905 and the same cemetery plot. This cluster supports a plausible identity and parent couple, but the critical Sophia-as-daughter link is a memorial biography, not a primary record. The couple are therefore shown as working parents, not proven.
+
+The 1879 HCGS abbreviated marriage index lists John A. Kohsmann and Sophia Bischoff at St. Louis Catholic Church. The surname variant could refer to John Adam Cossmann, but the original parish register has not been reviewed. Existing shared-tree and Ancestry profiles report the elder John as born 1843/1844 in Germany and died 1916 in Cincinnati; Find a Grave gives 1843–1916 and has no parents attached. A Census Tree entry associates an 1844 John Cossman with Sophia and child George born 1893, but it omits the 1884 John. No parents for elder John are reliably identified. Do not create speculative parents or generation X entries.
+
+Do not conflate Anna Maria Dickel Bischoff with Anna Mary Rothweiler Dickel of Pennsylvania (Find a Grave 81408871), who has a different husband (Frederick Dickel), location, and family group.
+
+Follow-up proof targets: original 1884 Cincinnati birth register for John; original 1879 St. Louis church marriage register; original 1870/1880 census household pages; Archdiocese burial register for Anton; original baptism records for Sophia; cemetery sexton ledgers. Search for siblings/children only after establishing the family group from records. No DNA testing authorized.

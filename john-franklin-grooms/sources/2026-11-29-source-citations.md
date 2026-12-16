@@ -1,0 +1,6 @@
+# John Franklin Grooms — source citations
+
+- [Find a Grave, John Franklin Grooms, memorial 224155257](https://www.findagrave.com/memorial/224155257/john_franklin-grooms) — Memorial reports dates and burial; narrative transcribes 1860/1870/1880/1900/1910 household data and states parents James and Dorcas; also reports the 1871 marriage to Carolina Bruce.
+- [FamilySearch compiled profile, John Franklin Grooms (GDN3-PM1)](https://ancestors.familysearch.org/en/GDN3-PM1/john-franklin-grooms-1852-1914) — Compiled life sketch gives October 1852 birth, 6 January 1914 death, parents James P. Grooms and Dorcas Ada Hildebrand, spouse Caroline Bruce and 4 February 1871 marriage.
+- [FamilySearch compiled profile, Caroline Bruce (KHYN-BWW)](https://ancestors.familysearch.org/en/KHYN-BWW/caroline-bruce-1846-1911) — Compiled life sketch lists the same marriage and couple, and cites 1850 census, county marriage, and Ohio death record sources.
+- [FamilySearch 1880 U.S. Census index, Charles B. Smith household entry](https://www.familysearch.org/ark:/61903/1:1:MZ13-N5K) — Not a Grooms household; included only in the Smith-family audit for comparison; no relevance to John except this cited primary record link is not used to establish him.

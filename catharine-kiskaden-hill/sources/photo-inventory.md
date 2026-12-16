@@ -1,0 +1,1 @@
+# Photo inventory — Catharine (Kiskaden) Hill\n\nNo verified portrait or identifiable grave marker. FamilySearch G9Y3-F86 reports Photos and Memories (0); source thumbnails are census/marriage records, not portraits. Find a Grave searches for Catharine/Catherine Kiskaden near 1826–1912 and in Bracken County returned no matching memorial.\n

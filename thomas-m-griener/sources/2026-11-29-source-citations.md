@@ -1,0 +1,7 @@
+# Thomas M. “Tom” Griener — source citations
+
+- [Find a Grave, Thomas M. “Tom” Griener, memorial 29977131](https://www.findagrave.com/memorial/29977131/thomas_m-griener) — Reports 16 Feb 1851–14 Nov 1917, birth county as Mitchell in header but Thomas in narrative, Spring Creek death, Bonnet Pond burial, parents Samuel Gilbert Griner and Martha Pollock, wife Lacy, son Stuart, siblings.
+- [Find a Grave, Lacy Elizabeth Porter Griner, memorial 7959245](https://www.findagrave.com/memorial/7959245/lacy_elizabeth-griner) — Links Thomas as spouse and Stuart as child; reports Lacy’s parents William Raiford Porter and Elizabeth Winifred Reynolds and sisters Martha and Ardelia.
+- [Find a Grave, Stuart R. Greiner, memorial 50848389](https://www.findagrave.com/memorial/50848389/stuart_r-greiner) — Links Thomas and Lacy as Stuart’s parents; derivative family-panel relationship.
+- [1900 United States Federal Census index, Thomas M. Grines, record 8140254](https://www.ancestry.com/search/collections/7602/records/8140254) — Index: Thomas M Grines, head, Pigott, Wakulla, Florida; birth Mar 1857, Georgia. No spouse/child relationship in the indexed row; potential same-name candidate only.
+- [Find a Grave, Samuel Gilbert Griner, memorial 30127940](https://www.findagrave.com/memorial/30127940/samuel_gilbert-griner) — Linked parent memorial on Thomas’s page; used only as attribution for the reported father name.

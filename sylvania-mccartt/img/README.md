@@ -1,0 +1,5 @@
+# Sylvania McCartt Stephens Sexton — image archive
+
+- `headstones/Sylvania-McCartt-Phillips-Keeton-Cemetery-marker.jpg`: Sylvania’s individual dated marker, Find a Grave memorial 65691783, photo by Thunderbird added 22 Jun 2012. Inscription: Sylvania Phillips, 4 Jul 1890–6 May 1970. Used as her profile image because no portrait or family photo identified as her was found. Source: https://www.findagrave.com/memorial/65691783/sylvania-mccartt-sexton/photo
+- `headstones/Sylvania-Phillips-family-marker.jpg`: second marker photograph attached to the same memorial, added by Steve Cox 2 Apr 2011. A family marker, not an individual portrait. Source: https://www.findagrave.com/memorial/65691783/sylvania-mccartt-sexton/photo
+- `documents/clippings/Sylvania-Phillips-1970-obituary-clipping.jpg`: small image labelled “Printed in Scott County News May 1970” on the memorial photo tab (added by Thunderbird 3 Jan 2012); the text transcription and issue/page attribution are preserved on the profile/source page. Source: https://www.findagrave.com/memorial/65691783/sylvania-mccartt-sexton/photo

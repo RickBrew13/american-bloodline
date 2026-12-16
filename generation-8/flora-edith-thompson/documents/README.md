@@ -1,0 +1,1 @@
+FamilySearch source-thumbnail images copied for research review only (1850/1860 Thompson household, 1870/1880 census). These low-resolution thumbnails were inspected but are not legible enough to independently transcribe Flora’s household entry or establish her identity. Sources are linked on the profile; use the original record image for verification.

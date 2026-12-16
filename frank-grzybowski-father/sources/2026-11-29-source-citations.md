@@ -1,0 +1,2 @@
+- [Frank Grzybowski, Michigan Death Certificates index, FamilySearch KFWC-1K9](https://www.familysearch.org/ark:/61903/1:1:KFWC-1K9) — father indexed as Frank. Image unavailable.
+- [Find a Grave memorial 234343446](https://www.findagrave.com/memorial/234343446/frank-grzybowski) — transcription spells “Frank Crzybowski”; memorial narrative uses “Frank Grzybowski.”

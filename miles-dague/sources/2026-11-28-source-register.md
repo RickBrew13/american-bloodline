@@ -1,0 +1,14 @@
+# Source register — Miles Dague and Rose (Ritzer) Dague
+
+- Carrie M. Dague, *The History and Genealogy of the Dague Family* (Welch Publishing, 1938), printed pp. 120–121; full OCR text: https://archive.org/download/DagueFamilyHistoryAndGenealogy/Dague_djvu.txt — original scanned pages visually inspected. The preface identifies this as a family-contributed compilation and warns that statements/spellings may conflict. Relevant abstract saved at `documents/1938-dague-family-history-pp120-121-abstract.md`.
+- Miles Dague, “Ohio, Deaths, 1908–1953,” 8 Aug 1935, file 48181: https://www.familysearch.org/ark:/61903/1:1:X6WN-SY7?lang=en — index reports parents “David Dague” and “Mary Dimore”; image not inspected.
+- David Dague and Mary Dimore participant entries in Miles’s death record: https://www.familysearch.org/ark:/61903/1:1:X6WN-SYW?lang=en and https://www.familysearch.org/ark:/61903/1:1:X6WN-SY4?lang=en — same indexed death event, not independent records.
+- Rose Ritzer in William Ritzer household, 1910 U.S. census, Columbus Ward 12, Franklin County, Ohio, sheet 5B: https://www.familysearch.org/ark:/61903/1:1:MLNS-8YV?lang=en — index calls Rose daughter and reports her age 15/birthplace Ohio; parent and sibling details visible in indexed household. Image not inspected.
+- William Ritzer 1910 census entry: https://www.familysearch.org/ark:/61903/1:1:MLNS-8YF?lang=en — index calls William head, age 42, Germany-born.
+- Katie Ritzer 1910 census entry: https://www.familysearch.org/ark:/61903/1:1:MLNS-8YN?lang=en — index calls Katie wife, age 38, Germany-born.
+- Woodrow Dague and Ruth Kevelder, Ohio county marriage index, 20 Jun 1936: https://www.familysearch.org/ark:/61903/1:1:K3G2-FKY?lang=en — indexed parent participants Miles Dague and Rose Ritzer.
+- Miles and Rose participant entries in same marriage: https://www.familysearch.org/ark:/61903/1:1:K3G2-FKB?lang=en and https://www.familysearch.org/ark:/61903/1:1:K3G2-FK1?lang=en.
+- Rose Dague and William F. Young, Newport, Kentucky, 23 Jul 1945, cited on the existing Rose profile: https://www.familysearch.org/ark:/61903/1:1:Q2DZ-LSZN?lang=en — current fetch redirects to sign-in; source not independently rechecked.
+- Dague Cemetery warranty-of-deed/plot transcription received 9 Feb 1946, row 7 plot 10, and Miles’s death dates: https://genealogybug.net/Franklin_Cemeteries/jefferson/Ayers_Dague_Havens.pdf — profile citation; not original interment card.
+- Existing local profile images: Miles headstone credited to David K. Gustafson (2006); Rose/William F. Young shared headstone credited to Gene/Find a Grave. Both were visually checked; neither is a portrait.
+- Existing profile cites Columbus Dispatch obituary for Miles, 9 Aug 1935, p. 6A, and Rose, 22 Apr 1986. The clippings were not retrieved in this review; do not present their contents as independently verified here.

@@ -1,0 +1,5 @@
+# Richard Henry “Frank” Wright — family research (1 Dec 2026)
+
+FamilySearch public profile L2YS-LWV reports birth about 1839 in Shaftesbury, Dorset, England; marriage to Emma Susannah Piper 15 February 1858 at Holy Trinity, Shaftesbury; residence in Shaftesbury in 1861 and Philadelphia in 1880; death 17 May 1900 in Nashville; and burial at Mount Olivet Cemetery. The profile cites the 1841 England census, 1880 U.S. census, Tennessee death/burial, and Philadelphia death certificates for children. I did not inspect the underlying images.
+
+The same collaborative profile names his parents only as Wright and Mrs. Wright and lists seven children: Maud L. (1870), Ellen M. (1871), Emma A. (1873), Harry (1878–1880), Walter Richard (1878–1878), Frank Henry (1879–1936), and Richard (1882–1909). Child relationships and dates remain tree claims tied to source citations, not individually verified here. Emma A.’s birthplace is a conflict: the daughter’s FamilySearch page says Illinois, while the older project profile said Philadelphia; the 1880 Philadelphia residence does not establish birth there.

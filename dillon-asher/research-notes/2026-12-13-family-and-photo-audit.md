@@ -1,0 +1,5 @@
+# Dillon Asher family and photo audit — 13 December 2026
+
+The Muncy Family Database reports Dillon Asher (1797–1858) and Henrietta (Hetty) Bowling as parents of Blevins Asher (born about 1822). The corresponding WikiTree profile for Blevins leaves his parents unknown. WikiTree's Dillon profile (Asher-189) gives a differing death estimate (about 1866), names John Asher and Emelia Nunnally as parents, and lists Blevins among the children. The QSL photo page caption identifies a Dillon Asher (1797–1858) as son of John Asher, which appears to match the Muncy database's younger Dillon and excludes the older Dillion Blevins Asher (1777–1844). Treat Blevins's parent pair as a working compiled assignment, not primary proof.
+
+The QSL photo page's figure caption identifies the right-hand person as Dillon Asher (1797–1858) and the left-hand person as William Blevins Asher (1800–1872). The latter is not Blevins Asher (born about 1822). Therefore the picture supports a labeled family image for Dillon, not a portrait of Blevins's parents or of Blevins himself. Source: https://www.qsl.net/ad4dx/images/indexWDA.htm.

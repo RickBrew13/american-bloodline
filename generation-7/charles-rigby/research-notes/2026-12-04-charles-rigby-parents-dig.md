@@ -1,0 +1,38 @@
+# Charles Rigby parents dig — 4 December 2026
+
+Date: 4 December 2026. FamilySearch signed-in pass (RickBrewster1, cloud browser Environment 2, task c59d47d8, 17:27–17:49 EST).
+
+## Verdict
+
+**Charles Rigby's parents were NOT found.** No record examined in this session names his father or mother, gives their names or dates, or attaches a parent couple to him. Nothing was merged on name alone.
+
+This was a second pass. A signed-in pass on 25 November 2026 had already established the marriage license (read in full, no parents), the 1880 and 1900 censuses, and the daughters' death records, and found no parents. This pass went after the routes that had not been checked: the FamilySearch tree, the 1860 census as a child, the 1870 census, Baldwin County probate files, the 1925 death certificate image, and the 1906 marriage (which Charles?).
+
+## New facts
+
+- **Both of Charles's parents were born in Alabama.** The 1900 census image (ARK 1:1:M9ZL-Z38, Perdido, Baldwin County, ED 2, sheet 14B, household 241, line 97) gives, in Charles's own row, birthplace Alabama, father's birthplace Alabama, mother's birthplace Alabama. Read at full zoom in this session. Spot-checked by me after the dig via the index page, which confirms father's birthplace Alabama and mother's birthplace Alabama. In the 1880 census image (ARK 1:1:M4N1-4VR), the father/mother birthplace columns for Charly's row are blank; his daughters Ella and Ida are shown with father and mother both born Alabama.
+- **The 1906 groom was almost certainly a different Charles Rigby.** The 1910 census (ARK 1:1:MK3V-6XK, Stockton, Baldwin County, household 133, ED 3, sheet 8A, enumerated 24–25 May 1910; image DGS 33S7-9RVD-94VH, image 490 of 1,149) shows a Charles Rigby, head, Black, 64, born Virginia, father born Virginia, mother born Virginia; wife Mary Rigby, 48, born Alabama; step-son Dave Thomas, 21; step-daughter Fannie Thomas, 19. The stepchildren surnamed Thomas tie this Virginia-born Charles to Mary Thomas, the 1906 bride (marriage 15 April 1906, ARK 1:1:XTW8-S21, license read at full zoom: no ages, no residence, no parents, no witnesses). The 1906 groom was therefore almost certainly the Virginia-born Charles (born about 1846), not our Alabama-born Charles (born March 1850, widowed in 1900 with Rigby children). The 1910 census image was read at full zoom in this session; the index page itself is sign-in gated and was not independently re-read by me.
+- **Charles Rigby's tree person is GMXL-ZPH** ("Charles Rigby, 1850–Deceased", birth March 1850, Alabama; spouse Sillah Rigby G5L6-7JM; children Ella G5LD-PFY and Ida GMXL-LRD with Sillah, and Mary GMZ6-P3K, Charley GMXL-6N7, Lillian GMXL-JD6, Francis GMXL-G8B with mother not stated). NO parents and NO siblings are attached. Only 2 sources: the 1880 census (attached 14 April 2024 by Rita H Tingey) and the 1900 census (attached 6 December 2018 by SharonPorter7). The change log (created 6 December 2018 by SharonPorter7; race "Black or African American" added by the system 25 December 2020; 1880 source and Sillah added 14 April 2024) shows a parent was never added or removed. An unattached research hint for the 1871 marriage was noted. No duplicate person for him with parents exists.
+
+## Routes checked, nothing found
+
+- **1860 census** (collection 1473181; Alabama 96% indexed): Charles Rigby born 1848–1852 in Alabama = 0 results. Any Charles Rigby residing in Alabama = 2, neither ours (C Rigby, b. 1810 Georgia, Wilcox County; M C Rigsby, b. 1856 Alabama, Talladega, age 4). Any Rigby residing in Baldwin County in 1860 = 0. Any Rigby residing in Alabama in 1860 = 74 people, all in Wilcox, Fayette, Monroe, Talladega, Randolph, Choctaw and Butler counties — none in Baldwin or Mobile County. Rigsby/Rigsbee spellings covered by fuzzy matching.
+- **1870 census** (collection 1438024, NARA M593): Charles Rigby born 1848–1852 in Alabama = 0 results; any Charles Rigby residing in Alabama (any birth year/place) = 0 results. Any Rigby residing in Alabama in 1870 = 68 people, in Wilcox, Elmore, Choctaw, Dallas, Monroe, Butler, Randolph, Marengo, Pickens, Greene, Tuscaloosa and Conecuh counties — none in Baldwin County. The only Rigby entries in Mobile County in 1870 are James Rigby (b. 1834, North Carolina) and Kate Rigby (b. 1841, Alabama). Their household image was read in full (1870 Mobile, 1st Ward, page 78, image 83 of 818, DGS S3HT-6FZ9-9M9; James Rigby ARK 1:1:MHKL-Q71; dwelling 517, family 534, enumerated 29 June 1870): James, 36, Black, head, occupation appears to read "St. [Boat?] Hand", born North Carolina; Kate, 29, Black, keeping house, born Alabama. No Charles and no children in the household. James would have been 16 and Kate 9 when Charles was born, so neither can be his parent; no tie to Charles exists.
+- **Probate/estate files:** Rigby with residence Baldwin County, Alabama = 0 results. Rigby with residence anywhere in Alabama = 14 results, of which only 3 are in "Alabama, Estate Files, 1830–1976": Edward Rigsby, principal, probate 1844, Perry County, and L. J. Rigsby, principal, probate 1923, Marshall County. No Baldwin County Rigby/Rigsby estate file is indexed, and none names Charles as an heir.
+- **1925 death certificate** (ARK 1:1:JDKS-S76, certificate 15220, Digital Folder 004025920, Microfilm 1908272, Image 1220): index says Charles Rigby, male, age 85, estimated birth July 1840, widowed, laborer, Black, died July 1925, Stockton, Baldwin County; "Additional Relatives: X". The image is RESTRICTED in this session — it can only be viewed at a FamilySearch center or affiliate library. It was NOT read and is not treated as read. The index names no spouse and no parents, and the ~1840 birth year is ten years off our Charles (born about 1850), so it remains unassigned to him.
+- **1906 marriage** (ARK 1:1:XTW8-S21, page 281, event 15 April 1906, Digital Folder 004484208, Microfilm 1839624, Image 162): license read at full zoom. The accompanying marriage bond is a blank printed form with no names filled in. See "New facts" above for the 1910 census identification of the groom.
+
+## Context for the absence, not a finding
+
+As a Black child born about 1850 in Alabama, Charles would most likely have been enslaved in 1860 and therefore unnamed in the population schedule — he would appear, if at all, only as an unnamed person on a slave schedule under an enslaver's name. That explains why no 1860 or 1870 record names him; it is not a finding about who his parents were. The same applies to his wife Silla (her dig, run the same day, also came back empty — see her log).
+
+## What remains unread
+
+- The 1925 death certificate image (ARK 1:1:JDKS-S76, certificate 15220, image 1220) — FamilySearch center or affiliate library only. It is on the library pull-list.
+- Any Baldwin County estate files not indexed by name (not browsed page by page).
+- The "years married" column for the Virginia-born Charles in the 1910 census was not legibly read (it would further corroborate a 1906 marriage).
+- Outside this session: Baldwin County deed, tax and Freedmen's Bureau records; the 1870 census for Silla Kimball's family, since Charles's parents may be findable only through his wife's household or through post-1865 records naming formerly enslaved people.
+
+## Page changes
+
+Charles Rigby's profile page was patched 4 December 2026: the 1900 census parents-birthplace fact was added, the 1906 marriage note was corrected (the groom was almost certainly the Virginia-born Charles, not ours), the Lillie Mae Stevens note was corrected (she is a different person from Lillian Rigby; which Charles fathered her is not settled), and this dig log was linked in Research Notes.
