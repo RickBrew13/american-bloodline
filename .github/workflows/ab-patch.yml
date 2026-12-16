@@ -8,4 +8,4 @@ jobs:
   noop:
     runs-on: ubuntu-latest
     steps:
-      - run: echo 'Retired. See commit history.'
+      - run: echo 'Retired. See _patch/ for the one-off research patch tooling.'
