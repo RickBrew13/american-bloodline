@@ -10,3 +10,7 @@
 
 ## Not found
 No verified portrait of Daniel B. Dague located. Do not use Edmund/Sarah/Miles markers as Daniel portraits.
+
+
+## 2026-12-16 follow-up — local copies
+Filed locally: parents’ headstone details `edmund-spenser-dague-headstone.jpg`, `sarah-cook-dague-headstone.jpg`; Miles obituary clipping `miles-dague-obituary-1935.jpg` (Columbus Dispatch, 9 Aug 1935); Nelson obituary clipping `nelson-dague-obituary.jpg`. Dague Cemetery, Jefferson Twp., Franklin County, OH. Photo: David K. Gustafson, 7 May 2006 (via Franklin County Gravestone Photos, genealogybug.net). Note: Find a Grave’s own image host still blocks direct copy, so these local files are from the cemetery photo inventory linked above.

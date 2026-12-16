@@ -9,3 +9,7 @@
 - Memorial identifies parents Daniel Dague Sr. and Susanna Bevelhymer Dague; spouse Sarah “Sallie” Cook Dague; service Co. B, 133rd Ohio Infantry.
 - Image host returned 403 on direct download attempts in this environment; do not replace the linked originals with thumbnails from another person.
 - Additional ancestor context: Matthias Dague Sr. marker photos on memorial 15055763 and Elizabeth Dague memorial 15086342 (Dague Cemetery founders/ancestors).
+
+
+## 2026-12-16 follow-up — local headstone copies
+Originals downloaded from Franklin County Gravestone Photos (genealogybug.net) and filed locally: `img/edmund-spenser-dague-headstone.jpg` (detail), `img/edmund-sarah-dague-monument.jpg` (whole monument), `img/daniel-dague-sr-headstone.jpg`, `img/susanna-dague-headstone.jpg`. Edmund profile header now displays the headstone detail. Dague Cemetery, Jefferson Twp., Franklin County, OH. Photo: David K. Gustafson, 7 May 2006 (via Franklin County Gravestone Photos, genealogybug.net).
