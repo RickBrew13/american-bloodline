@@ -14,3 +14,11 @@ Date: 17 December 2026. Research-only; no tree edits. Ordered by Rick.
 - Son Carl Ludwig b. 4 Nov 1858 Bresin to Gustav + Johanne; other children index mother as Pitton/Peter — unresolved conflict.
 - Johanne widowed 1870; possible 1872 emigration as Albertine Dupke unproved.
 - Dupke and Faust families intermarried repeatedly in Bresin — cousin-marriage caution.
+
+## Round 2 (same day)
+
+- Gustav lead up to 55%: Carl Dupke + Schalk wife; Gustav Ferdinand b. 31 Mar 1829 Bresin, five months after Carl's first marriage; son named Carl Ludwig. Conflicts remain Ferdinand/Friedrich and death age.
+- Johanne lead up to 50%: Heinrich Faust + Maria Lawrenz; baptism absent, gap tight.
+- Minnie identified 85% as Caroline Wilhelmine Henriette Dupke b. 7 May 1861 Bresin; married Julius Timreck Detroit 1886; died Hastings, Michigan 14 Jan 1922.
+- Mother-name variants Pitton/Peter/Getton are index corruption; Faust stands.
+- Decisive next route unchanged: Bresin marriage image at a FamilySearch Center.
