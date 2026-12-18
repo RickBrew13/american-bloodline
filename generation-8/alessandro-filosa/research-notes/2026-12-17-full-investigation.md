@@ -1,0 +1,4 @@
+# Alessandro Filosa — full investigation (17 Dec 2026)
+
+Documented: 1841 birth act no.75 (36, contadino, Trivio) + 1862 consent, Antenati an_ua36008 pp.22-26 (see 10 Dec 2026 research note in giglio-guglielmo folder). Marriage to Maria Di Pietro NOT found (search Maranola Matrimoni ~1830-1840). CONFLICT: Geneanet Boubet tree Alessandro b.10Aug1795 Trivio, son of Giovanni Filosa & Antonia Minutillo (Antenati birth an_ua35973/wlOknm0), m1 Marianna Tinacci 21Jan1820, m2 Maria Adipietro 3Sep1830 (Antenati an_ua36031/5gPd9z0 p14; FS index says b.1801 both). That couple's Maria d.6Dec1846 (an_ua36129/0Am7xN0) — cannot consent 1862. Likely two Alessandro Filosa at Trivio. Next: read Antenati Maranola Matrimoni 1830-1841 images + Angelo Filosa 1854/55 marriage processetto (names Alessandro & Maria, ages) + Maranola Nati indexes 1832-1841 for siblings. Photos: none.
+
