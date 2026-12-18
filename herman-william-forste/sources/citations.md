@@ -27,3 +27,9 @@ The household is a lead for Mary’s parentage only. It is not evidence identify
 
 - [FamilySearch: Dorothea Anna Marie Lueders](https://ancestors.familysearch.org/en/LZK3-HX9/dorothea-anna-marie-lueders-1861-1949) — names Casper Henry Telthörster and Maria Elizabeth Koch as parents and Mary Telthörster (1857–1913) as a sibling. This is a separate younger Mary, not Mary Forste.
 - [Find a Grave: Georg Wilhelm Strangmann](https://www.findagrave.com/memorial/115481235/georg_wilhelm-strangmann) and [Maria Strangmann](https://www.findagrave.com/memorial/115481246/maria-strangmann) — document Maria Telthoester (about 1819–1911), her Cincinnati marriage, children, and links to 1860–1910 census records. No connection to Mary Forste is stated.
+
+## Herman parent record
+
+- [Ancestry public genealogy result for Herman William Forste](https://www.ancestry.com/genealogy/records/herman-william-forste-24-16tknvp) — names **Ludwig Carl Foerste** as father and **Caroline Margarethe Brinkmeyer** as mother; Herman born 1825 and died 6 May 1876 in Pleasant Ridge, Hamilton County, Ohio.
+- [Germany, Select Births and Baptisms, 1558–1898, Ancestry record 14342374](https://www.ancestry.com/search/collections/9866/records/14342374) — underlying linked record exposed by Herman’s Find a Grave memorial; image access requires Ancestry membership.
+- MyHeritage public tree-index snippets for Carl Ludewig Foerste and Caroline Margarethe Brinkmeyer state five children and expose possible names Heinrich Ludwig Foerst, Friedrich Heinrich Fuerste, and Johann Friedrich Foerste. These remain sibling leads pending original German records.
