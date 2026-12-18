@@ -21,3 +21,8 @@ See [the 18 December 2026 public-records update](../research-notes/2026-12-18-pu
 - [Hamilton County marriage index](https://hcgsohio.org/upload/files/Local%20Records/Marriages%20and%20Divorces/HCGS-Marriages1808-1884-Grooms-AbbreviatedIndex-T-Z.pdf) — Johan H. Telthoester and Elisabeth Koetter, 1855, St. Paul German Evangelical Church.
 
 The household remains a promising lead, not identified parentage. See the dated Telthester parent-lead note for the tests still needed.
+
+## Census and tree-site deep dig
+
+- [FamilySearch: Dorothea Anna Marie Lueders](https://ancestors.familysearch.org/en/LZK3-HX9/dorothea-anna-marie-lueders-1861-1949) — names Casper Henry Telthörster and Maria Elizabeth Koch as parents and Mary Telthörster (1857–1913) as a sibling. This is a separate younger Mary, not Mary Forste.
+- [Find a Grave: Georg Wilhelm Strangmann](https://www.findagrave.com/memorial/115481235/georg_wilhelm-strangmann) and [Maria Strangmann](https://www.findagrave.com/memorial/115481246/maria-strangmann) — document Maria Telthoester (about 1819–1911), her Cincinnati marriage, children, and links to 1860–1910 census records. No connection to Mary Forste is stated.
