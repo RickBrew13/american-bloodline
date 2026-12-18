@@ -13,3 +13,11 @@
 - [Public Ancestry index snippet for Maria Emma Anna Forste](https://www.ancestry.com.au/genealogy/records/maria-emma-anna-forste-24-1t8xly6) — possible 1858 infant child; original record not inspected.
 
 See [the 18 December 2026 public-records update](../research-notes/2026-12-18-public-records-update.md) for the evidence summary and next record pulls. Contributor-maintained memorials and index snippets are cited as leads, not as substitutes for original certificates or register images.
+
+## Telthester parentage lead
+
+- [Henry Telthorster memorial 176007575](https://www.findagrave.com/memorial/176007575/henry-telthorster), [Ellen Telthester memorial 176007606](https://www.findagrave.com/memorial/176007606/ellen-telthester), [Henry Telthester memorial 176007693](https://www.findagrave.com/memorial/176007693/henry-telthester), and [Emma Telthester memorial 176007666](https://www.findagrave.com/memorial/176007666/emma-telthester) — German-born Cincinnati family cluster at Walnut Hills Cemetery.
+- [Williams’ Cincinnati directory, 1885](https://digital.cincinnatilibrary.org/digital/collection/p16998coll5/id/170039/) — lists Henry, John, Louis, and Mary Telthester at or near 38 Fifteenth Street, plus Fred Telthoester elsewhere.
+- [Hamilton County marriage index](https://hcgsohio.org/upload/files/Local%20Records/Marriages%20and%20Divorces/HCGS-Marriages1808-1884-Grooms-AbbreviatedIndex-T-Z.pdf) — Johan H. Telthoester and Elisabeth Koetter, 1855, St. Paul German Evangelical Church.
+
+The household remains a promising lead, not identified parentage. See the dated Telthester parent-lead note for the tests still needed.
