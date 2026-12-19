@@ -1,0 +1,5 @@
+# Sophia Hager — father hunt (18 Dec 2026)
+
+FATHER HUNT — Sophia Hager's father (18 Dec 2026, Rick ordered 'find her father first'): searched Elizabeth Gensheimer+Hager Cincinnati; Hager+Gensheimer marriage Ohio; Elizabeth Hager 1870/1860 census Cincinnati; Ann Hager 1849; Sophia Hager father 1853; FS profile citations (1870 Elizabeth Hager household, 1888 Metzel marriage, Ohio death record). RESULT: still forename-unknown on documented evidence — FS gives father only as 'Hager, 25' at Sophia's 1853 birth; no marriage record, census household, baptism or death record naming Elizabeth Gensheimer's Hager husband was found in public sources; the 1870 schedule (Elizabeth head, Sophia ~17) and 1860 household image, Sophia's 1853 baptism, and her 1912 Ohio death certificate remain the deciding pulls (images behind logged-in FamilySearch, browser quota exhausted). No name invented, no Gen IX built for him.
+
+Ruled out: Elizabeth Gensheimer m. John Keizer 27 Oct 1846 (Ross Co. index — different woman, not Hager); Hamilton Co. court index Hager mentions (Leo inquest 1870) unattributed, not attached.
