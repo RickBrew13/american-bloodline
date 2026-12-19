@@ -248,3 +248,11 @@ HCGS's Death Records page confirms that the **members-only searchable full index
 ## Public-library access to the full 1811–1849 index
 The Cincinnati & Hamilton County Public Library catalog lists **Hamilton County, Ohio, Church Death Records** by Jeffrey G. Herbert (1999–2006) as **Available**. Catalog record: https://cincinnatilibrary.bibliocommons.com/v2/record/S170C1885581
 The catalog provides a **SearchOhio / OhioLINK** link, so a patron of a participating Ohio library may be able to request the book through their local library instead of buying it or joining HCGS. The book contains the full entries for the 1846 Mohs death and may list parents, spouse, age, burial date, and church code.
+
+
+## Potential Wisconsin-branch family source
+The Max Kade Institute for German-American Studies (University of Wisconsin–Madison) lists a 255-page illustrated book by **Bruce Baldwin Mohs**, *The Amazing Mr. Mohs* (c.1984), in its family-history/archival collection (FH Mohs). It is primarily a business autobiography, not identified as a genealogy, but the author is a descendant of the Wisconsin Mohs branch and it may contain family photographs or background. The Smithsonian Libraries also catalogs the book.
+- Max Kade Institute collection listing: https://mki.wisc.edu/german-american-resources-at-the-max-kade-institute-family-histories-and-archival-materials/
+- Smithsonian Libraries catalog result: https://collections.si.edu/search/results.htm?dsort=title&q=%22The+amazing+Mr.+Mohs%22
+- Bruce Baldwin Mohs's 2015 obituary names his parents Carl and Doris Mohs and his family; this confirms his descent through Carl E. Mohs, but not a connection to Cincinnati's Frederick: https://funeralinnovations.com/obituaries/view/132528/1/
+This is a secondary lead for the wider Mohs family only. Do not treat Bruce Baldwin Mohs or the Wisconsin family as related to the Cincinnati couple until a record establishes the link.
