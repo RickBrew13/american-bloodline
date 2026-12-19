@@ -6,3 +6,4 @@ Parents hunt: FS tree empty + originals give birthplaces only. Verdict Parents U
 DEATH CONFLICT sharpened by original: alive widow Nashville Jun 1900 (census IMAGE) vs FS d.1899 Hopkinsville vs FG d.5 Jan 1901. Do not pick one — 1910 census search for Margaret McShane Nashville + KY death search are deciding pulls.
 Birth years kept all: May 1842 (tree), 1844 (FG), c.1845 (1870 age 25), Dec 1851 (1900 age 48).
 1900 census proves younger children Patrick/Frank/Lawrence/Mary/Maggie in her household.
+PASS 2: Frank 1928 cert gives her as Margarete Gra[ves] b.Tenn (maiden confirmed); Patrick 1935 cert mother Don’t Know; Mary 1955 cert mother Margaret --- (maiden blank). Maggie Angela 1964 TX cert WRONGLY names father Hugh McShane / mother Margaret Clarke — informant error, flagged, NOT merged. Still no parents for Margaret.

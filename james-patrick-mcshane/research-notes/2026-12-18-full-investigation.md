@@ -7,3 +7,4 @@ Middle name Patrick unsupported by any original read (Jas/James in register+cens
 Ages: b.c.1833 tree / 40 in 1870 (⇒1830) / 65 at death Jun 1899 (⇒1834) — all kept attributed.
 Photo check first: FG memorials have NO photos (archive README confirms attempted 403) — nothing removed.
 Skip McKinney per Rick 19 Dec 08:41 EST.
+PASS 2 (19 Dec, Rick order find parents): children death certs READ — Patrick 1935 TN cert father Patrick McShane Ireland / mother maiden Don’t Know; Frank 1928 FL cert father James McShane Ireland / mother Margarete Gra[ves] Tenn; Lawrence 1945 KY cert father James McShane Ireland / mother Maggie McShane Tenn; Mary Shaw 1955 TX cert father James McShane Ireland / mother Margaret (no maiden) Tenn. Consistent birthplaces, NO grandparents named anywhere. FS published search McShane James / Greaves Margaret returned no Nashville cluster. Verdict stands: parents Unknown after 2 passes.
