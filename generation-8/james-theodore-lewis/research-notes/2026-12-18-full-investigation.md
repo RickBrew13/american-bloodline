@@ -4,6 +4,6 @@ James Theodore Lewis (8 Feb 1859 Jefferson Co. MO – 5 Jul 1939 St. Francois Co
 
 Parents WORKING ID James Marion Lewis + Emaline Minerva Sullens (FS tree) + 1860 household IMAGE. Deciding pull: James T. MO death cert 1939 (father named?), 1870 Reynolds census household.
 Marriage PROVEN by license+return IMAGE: 10 Oct 1882 licence Centreville, Samuel Black father consent in person for under-18 Mary Jane; return 12 Oct 1882 Geo W Brown JP. FS tree marriage 10 Oct kept as licence date.
-Two-James caution: tree\u2019s James Theodore (1859) + James F (1859) = probable duplicate of same child (1860 census James F age 1). Children list uses James Theodore once.
+Two-James caution: tree’s James Theodore (1859) + James F (1859) = probable duplicate of same child (1860 census James F age 1). Children list uses James Theodore once.
 Old page 1910 census index son James S 18: FS tree now gives James Samuel b.Dec 1893 (age 16 in 1910) vs FG 14 Oct 1891 (age 18) — DOB conflict retained on James S page; parent link supported by FG + tree, adult bridge still open.
-Siblings FS tree: Elizabeth Jane, Marquis D\u2019Lafayette, John C, William F, Jesse, Martha Emma (+ duplicate James F flagged).
+Siblings FS tree: Elizabeth Jane, Marquis D’Lafayette, John C, William F, Jesse, Martha Emma (+ duplicate James F flagged).
