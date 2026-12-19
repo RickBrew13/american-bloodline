@@ -146,3 +146,8 @@ HCGS confirms its 2024 volume **Hamilton County, Ohio Children's Records: Six Or
 - HCGS store listing for downloadable PDF/print version: https://www.hcgsohio.org/store.php?sid=1 (PDF and print listings; no purchase made)
 - Kenton County Public Library catalog has a 2024 copy marked in-library use only: https://kentonlibrary.bibliocommons.com/v2/record/S184C1047790
 - This index has not been searched for Mohs yet. It is a priority access request; it may provide names of parents, guardians, or family contacts for the children.
+
+
+## Confirmed local-library access to the 2024 orphan index
+The Cincinnati & Hamilton County Public Library catalog lists the 2024 **Six Orphan Asylums, 1829–1919** index as **Available**, in-library use, call number **929.377178 qH536c 2024**. Catalog record: https://cincinnatilibrary.bibliocommons.com/v2/search?origin=core-catalog-explore&query=%22Orphanages+%E2%80%94+Ohio+%E2%80%94+Cincinnati+%E2%80%94+Indexes.%22&searchType=subject
+This confirms that the index can be consulted at CHPL without buying the HCGS PDF. The next targeted lookup is for Louisa/Louisa Freda Mohs, Wilhelm/Wilhelm Gottlieb Mohs, and Fred/Friedrich Mohs, with all spelling variants. Request the complete index citations and corresponding Mss 1043 register pages for each child. The CHPL catalog also offers SearchOhio/OhioLINK discovery; the volume may be requestable through the user's local Ohio library.
