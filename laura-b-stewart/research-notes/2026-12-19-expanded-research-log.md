@@ -77,3 +77,14 @@ Source: https://www.number-one.org/~rigg/ThomasRigg/g1/p707.htm
 3. Inspect the FamilySearch profile's individual sources and relationship citations rather than relying only on its compiled family group.
 4. Investigate whether the Maggie Mooney on the FamilySearch sibling list is distinct from Maggie Marie Mooney McFadden.
 5. Continue the separate search for Laura Stewart's own parents and birth siblings; this tree lead does not answer that question.
+
+
+## Additional compiled-tree candidate checked — 19 December 2026
+A public Ancestry compiled profile titled **Ellen Clevenger (1864–1943)** lists a daughter named **Laura B. Stewart (1890–1939)** and gives Ellen's parents as John Clevenger and Cynthia Cooley. The same page's children list includes Lona, Stella, Pearl Leonard, Laura B., Mary Elizabeth, Beulah, and James H. Stewart.
+Source: https://www.ancestry.com.au/genealogy/records/ellen-clevenger-24-jcppy
+
+A separate Thomas Rigg descendant compilation identifies **Laura B. Stewart (12 February 1895–5 April 1939)** as daughter of James Foster Stewart and Ellen Clevenger, but explicitly gives her husband as **Harry Eldon Allie**, with children born in 1926 and 1927; it places her in Boyd County, Kentucky. The same page identifies James Foster Stewart and Ellen Clevenger as parents of that Laura.
+Source: https://www.number-one.org/~rigg/ThomasRigg/g1/p707.htm
+
+The two compiled sources disagree on Laura's birth year (1890 vs 1895) but both associate a Laura B. Stewart with Ellen Clevenger. The Thomas Rigg page explicitly ties its Laura to Harry Eldon Allie, not Lee B. Mooney. No source found in this pass connects the Ancestry Laura B. Stewart entry to Lee B. Mooney, Violet Mooney Brock, or the Clay/Laurel County Mooney family. Therefore **Ellen Clevenger and James Foster Stewart remain an unverified name-collision / candidate lead, not Laura Mooney's established parents**. Do not create or publish them as Laura's parents, do not link them to her, and do not add them to the Mooney/Stewart Gen IX placement unless a record bridges the identities.
+The 1900 Boyd County census citation shown by the Thomas Rigg compilation (Cannonsburg, Boyd County, page 25A, ED 11) is a useful next check for the Allie-associated Laura and her birth household. The key identity test remains whether Lee and Laura Mooney appear in a record naming Laura's birthplace, parents, or prior household.
