@@ -83,3 +83,8 @@ The 1880 census places Louisa, Wilhelm, and Fred Mohs in the German General Prot
 - CHLA contact and current appointment information: https://www.cincymuseum.org/cincinnati-history-library-archives/ (library@cincymuseum.org). Request Mss 1043, especially boxes 7–8 and volumes 29, 53–59.
 - HCGS's 2024 index *Hamilton County, Ohio Children’s Records: Six Orphan Asylums, 1829–1919* covers this home and can include the child's admission, age/birth date, parent names if listed, dismissal date, and destination.
 **The original records and name index have not yet been examined.** Do not claim they identify Fredericka's parents until the Mohs children’s entries are found and read.
+
+
+## Archival photograph located
+- Cincinnati & Hamilton County Public Library digital collection: **General Protestant Orphan Home, Cincinnati, Ohio**, archival exterior photograph. Collection record: https://digital.cincinnatilibrary.org/digital/collection/p16998coll65/id/1298/ ; direct image: https://digital.cincinnatilibrary.org/digital/download/collection/p16998coll65/id/1296/size/full
+- This depicts the institution where the Mohs children were enumerated in 1880, not the Mohs family or the specific children. Added as a clearly labeled contextual photograph to the public profile gallery with source credit.
