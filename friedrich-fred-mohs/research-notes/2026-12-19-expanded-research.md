@@ -166,3 +166,11 @@ HCGS's 573-church reference confirms that the exact congregation named in the ma
 - **1514061** — index, 1896–1948: baptisms, confirmations, marriages, funerals.
 Source: HCGS *Churches of Cincinnati*, entry 461, PDF pages 151–152 / lines 6814–6836: https://hcgsohio.org/upload/files/Records%20Repositories/Religious%20Institutions/churchesofcincinnati20111201.pdf
 This is more specific than the earlier general FamilySearch catalog reference. The 1862 marriage and all eight children's baptisms (1864–1875) should fall within film 1514059. The actual film images/index have not yet been viewed in this session.
+
+
+## New 2024 indexed source for the orphan-home children
+HCGS confirms its 2024 volume **Hamilton County, Ohio Children's Records: Six Orphan Asylums, 1829–1919** includes the German General Protestant Orphan Asylum. It indexes 17,700+ children and can provide each child's admission date, birth date/age, parents if listed, dismissal date, and destination. The Mohs children (Louisa, Wilhelm, Fred) should be searched by all name variants; the index may expose the parent/guardian who admitted them or the person who later collected them.
+- HCGS research description: https://www.hcgsohio.org/cpage.php?pt=69
+- HCGS store listing for downloadable PDF/print version: https://www.hcgsohio.org/store.php?sid=1 (PDF and print listings; no purchase made)
+- Kenton County Public Library catalog has a 2024 copy marked in-library use only: https://kentonlibrary.bibliocommons.com/v2/record/S184C1047790
+- This index has not been searched for Mohs yet. It is a priority access request; it may provide names of parents, guardians, or family contacts for the children.
