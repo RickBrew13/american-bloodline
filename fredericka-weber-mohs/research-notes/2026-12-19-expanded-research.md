@@ -207,3 +207,11 @@ The four 1871/1873/1878/1879 entries align with the known Mohs family timeline. 
 - HCGS database / index description: https://hcgsohio.org/cpage.php?pt=243
 - The 1846 entry may be in St. Paul's German Evangelical Church records, whose original register is on FamilySearch film **1514059** (1845–1879), but this church assignment is not yet confirmed. The full HCGS index should identify the church code; then the original record can be located.
 - Request the full entry for **Gerhard Heinrich Mohs (1846)** first, followed by Friedrich (1879), Friedricka (1878), Friedrich (1871), Eduard Emil (1873), and Wilhelm Gottlieb (1898). These entries may identify parents, spouses, age, burial date, and church.
+
+
+## Access to the full church-death index (parents may be explicitly listed)
+HCGS's Death Records page confirms that the **members-only searchable full index** covers 146,000+ records from all six church-death/burial volumes. A typical full entry can include maiden name, parents' names (especially for children), surviving spouse, death date, age, burial date, church code, and sometimes newspaper page. The public abbreviated index is limited to name, year, and POB indicator.
+- Full-index access details: https://hcgsohio.org/cpage.php?pt=61
+- HCGS says membership starts at **$20/year** and unlocks the searchable full index.
+- The book *Hamilton County, Ohio Church Death Records, 1811–1849* (Jeffrey G. Herbert; ISBN 9780788415043) covers 24 churches and nearly 11,000 entries; its entries may include parents, surviving spouse, death date, age, and burial date. Product description: https://heritagebooks.com/products/101-h1504 (currently marked unavailable by the publisher).
+**Most important full-index query:** Gerhard Heinrich Mohs (1846). Search that entry first; if the record lists parents, it may identify Frederick's parents or a close family branch. Then search all other Mohs entries (1871, 1873, 1878, 1879, 1898) for consistent parent/spouse data and church codes.
