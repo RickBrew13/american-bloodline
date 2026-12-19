@@ -88,3 +88,10 @@ The 1880 census places Louisa, Wilhelm, and Fred Mohs in the German General Prot
 ## Archival photograph located
 - Cincinnati & Hamilton County Public Library digital collection: **General Protestant Orphan Home, Cincinnati, Ohio**, archival exterior photograph. Collection record: https://digital.cincinnatilibrary.org/digital/collection/p16998coll65/id/1298/ ; direct image: https://digital.cincinnatilibrary.org/digital/download/collection/p16998coll65/id/1296/size/full
 - This depicts the institution where the Mohs children were enumerated in 1880, not the Mohs family or the specific children. Added as a clearly labeled contextual photograph to the public profile gallery with source credit.
+
+
+## Highest-priority source: extracted St. Paul church records (GIACR Vol. 32)
+**Mohs appears in the surname index** for Roger P. Minert, *German Immigrants in American Church Records*, Vol. 32: Cincinnati Ohio Protestant I (2020), ISBN 978-1-62859-302-2. This 607-page volume extracts 7,345 records / 16,291 names from ten Cincinnati/Hamilton County Protestant churches, including both St. Paul's German Evangelical Church and St. Paul's German Evangelical Protestant Church. The public surname index does not show given names or page references, so we cannot yet tell whether the Mohs entry is Fredericka, Frederick, their children, or another Mohs family. This book is a high-priority way to locate exact German hometowns and church events.
+- Publisher page and surname index: https://familyrootspublishing.net/products/german-immigrants-in-american-church-records-vol-32-cincinnati-ohio-protestant-i
+- FEEFHS overview: https://feefhs.org/giacr
+- No purchase has been made or authorized. Seek library access/interlibrary loan or a targeted lookup from the compiler before buying.
