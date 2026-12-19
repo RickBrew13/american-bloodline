@@ -261,3 +261,34 @@ This is a secondary lead for the wider Mohs family only. Do not treat Bruce Bald
 ### CHPL lookup request details
 CHPL's Ask a Librarian service accepts email questions and offers 24-hour chat; phone **513-369-6900**. Ask a Librarian page: https://chpl.org/ask-librarian/ ; email form: https://chpl.org/send-us-a-comment-or-question/
 Suggested first lookup: consult Jeffrey G. Herbert, *Hamilton County, Ohio Church Death Records* (1999–2006), ISBN 9780788415043 / HCGS code H1504HB, for the full entry **Gerhard Heinrich Mohs (1846)**. Request the complete entry and its church code, parent names, age, death/burial dates, and original register citation. Also request the full entries for Friedrich (1871 and 1879), Eduard Emil (1873), Friedricka (1878), and Wilhelm Gottlieb (1898). If the library can scan the relevant page, ask for the scan.
+
+
+## Research additions — 19 Dec 2026 (follow-up pass)
+
+### The Mohs orphan-home records are now a documented priority
+The HCGS page explains that orphan-asylum admission/dismissal records can include birth parents, foster parents, residences, family histories, surrender/custody, placement/adoption, and later destinations. It explicitly says that more than half the children in Hamilton County asylums were not full orphans; some had one living parent or living parents unable to care for them. This means the three Mohs children's 1880 census entries cannot by themselves be read as evidence both parents were deceased at the exact moment of admission; that inference needs original admission records. HCGS also says guardianship dockets and estate/guardianship case files for 1852–1984 were digitized by the Hamilton County Probate Court website, and CHPL has guardianship dockets with indexes for 1852–1900. Search Frederick's death estate and the minors' guardianship for children Emma, Georg/George, Louisa, Wilhelm, Fred/Friedrich, and possible surviving relatives.
+- HCGS orphanage/guardianship guide: https://www.hcgsohio.org/cpage.php?pt=69
+- HCGS specifically describes the 2024 *Six Orphan Asylums* volume as covering 17,700+ children, including German General Protestant Orphan Asylum, and indexing names, admissions, birth dates/ages, parents where listed, dismissal date, and destination. This confirms the intended fields but does not mean the Mohs entries have been read.
+- HCGS 2024 index details and link: https://www.hcgsohio.org/cpage.php?pt=69 (follow the "Six Orphan Asylums, 1829–1919" PDF link).
+- HCGS says the CHLA finding aid is searchable online; privacy rules limit records within 70 years to people named in them.
+- The 1880 asylum enumeration alone is not enough to establish either the admission circumstances or legal guardians.
+
+### Original local church and newspaper holdings
+- UC's Archives & Rare Books Library confirms its microfilm collection contains Cincinnati German-American church records, including St. Paul German Evangelical Church; its collection also includes German-language newspapers on hard copy and microfilm. The original 1878/1879 obituaries should be sought in the Freie Presse, Volksfreund, Volksblatt, and Daily Times.
+- UC finding aid: https://www.libraries.uc.edu/libraries/arb/collections/german-americana/ga-collections.html
+- HCGS 19th-century death-notice index specifically indexes Frederick Mohs in the 1879 Cincinnati Daily Times and 1879 Cincinnati Freie Presse; Friederica/Friedricka Mohs, maiden Weber, in the 1878 Volksfreund and Volksblatt; Herman Mohs in 1907 Freie Presse. These are independent index entries, not the actual clippings.
+- HCGS index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
+
+### A separate Cincinnati Mohs record is not yet a relative
+- In the 1908 Cincinnati directory, Dr. A. F. Mohs is listed in patent medicines at 833 W. 9th; Alma, Bern­ardina (widow of Herman), George F. and Lillie appear in the same surname block. This supports a substantial Cincinnati Mohs cluster but not a relationship to Frederick (d.1879).
+- Direct page: https://cdm16998.contentdm.oclc.org/digital/api/collection/p16998coll5/id/101290/download#page=1
+- The same directory gives Geo F. Mohs at 3539 Colerain Avenue; FamilySearch's Georg Friedrich Mohs (1865–1955) page independently documents his wife Emma S. Clansing and their four children Edna, Lillian, Clifford, and Clara. Name, dates, location, and family names make the identification very plausible, but the directory and tree link should still be backed by a census or other primary record.
+- FamilySearch family profile: https://ancestors.familysearch.org/en/9X1M-9YZ/georg-friedrich-mohs-1865-1955
+
+### Evidence status
+Parents and siblings of Frederick and Fredericka remain unidentified. Do not put the same-surname John, A.F., Herman, Wisconsin, or Washington Mohs people into their parents/sibling sections without evidence tying them to the 1862 Cincinnati couple. The most productive unexamined records remain:
+1. The 1845–1879 St. Paul's German Evangelical register film 1514059 (marriage and all child baptisms, including sponsors/godparents).
+2. The 2024 orphan-home index and Mss 1043 admission/dismissal volumes.
+3. Probate and guardianship records for Frederick and each minor child, 1879 onward.
+4. The actual newspaper death notices, especially the German-language obituaries.
+5. Family church extraction Vol. 32's actual MOHS entry/page, not just the public surname index.
