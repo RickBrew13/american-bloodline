@@ -1,0 +1,55 @@
+# Expanded Research Update — Frederick (“Fred”) Mohs
+**Research date:** 19 December 2026  
+**Status:** Parents and siblings not yet identified. This update adds newly located church-index and city-directory evidence; it does not treat a candidate parent as proven.
+
+## Identity and established family
+- Married Fredericka/Friederike Weber on 23 November 1862 in Hamilton County, Ohio. The original marriage affidavit/return already reviewed in this folder gives the officiant as G. W. Eisenlohr.
+- Hamilton County Genealogical Society's *Marriages 1808–1884, Grooms—Abbreviated Index* explicitly indexes **Mohs, Friedrich + Weber, Friedricka, 1862**, with source **St. Paul German Evangelical Church**. This independently confirms the church association and corrects the earlier research note's incomplete church identification.
+- 1870 census image previously read: Frederick, 35, butcher, born Germany; wife Friederike, 25, born Württemberg; children Emma, George, Louisa, William, born Ohio.
+- Newly located 1877 Cincinnati directory OCR entry: **“Mohs Fred. meats, 49 15th”**. This is likely the same Frederick, given surname, first name, city, and known butcher occupation. The directory transcription is AI-generated and explicitly warns it may contain errors; verify against the original scanned page before treating the exact street address or business description as definitive.
+- The 1877 directory establishes a trade listing as a meat seller/butcher and gives a residence/business reference at 49 15th (directory abbreviations need original-page inspection to determine whether it is residence, shop, or both).
+
+## Church and religious context
+- The 1862 marriage index identifies St. Paul German Evangelical Church. The 1861 and 1862 Cincinnati directories list Rev. G. W. Eisenlohr as pastor of the German United Evangelical Church at Race and 15th; this is consistent with the marriage officiant and church identification.
+- This supports an association with a German Evangelical Protestant congregation at marriage. It does **not** by itself establish Frederick's personal beliefs, denomination throughout life, or formal membership.
+- UC Archives and Rare Books Library's German-Americana finding aid says its German-American Church Records on Microfilm include St. Paul German Evangelical Church. This is a concrete next-step source for baptism, confirmation, burial, and family-origin entries.
+- HCGS describes Cincinnati German church records as potentially rich in exact German birthplaces and provides a guide to repositories.
+
+## Occupation, residence, and life stages
+- 1870: Cincinnati, Hamilton County, Ohio; occupation butcher in the census.
+- 1877: Cincinnati directory entry “Mohs Fred. meats, 49 15th” (OCR transcription; original scan still needs checking).
+- Died in May 1879, Cincinnati/Hamilton County per compiled records; conflicting reported dates remain 19 May (FamilySearch) and 21 May (Find a Grave) until an original death or burial record resolves them.
+- Buried at Vine Street Hill Cemetery per cemetery index/Find a Grave references. The existing profile's shared Mohs-Weber marker image is retained; it is a cemetery marker image, not a verified portrait.
+
+## Children (eight)
+The FamilySearch family profile currently lists eight children: Emma (1864–1950), Georg Friedrich (1865–1955), Louisa Freda (1867–1941), Wilhelm Gottlieb Andreas (1869–1898), Friedrich (1871–1871), Edward Ernest (1872–1873), Fredrick G. (1874–1929), and Friedrike (1875–1875). These identities/dates are compiled index/profile data and should be checked child-by-child against original birth, baptism, death, and burial records. The original 1870 census directly supports Emma, George, Louisa, and William in the household. The 1880 German General Protestant Orphan Asylum census previously reviewed supports that Louisa, Fred, and Wilhelm were boarders after both parents died.
+
+## Parentage, siblings, origins
+- No parent or sibling names have been established from the records examined so far.
+- “Province of Saxony, Prussia” appears in the FamilySearch compiled profile; the 1870 census image only gives Germany. The Saxony claim remains unverified until a record supplies a town/parish.
+- Search variants to continue: Friedrich/Frederick/Fred; Mohs/Moss/Mops/Moos; surname could be mistranscribed in handwritten census and indexes.
+
+## Military
+- No military service evidence found in the material reviewed. Do not infer service from age or German origin. Check Civil War-era draft registrations and local militia/army records if an age/name match can be located.
+
+## Visuals and ephemera
+- The existing hero image on the profile is a shared Mohs-Weber family marker image linked from Find a Grave memorial/image ID 63695216. Keep it; do not describe it as an individual portrait.
+- No independently verified portrait, obituary clipping, business advertisement, or photograph of Frederick has yet been located.
+- Vine Street Hill Cemetery map located at https://springgrove.foertmeyer.com/VSH_Map.jpg; it is a general cemetery map, not a grave-location map specific to Mohs.
+- Cemetery's Cincinnati-area digital collection is available through https://cdm16998.contentdm.oclc.org/digital/collection/p16998coll55. Search within the collection for Mohs, Mohs family, Frederick, and plot/lot references.
+
+## Key sources and links
+1. HCGS marriage index, grooms, entry Mohs, Friedrich / Weber, Friedricka / 1862 / St. Paul German Evangelical Church: https://hcgsohio.org/upload/files/Local%20Records/Marriages%20and%20Divorces/HCGS-Marriages1808-1884-Grooms-AbbreviatedIndex-L-O.pdf
+2. HCGS marriage index, brides, same entry: https://hcgsohio.org/upload/files/Local%20Records/Marriages%20and%20Divorces/HCGS-Marriages1808-1884-Brides-AbbreviatedIndex-T-Z.pdf
+3. 1877 Cincinnati directory OCR, “Mohs Fred. meats, 49 15th”: https://ldsgenealogy.com/OH/books/Williams-Cincinnati-Hamilton-County-Ohio-city-directory-1877-part-155.htm
+4. UC German-Americana finding aids, including St. Paul German Evangelical Church microfilm: https://www.libraries.uc.edu/libraries/arb/collections/german-americana/ga-collections.html
+5. HCGS resources for Germans in Hamilton County, including German newspapers, church records, and orphan-home records: https://www.hcgsohio.org/cpage.php?pt=190
+6. 1870 census, 1880 orphan-home census, original 1862 marriage affidavit/return, and Emma's death certificate: see existing records and notes in this person's folder.
+
+## Next research actions
+1. Inspect original 1877 directory page image and 1862 marriage register entry; do not rely solely on OCR/index.
+2. Search St. Paul German Evangelical church registers (baptisms for all eight children, marriage, deaths/burials) for sponsors, witnesses, birthplaces, and relatives.
+3. Search German newspaper death notices for Frederick (May 1879) and Friederike (October 1878), especially Freie Presse, Volksblatt, Volksfreund, and Protestantische Zeitblätter.
+4. Request/check Vine Street Hill Cemetery burial cards and plot-owner records for all Mohs burials, especially infant Friedrich and the shared marker.
+5. Search 1860 Cincinnati census and Hamilton County naturalization records using spelling variants.
+6. Search Civil War draft registration and other military indexes, reporting only a verified match.
