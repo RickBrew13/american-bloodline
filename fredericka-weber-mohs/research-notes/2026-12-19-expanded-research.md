@@ -63,3 +63,10 @@ The place-of-birth indicator is blank for both. These are index hits, not the or
 - HCGS's *Churches of Cincinnati* guide identifies the Public Library of Cincinnati and Hamilton County as repository for St. Paul Evangelical Protestant Church records (1845–1948), at 15th and Race. A local history article reports CHPL call number **MF929.377178 S1494** for the St. Paul archive; verify exact reel/series with CHPL before ordering or requesting scans.
 - St. Paul's building was constructed in 1850 and the congregation occupied it until 1948. Current exterior photograph by Warren LeMay, taken 17 Sep 2017: https://www.flickr.com/photos/warrenlemay/41378929884. It documents the historic church, not Fredericka personally. A historic interior photograph is linked from https://www.pinterest.com/pin/deutsche-evangelishe-st-paulus-kirche-st-pauls-german-evangelical-church--290904457168577783/ (secondary image host; confirm original provenance before publication).
 - Church registers may reveal godparents/sponsors and kin; actual registers have not yet been examined.
+
+
+## Probate and family-network follow-up
+- HCGS's pre-1884 probate accounts/inventories index (G–M volume) contains no Mohs entry; HCGS's A–Z Probate Journal index (S–Z volume) also contains no Mohs entry. These are limited negative searches, not proof no probate or guardianship record exists. Search the broader administration docket and original wills index next.
+- Frederick has a separate HCGS reported-court-records entry “Mohs, Frederick — Deceased — 1879.” The full index supplies the precise date, newspaper page, and court; the newspaper summary may identify his estate or family contacts. See https://hcgsohio.org/cpage.php?pt=182.
+- The HCGS marriage index also lists John Mohs + Lydia Belknap in 1867, distinct from Fredericka's 1862 marriage to Frederick. No evidence connects that John to this household. Do not add him as a relative without a record.
+- Separate Geneanet user-submitted trees describe a Saarland Mohs family (Johann Mathias Mohs + Anna Behr) with a son John Mohs; this family is not linked to Fredericka's Württemberg Weber line or Frederick's family. Do not merge.
