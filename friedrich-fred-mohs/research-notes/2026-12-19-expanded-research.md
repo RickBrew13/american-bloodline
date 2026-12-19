@@ -102,3 +102,24 @@ The 1880 census places Louisa, Wilhelm, and Fred Mohs in the **German General Pr
 ## Archival photograph located
 - Cincinnati & Hamilton County Public Library digital collection: **General Protestant Orphan Home, Cincinnati, Ohio**, archival exterior photograph. Collection record: https://digital.cincinnatilibrary.org/digital/collection/p16998coll65/id/1298/ ; direct image: https://digital.cincinnatilibrary.org/digital/download/collection/p16998coll65/id/1296/size/full
 - This depicts the institution where the Mohs children were enumerated in 1880, not the Mohs family or the specific children. Added as a clearly labeled contextual photograph to the public profile gallery with source credit.
+
+
+## Highest-priority source: extracted St. Paul church records (GIACR Vol. 32)
+A major lead has now surfaced: **Mohs appears in the surname index** for Roger P. Minert, *German Immigrants in American Church Records*, Vol. 32: Cincinnati Ohio Protestant I (2020), ISBN 978-1-62859-302-2. This 607-page volume extracts 7,345 records / 16,291 names from ten Cincinnati/Hamilton County Protestant churches, including both **St. Paul's German Evangelical Church** and **St. Paul's German Evangelical Protestant Church**. The index confirms that at least one Mohs entry is present, but the publicly visible surname list does not show given names or page references. The volume may provide German hometowns, birth/death details, spouses, and church events; it is not yet known whether the Mohs entry is Frederick, Fredericka, their children, or another Mohs family.
+- Publisher page, table of contents, sample entries, and surname index: https://familyrootspublishing.net/products/german-immigrants-in-american-church-records-vol-32-cincinnati-ohio-protestant-i
+- FEEFHS overview of the GIACR series and its use for identifying German towns of origin: https://feefhs.org/giacr
+- The book is listed for sale by Family Roots Publishing; no purchase has been made or authorized. First seek a library copy / interlibrary loan / Family History Library access or ask the compiler for a targeted Mohs lookup.
+- Contact for compiler Roger P. Minert is listed on his publications site: https://rpmgrtpublications.wixsite.com/mysite
+**This book has not yet been inspected.** It is the best next source for the exact German birthplace and family links.
+
+## Cincinnati Mohs cluster (possible kin, not yet linked)
+City directories show several Mohs people in Cincinnati in the years after Frederick's death:
+- 1890: A. F. Mohs, Standard German Medicine Co., 193 Cutter; George F. Mohs, tinner, boarding 43 Pleasant; Herman Mohs, wagon maker, 738 W. Front; William Mohs, tailor, 125 Clay. Directory scan/OCR: https://apps.cincinnatilibrary.org/citydirectory/WilliamsCincinnatiDirectory_1890_Pt02.pdf#page=106
+- 1895 business directory: A. F. Mohs associated with Standard German Medicine Co., 193 Cutter: https://apps.cincinnatilibrary.org/citydirectory/CincinnatiIllustratedBusinessDirectory_1895_Pt03.pdf#page=159
+- 1896: A. F. Mohs, proprietor Standard German Medicine Co., 1042 Linn; Fritz, driver, rooms 5 W. Canal; George F. Mohs, tinner, 1423 Race; Herman Mohs, wagon maker, 650 Carr. https://apps.cincinnatilibrary.org/citydirectory/WilliamsCincinnatiDirectory_1896_Pt03.pdf#page=48
+- 1913: A. Fred Mohs, medicines, 1053 Linn; Bern(ard)ina, widow of Herman, Alma, and Carrie at 1067 Clark; George F. Mohs and wife/children at 3539 Colerain; Clifford H. Mohs, Edna, Clara, Lillian at same address. https://apps.cincinnatilibrary.org/citydirectory/WilliamsCincinnatiDirectory_1913_Pt03.pdf#page=12
+- 1919: Elizabeth, widow of Fred A., at 1053 Linn; Fred hostler at 1055 Linn; George F. Mohs still at 3539 Colerain. https://apps.cincinnatilibrary.org/citydirectory/WilliamsCincinnatiDirectory_1919_Pt03.pdf#page=17
+- 1916 directory also lists A. Fred Mohs, Fred hostler, and George F. Mohs: https://apps.cincinnatilibrary.org/citydirectory/WilliamsCincinnatiDirectory_1916_Pt03.pdf#page=1
+- HCGS death-notice index lists **Herman Mohs** in the 1907 *Cincinnati Freie Presse*: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
+- The George F. in these directories is consistent with Frederick's son Georg Friedrich Mohs (1865–1955), whose FamilySearch profile documents wife Emma S. Clansing and children Edna, Lillian, Clifford, and Clara. This identity is strongly supported by the matching name, dates, city, and family, but the directory-to-person match still needs a primary census or marriage record.
+- A. F. Mohs and Herman Mohs could be relatives of Frederick, but no record yet proves a sibling/parent relationship. Herman's 1907 death notice and the 1890–1919 directory cluster are priorities; do not add these men as siblings or parents without original records.
