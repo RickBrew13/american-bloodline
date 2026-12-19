@@ -53,3 +53,12 @@ The FamilySearch family profile currently lists eight children: Emma (1864–195
 4. Request/check Vine Street Hill Cemetery burial cards and plot-owner records for all Mohs burials, especially infant Friedrich and the shared marker.
 5. Search 1860 Cincinnati census and Hamilton County naturalization records using spelling variants.
 6. Search Civil War draft registration and other military indexes, reporting only a verified match.
+
+
+## Newly located death-notice index entries (19 Dec 2026)
+The HCGS public abbreviated 19th-century death-notice index contains three entries relevant to Frederick:
+- **Mohs, Frederick** — publication year 1879, *Cincinnati Daily Times*.
+- **Mohs, Friedrich** — publication year 1879, *Cincinnati Freie Presse*.
+The separate Friederica entries are documented in her research note. The index columns for place of birth and maiden name are blank for Frederick. These are index hits, not the original notices; exact publication dates, age, kin, and text still require the full index or original newspaper. HCGS says copies of original notices are held on microfilm at the Cincinnati & Hamilton County Public Library and can be requested by email once the exact publication date is known. HCGS also says the complete indexes are available through its membership database or printed volumes at local libraries.
+- Public index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
+- HCGS instructions for acquiring notices: https://hcgsohio.org/cpage.php?pt=62
