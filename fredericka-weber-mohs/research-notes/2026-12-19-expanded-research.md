@@ -46,3 +46,12 @@
 3. Obtain Vine Street Hill burial cards and plot/lot owner information for Fredericka, Frederick, and all infant Mohs burials.
 4. Search 1860 Cincinnati Weber households and immigration records for a young woman born in Württemberg, but do not merge a candidate without a record chain.
 5. Identify the exact Württemberg town through church, death, or emigration records before selecting a German parish.
+
+
+## Newly located death-notice index entries (19 Dec 2026)
+The HCGS public abbreviated 19th-century death-notice index contains two entries for Fredericka under the surname Mohs:
+- **Mohs, Friederica (maiden name Weber)** — publication year 1878, *Cincinnati Volksfreund*.
+- **Mohs, Friedricka (maiden name Weber)** — publication year 1878, *Cincinnati Volksblatt*.
+The place-of-birth indicator is blank for both. These are index hits, not the original notices; exact publication dates, age, relatives, and text still require the full index or original newspaper. HCGS says original notices are held on microfilm at the Cincinnati & Hamilton County Public Library and may be requested by email once the exact publication date is known.
+- Public index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
+- HCGS instructions for acquiring notices: https://hcgsohio.org/cpage.php?pt=62
