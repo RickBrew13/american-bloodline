@@ -215,3 +215,8 @@ HCGS's Death Records page confirms that the **members-only searchable full index
 - HCGS says membership starts at **$20/year** and unlocks the searchable full index.
 - The book *Hamilton County, Ohio Church Death Records, 1811–1849* (Jeffrey G. Herbert; ISBN 9780788415043) covers 24 churches and nearly 11,000 entries; its entries may include parents, surviving spouse, death date, age, and burial date. Product description: https://heritagebooks.com/products/101-h1504 (currently marked unavailable by the publisher).
 **Most important full-index query:** Gerhard Heinrich Mohs (1846). Search that entry first; if the record lists parents, it may identify Frederick's parents or a close family branch. Then search all other Mohs entries (1871, 1873, 1878, 1879, 1898) for consistent parent/spouse data and church codes.
+
+
+## Public-library access to the full 1811–1849 index
+The Cincinnati & Hamilton County Public Library catalog lists **Hamilton County, Ohio, Church Death Records** by Jeffrey G. Herbert (1999–2006) as **Available**. Catalog record: https://cincinnatilibrary.bibliocommons.com/v2/record/S170C1885581
+The catalog provides a **SearchOhio / OhioLINK** link, so a patron of a participating Ohio library may be able to request the book through their local library instead of buying it or joining HCGS. The book contains the full entries for the 1846 Mohs death and may list parents, spouse, age, burial date, and church code.
