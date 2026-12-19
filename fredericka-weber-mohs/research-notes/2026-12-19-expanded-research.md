@@ -70,3 +70,16 @@ The place-of-birth indicator is blank for both. These are index hits, not the or
 - Frederick has a separate HCGS reported-court-records entry “Mohs, Frederick — Deceased — 1879.” The full index supplies the precise date, newspaper page, and court; the newspaper summary may identify his estate or family contacts. See https://hcgsohio.org/cpage.php?pt=182.
 - The HCGS marriage index also lists John Mohs + Lydia Belknap in 1867, distinct from Fredericka's 1862 marriage to Frederick. No evidence connects that John to this household. Do not add him as a relative without a record.
 - Separate Geneanet user-submitted trees describe a Saarland Mohs family (Johann Mathias Mohs + Anna Behr) with a son John Mohs; this family is not linked to Fredericka's Württemberg Weber line or Frederick's family. Do not merge.
+
+
+## Priority family-record lead: German General Protestant Orphan Home
+The 1880 census places Louisa, Wilhelm, and Fred Mohs in the German General Protestant Orphan Home after both parents had died. The orphan-home records are a high-priority source for family details: admission and dismissal records, child/family histories, surrender records, placements, guardians, birthplaces, and relatives.
+- Cincinnati History Library and Archives collection: **Mss 1043, General Protestant Orphan Home Records, 1849–1970** (HCGS describes the institution's records as 1849–1973).
+- HCGS reports that the best genealogical sources are **admission records in boxes 7 and 8, Series V**, plus **volumes 53–59**, which list children by name. **Volume 29** may show payments by family members or guardians. Most records before 1918 are in German; indexes/transcripts and six translated record sets are held at CHLA.
+- Finding aid PDF link (currently inaccessible through the web retrieval tool): https://library.cincymuseum.org/archives/mss1000-1099/Mss1043-register.pdf
+- HCGS orphanage guide: https://hcgsohio.org/cpage.php?pt=69
+- HCGS German resources: https://hcgsohio.org/cpage.php?pt=190
+- HCGS article “German General Protestant Orphan Home Records, 1849–1973” (February 2011 *The Tracer*) reproduced at https://www.yumpu.com/en/document/view/21344164/german-general-protestant-orphan-home-records-1849-1973.
+- CHLA contact and current appointment information: https://www.cincymuseum.org/cincinnati-history-library-archives/ (library@cincymuseum.org). Request Mss 1043, especially boxes 7–8 and volumes 29, 53–59.
+- HCGS's 2024 index *Hamilton County, Ohio Children’s Records: Six Orphan Asylums, 1829–1919* covers this home and can include the child's admission, age/birth date, parent names if listed, dismissal date, and destination.
+**The original records and name index have not yet been examined.** Do not claim they identify Fredericka's parents until the Mohs children’s entries are found and read.
