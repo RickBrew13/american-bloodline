@@ -129,3 +129,12 @@ A second cluster of German-born Mohs men appears in Wisconsin and may be related
 - **Abstracts of birth records in church book 2, Sankt Paulus German Evangelical Church, 1845–1852** — FamilySearch Library catalog item **626877**: https://www.familysearch.org/en/search/catalog/626877. This earlier abstracted volume may contain siblings/relatives if the Mohs family was already in Cincinnati by 1845–1852.
 - LDSGenealogy catalog mirrors and access instructions: https://ldsgenealogy.com/cgi-bin/FHL2-OH.cgi?389724_Church_records,_1840-1948_(St._Paul%27s_German_Evangelical_Church_(Cincinnati,_Ohio))= and https://ldsgenealogy.com/cgi-bin/FHL2-OH.cgi?387805_Abstracts_of_birth_records_in_church_book_2,_Sankt_Paulus_German_Evangelical_Church_of_Cincinnati,_Ohio,_1845-1852=
 - These records are not yet personally inspected. FamilySearch catalog access may be restricted to a FamilySearch Center or the FamilySearch Library; check the catalog's camera/film icons after signing in.
+
+
+## Confirmed original church-register microfilm and shelf call number
+HCGS's 573-church reference confirms that the exact congregation named in the marriage index is **St. Paul Evangelical Protestant Church (also called German United Evangelical Church)**, at 15th and Race, 1845–1948. Its repository is the Public Library of Cincinnati and Hamilton County, call number **MF929.377178 S1494**. It lists these FamilySearch microfilms:
+- **1514059** — index, 1845–1879: baptisms, confirmations, marriages, deaths. This is the first film to inspect for Frederick and Friederike's 1862 marriage and the children's baptisms.
+- **1514060** — index, 1879–1895: baptisms, confirmations, marriages, deaths.
+- **1514061** — index, 1896–1948: baptisms, confirmations, marriages, funerals.
+Source: HCGS *Churches of Cincinnati*, entry 461, PDF pages 151–152 / lines 6814–6836: https://hcgsohio.org/upload/files/Records%20Repositories/Religious%20Institutions/churchesofcincinnati20111201.pdf
+This is more specific than the earlier general FamilySearch catalog reference. The 1862 marriage and all eight children's baptisms (1864–1875) should fall within film 1514059. The actual film images/index have not yet been viewed in this session.
