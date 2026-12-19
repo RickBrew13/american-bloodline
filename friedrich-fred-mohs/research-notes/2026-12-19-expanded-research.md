@@ -197,3 +197,11 @@ A Washington Wheat Foundation Centennial Farm profile documents a **different Fr
 - This is **not** the Cincinnati Frederick who married Fredericka Weber in 1862 and died in 1879; the 1863 Oregon marriage, 1890 Idaho remarriage, and 1899 death establish a different man.
 - The Washington story says this Frederick immigrated with a brother. Separately, the 2011 speech from the Wisconsin Mohs branch says Augustus Mohs and his brother emigrated from Prussia in the 1848 wave. These two oral/family-history accounts may describe the same brother pair (Augustus and the Washington Frederick), but no record names the brother. Cincinnati's Frederick (b.1835) could be another sibling/cousin in the wider family, but this is entirely unproven.
 - Treat the Washington Frederick portrait and ranch photos as **possible wider-family visuals only**, not images of the Cincinnati ancestor. Do not place them on the Cincinnati profiles unless the relationship is proven.
+
+
+## Other Cincinnati women indexed with maiden surname Mohs (unlinked)
+The HCGS death-notice index also has two women whose married surnames are different but whose maiden surname is **Mohs**:
+- **Caroline Woebkenberg**, maiden Mohs — 1901 notices in the *Cincinnati Freie Presse* and *Volksfreund*.
+- **Katharina Beermann**, maiden Mohs — 1904 notice in the *Cincinnati Volksfreund*.
+The index proves these women were born Mohs and died in the Cincinnati newspaper catchment, but it does not give parents or establish a connection to Frederick. Their obituaries and marriage/church records could identify their parents and siblings, and potentially connect the local Mohs network. No reliable online obituary text or marriage record has yet been located; original clippings and the full HCGS index are needed.
+Source index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
