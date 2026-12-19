@@ -84,3 +84,16 @@ The separate Friederica entries are documented in her research note. The index c
 - Separate compiled Geneanet trees show a Johann Mathias Mohs (1814–1883) and Anna Behr (1813–1896), married in Orscholz, Mettlach, Saarland in 1836, with a son John Mohs (1846–1926) and several other children. This is a different German region from Frederick's compiled Saxony birthplace and no source connects the families. It is recorded only as a same-surname research lead, **not** as Frederick's parents or siblings.
 - Geneanet pages (user-submitted trees, not primary evidence): https://gw.geneanet.org/genede?lang=en&n=mohs&p=johann+mathias and https://gw.geneanet.org/genede?lang=en&n=behr&p=anna
 - HCGS marriage index entries: https://hcgsohio.org/upload/files/Local%20Records/Marriages%20and%20Divorces/HCGS-Marriages1808-1884-Grooms-AbbreviatedIndex-L-O.pdf and https://hcgsohio.org/upload/files/Local%20Records/Marriages%20and%20Divorces/HCGS-Marriages1808-1884-Brides-AbbreviatedIndex-Null-C.pdf
+
+
+## Priority family-record lead: German General Protestant Orphan Home
+The 1880 census places Louisa, Wilhelm, and Fred Mohs in the **German General Protestant Orphan Home** after both parents had died. This is now one of the strongest family-reconstruction leads because the institution's surviving files can contain names of parents/guardians, birthplaces, residences, admission and dismissal dates, family histories, surrender records, and correspondence.
+- Cincinnati History Library and Archives collection: **Mss 1043, General Protestant Orphan Home Records, 1849–1970** (HCGS gives the broader institutional span as 1849–1973).
+- HCGS reports that the best genealogical sources are **admission records in boxes 7 and 8, Series V**, plus **volumes 53–59**, which list children by name. **Volume 29** is a financial volume that may record payments by families or guardians. Most records before 1918 are in German; indexes/transcripts and six translated record sets are held at CHLA.
+- Finding aid PDF link (currently not accessible through the web retrieval tool): https://library.cincymuseum.org/archives/mss1000-1099/Mss1043-register.pdf
+- HCGS orphanage records guide and repository details: https://hcgsohio.org/cpage.php?pt=69
+- HCGS German resources page: https://hcgsohio.org/cpage.php?pt=190
+- HCGS article “German General Protestant Orphan Home Records, 1849–1973” (February 2011 *The Tracer*) is also reproduced at https://www.yumpu.com/en/document/view/21344164/german-general-protestant-orphan-home-records-1849-1973.
+- CHLA currently lists its library hours as Thursday/Friday by appointment; contact library@cincymuseum.org and request Mss 1043, especially boxes 7–8 and volumes 29, 53–59. Current access details: https://www.cincymuseum.org/cincinnati-history-library-archives/
+- HCGS also publishes a 2024 index, *Hamilton County, Ohio Children’s Records: Six Orphan Asylums, 1829–1919*, covering the German General Protestant Orphan Asylum; its index includes child name, admission date, age/birth date, parent names if listed, dismissal date, and destination. The index is available through HCGS/CHPL.
+**This collection has not yet been personally examined.** Do not claim the files contain Mohs-specific parent names until the relevant register pages or case files are obtained.
