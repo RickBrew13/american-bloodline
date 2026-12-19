@@ -1,0 +1,3 @@
+# Marianna Ryniecki — parents pass 2 (19 Dec 2026)
+
+Marianna Ryniecki — PARENTS PASS 2. Same dig as Albert (FS all-spellings — Marianna Ryniecka search returned only Rusiecka/Broniecka noise; Geneteka endpoint zero incl. control, prior 4-province signed-in pass zero; WikiTree Marcianna Karozyk abt1840 Plock — wrong generation, unlinked, not merged; Valentinus+Marianna Rakocza Chicago cluster — Frank 1883 family, different Marianna, excluded). VERDICT: Marianna own parents UNKNOWN, and her identity as Josephine mother remains CANDIDATE by elimination only (cert mother Unknown). No maiden name, town, or parent candidate survives. Deciding records identical: Warsaw baptism, 1911 manifest, Polish parish marriage.
