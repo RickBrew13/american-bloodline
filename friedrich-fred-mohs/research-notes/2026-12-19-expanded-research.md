@@ -295,3 +295,7 @@ Parents and siblings of Frederick and Fredericka remain unidentified. Do not put
 
 
 **Index notation checked:** the publisher's full description says entries are alphabetized and coded by church; an asterisk before the church code means the original record contains birth information for the deceased. None of the six Mohs names has an asterisk in the public abbreviated index, so a birthplace is not flagged there. The full entry may still include parents, spouse, age, death date, burial date, and church code. Do not claim a birth town from this index alone.
+
+
+## Additional Cincinnati Mohs marriage lead
+The HCGS abbreviated groom index also records **John Mohs + Lydia Belknap**, 1867, cited in the *Cincinnati Daily Gazette*. This is a separate Mohs marriage from Frederick Mohs + Fredericka Weber (1862). John could be a sibling/cousin or an unrelated Mohs; no relationship is established and no reliable indexed census/obituary match has yet been found. Request the full index entry and original newspaper marriage notice, which may give residence, witnesses, or family connections.
