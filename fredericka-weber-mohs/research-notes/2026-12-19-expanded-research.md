@@ -228,3 +228,8 @@ The Max Kade Institute for German-American Studies (University of Wisconsin–Ma
 - Smithsonian Libraries catalog result: https://collections.si.edu/search/results.htm?dsort=title&q=%22The+amazing+Mr.+Mohs%22
 - Bruce Baldwin Mohs's 2015 obituary names his parents Carl and Doris Mohs and his family; this confirms his descent through Carl E. Mohs, but not a connection to Cincinnati's Frederick: https://funeralinnovations.com/obituaries/view/132528/1/
 This is a secondary lead for the wider Mohs family only. Do not treat Bruce Baldwin Mohs or the Wisconsin family as related to the Cincinnati couple until a record establishes the link.
+
+
+### CHPL lookup request details
+CHPL's Ask a Librarian service accepts email questions and offers 24-hour chat; phone **513-369-6900**. Ask a Librarian page: https://chpl.org/ask-librarian/ ; email form: https://chpl.org/send-us-a-comment-or-question/
+Suggested first lookup: consult Jeffrey G. Herbert, *Hamilton County, Ohio Church Death Records* (1999–2006), ISBN 9780788415043 / HCGS code H1504HB, for the full entry **Gerhard Heinrich Mohs (1846)**. Request the complete entry and its church code, parent names, age, death/burial dates, and original register citation. Also request the full entries for Friedrich (1871 and 1879), Eduard Emil (1873), Friedricka (1878), and Wilhelm Gottlieb (1898). If the library can scan the relevant page, ask for the scan.
