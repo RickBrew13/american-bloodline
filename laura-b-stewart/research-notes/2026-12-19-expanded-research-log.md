@@ -1,0 +1,56 @@
+# Laura B. Stewart Mooney — expanded research log
+Date: 19 December 2026
+
+## Identity established
+The strongest direct identification remains Violet Mooney Brock’s obituary in *The Journal News* (Hamilton, Ohio), 29 June 2006, reproduced on Find a Grave memorial 151303687. It identifies Violet as the daughter of Lee B. and Laura (Stewart) Mooney and says that after her mother died, Violet and her brothers and sisters were raised by stepmother Leota Mooney.
+Source: https://www.findagrave.com/memorial/151303687/violet-brock
+
+A separate SS-5-derived index repeats Lee B. Mooney and Laura B. Stewart as Violet’s parents. This is derivative evidence, not the original SS-5 application:
+https://sortedbyname.com/letter_s/sullivan/violet_sullivan.html
+
+## Children and sibling-group cautions
+- Violet Mooney Brock (born 25 February 1913, Lida, Laurel County, Kentucky; died 2006): mother Laura directly named in obituary.
+- Maggie Marie Mooney McFadden (19 January 1909–27 June 1943): Violet’s obituary names Maggie McFadden as a sibling; Maggie’s memorial links Lee B. Mooney as father but leaves mother blank. Laura is a strong working maternal candidate, not yet proven by Maggie’s own birth record.
+- John L. Mooney (working dates 1911–1945): appears in the family’s memorial cluster; the obituary’s “Lemon Mooney” may refer to John, but that identity is unresolved.
+- Edna Faye Mooney McFadden (1915–2005): appears in the Mooney family group and is named as Violet’s sibling; direct maternal proof for Laura not yet located.
+- The obituary also names Glen, Eulah Mahnke, Roberta Sweet, Opal Mooney, and Willard Mooney as Violet’s siblings. These names must not all be attributed to Laura. Leota is explicitly identified as stepmother, and the younger children appear associated with Lee’s later household. “Glen” may be Rev. James Glenn Mooney; “Lemon” may be John L.; neither bridge is proven. Eulah Mahnke has not been independently identified.
+
+Family group source note:
+https://github.com/RickBrew13/american-bloodline/blob/main/laura-b-stewart/sources/2026-12-01-violet-obituary-and-family.md
+
+## Parent and sibling investigation
+No reliable source located in this research pass names Laura’s father, mother, or birth siblings. No candidate Stewart household is promoted to parent status. The similarly named Laura Stewart Alley (1895–1939), wife of Harry Eldon Allie, is a different person and must not be merged:
+https://peoplelegacy.com/laura_stewart_alley-6f1h77
+
+The indexed FamilySearch search result for Laura Coleman Stewart (1883–1945), wife of Avery Stewart, is also a different person, not Laura Mooney:
+https://ancestors.familysearch.org/en/LC3L-6XR/laura-coleman-1883-1945
+
+## New county-level research leads verified
+1. KYGenWeb’s Clay County census guide explicitly links Clay County 1900, 1910, 1920, 1930 and 1940 census access through FamilySearch. This makes the 1900 Stewart household search and 1910 Lee/Laura household search high-priority record work:
+https://kygenweb.net/clay/records/census/guide.html
+2. Clay County lookup directory lists a volunteer/index resource for Clay County marriages 1807–1923 and 1924–1934. Request a targeted search for Lee B. Mooney and Laura Stewart, circa 1907–1913, including marriage bond, consent, witnesses and minister:
+https://kentuckygenealogy.org/clay/lookups.htm
+3. KYGenWeb has a 1894 school census page for School No. 66, but it contains no Stewart child entry. This is only one school district and cannot be treated as a countywide negative:
+https://kygenweb.net/clay/records/census/schoolcensus66.html
+4. Clay County historical census volumes are cataloged for 1900 and 1910, with separate volumes. A local lookup or library search may be needed to inspect all Stewart households:
+https://www.werelate.org/wiki/Source:Clay,_Kentucky,_United_States._Clay_County_1900_Census
+
+## Important exclusions
+- Laura Stewart Alley, daughter of James H. Stewart and Ellen Clevenger, married Harry Eldon Allie: different woman; no connection to Lee B. Mooney found.
+- Laura Coleman (1883–1945), wife of Avery Stewart: different woman.
+- Do not use unrelated Stewart families from other Kentucky counties or similarly named Mooney households without a connecting record.
+
+## Facts still unknown
+Laura’s parents; birth siblings; exact birth/death dates and places; maiden-name middle initial B.; marriage date/place and whether formal marriage; residence before marriage; occupation; religion/church; ethnicity; military connections; death record; burial; photograph; obituary; personal newspaper notices; land, probate, court, or church records.
+
+## Next record sequence
+1. Obtain/inspect the Clay County marriage index and original bond/license for Lee B. Mooney and Laura Stewart, circa 1907–1913; expand into Laurel County if absent.
+2. Locate Lee and Laura in 1910 census; record exact township, neighbors, Laura’s age and birthplace, and all household members.
+3. Search 1900 census for Stewart girls named Laura (including spelling/OCR variants) in Clay, Laurel, Jackson, Owsley, Knox and adjoining counties, then test each candidate against marriage and family records.
+4. Search Kentucky death certificates and county death registers for Laura Mooney/Stewart after 1913 and before the later Leota household; inspect informant and parents fields.
+5. Obtain birth records for Maggie (1909), John (c.1911), Violet (1913), and Edna (1915) to test the mother’s maiden name and whether the same Laura appears.
+6. Search county deeds, tax lists, probate, church registers, cemetery surveys, local newspapers and obituaries for Laura and Stewart relatives.
+7. Do not create Generation IX parents or Laura sibling profiles until a source supports the relationships.
+
+## Research standard
+A search result or compiled tree is a lead, not proof. Keep direct, derivative, and inferred relationships separately labeled. A negative search of one index or one school district is not a countywide negative.
