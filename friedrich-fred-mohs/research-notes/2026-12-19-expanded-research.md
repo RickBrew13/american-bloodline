@@ -205,3 +205,9 @@ The HCGS death-notice index also has two women whose married surnames are differ
 - **Katharina Beermann**, maiden Mohs — 1904 notice in the *Cincinnati Volksfreund*.
 The index proves these women were born Mohs and died in the Cincinnati newspaper catchment, but it does not give parents or establish a connection to Frederick. Their obituaries and marriage/church records could identify their parents and siblings, and potentially connect the local Mohs network. No reliable online obituary text or marriage record has yet been located; original clippings and the full HCGS index are needed.
 Source index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
+
+
+## Post-orphaning child placement follow-up
+- A full-text search of the 1882–83 Williams Cincinnati Directory found no Mohs entry. This is consistent with the younger children being in the orphan home and the older children not yet independently listed under Mohs; it does not prove they left Cincinnati.
+- Searches for Emma Mohs and Georg/George Mohs in the 1880 Cincinnati census have not yet produced a reliable indexed match. The 1880 orphan-home census names only Louisa, Wilhelm, and Fred. Emma (about 16) and George (about 14) may have been in service, with relatives, or enumerated under another household/name; do not assume their placement.
+- Priority: use the 2024 six-orphan-asylum index and Mss 1043 admission/dismissal registers to identify where each child went after Frederick and Friederike died.
