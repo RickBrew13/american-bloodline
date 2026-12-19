@@ -1,0 +1,3 @@
+# Angela Santorelli — full investigation (19 Dec 2026)
+
+Angela Santorelli (Santorello in 1855 act; age 36 Feb 1855 \u21d2 b.c.1818/19 – living Cimitile Jun 1884). PROVEN mother of Felice by same read acts (1855 birth + 1882/1884 marriages, Angela living Cimitile both, widowed by 1884). PARENTS UNKNOWN after exhaustive pass: marriage act Pasquale\u00d7Angela c.1835-45 Cimitile (names both fathers — deciding) is a browse-only film set; Angela birth act c.1819 + death act after 1884 same blocker. FS Santorelli search = Florence 1808 woman excluded; web zero. No surname-cluster attachment, no invented parents. PHOTO INVENTORY: img/ empty repo-checked — div honest.
