@@ -1,0 +1,2 @@
+# Sophia Hager father dig — 2026-12-18
+Lead about 50–60%: Adam Hager, cistern builder, 160 Everett St Cincinnati (directory snippet, unverified image); Mrs. E. Hager laundress same address 1863. No naming record yet. Elizabeth Gensheimer not in Hamilton marriage bride index 1848–54. Next: verify Adam directory entry/date, Adam burial 1859–63, St. Mattaeus/St. Mary baptisms Oct–Nov 1853 full resolution, 1860 census around 160 Everett variants.
