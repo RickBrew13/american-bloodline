@@ -1,0 +1,3 @@
+# William Ritzer Sr (Gen IX) — (19 Dec 2026)
+
+William Ritzer (b.Germany, dates unknown) — father of William Ritzer (1867–1939) and Peter Ritzer (1861–1913), Gen IX solo Ritzer Side. Proven by TWO Ohio death certificates READ from images: William 1939 cert (father “Wm Ritzer” b.Germany, mother maiden Unknown); Peter 1913 Newark cert (father “William Ritzer” b.Germany, mother “Dont know”, informant Sophia Ritzer). Wife/mother of the brothers UNKNOWN documented — FS stub P988-P6J “Katharina Ott” has no record and reuses daughter-in-law name, NOT built/asserted. Own parents UNKNOWN. Deciding: German baptism records (town unknown), 1882 passenger list, 1888 naturalization.
