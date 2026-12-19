@@ -264,3 +264,6 @@ Parents and siblings of Frederick and Fredericka remain unidentified. Do not put
 3. Probate and guardianship records for Frederick and each minor child, 1879 onward.
 4. The actual newspaper death notices, especially the German-language obituaries.
 5. Family church extraction Vol. 32's actual MOHS entry/page, not just the public surname index.
+
+
+**Index notation checked:** the publisher's full description says entries are alphabetized and coded by church; an asterisk before the church code means the original record contains birth information for the deceased. None of the six Mohs names has an asterisk in the public abbreviated index, so a birthplace is not flagged there. The full entry may still include parents, spouse, age, death date, burial date, and church code. Do not claim a birth town from this index alone.
