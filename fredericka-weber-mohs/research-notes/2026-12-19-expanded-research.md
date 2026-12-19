@@ -95,3 +95,24 @@ The 1880 census places Louisa, Wilhelm, and Fred Mohs in the German General Prot
 - Publisher page and surname index: https://familyrootspublishing.net/products/german-immigrants-in-american-church-records-vol-32-cincinnati-ohio-protestant-i
 - FEEFHS overview: https://feefhs.org/giacr
 - No purchase has been made or authorized. Seek library access/interlibrary loan or a targeted lookup from the compiler before buying.
+
+
+## Cross-state Mohs family leads — Wisconsin (not yet connected)
+A second cluster of German-born Mohs men appears in Wisconsin and may be related to Frederick, but the link is **not proven**:
+### Augustus Mohs, Vernon County
+- A biographical sketch in *History of Vernon County, Wisconsin* (1884), p. 576, identifies **Augustus Mohs**, born 1828 in “Anhalt, Germany” (OCR reading; original page image should be checked), immigrated in 1852, lived in New York for two years, then Milwaukee/Madison, and settled in Vernon County in 1856. It says he married Sophia (Busse) Lind in 1874 and had children Ida/Eda and Freddie.
+- Full-text scan/OCR: https://archive.org/stream/historyofvernonc01spri/historyofvernonc01spri_djvu.txt
+- HeartlandAncestry index for Augustus (links to original biography and an unverified user-submitted family tree): https://heartlandancestry.com/trees/vernon-county-wisconsin/
+- A 2011 family-history speech by a descendant of Dr. Frederic E. Mohs says his great-grandfather and the great-grandfather's brother emigrated from Prussia near Gdansk in the 1848 wave, settled in Viroqua, and the grandfather was known as “Jolly Gus.” The speech does **not** name the brother, and its dates/maiden-name details conflict with the 1884 biography (1852 immigration; Sophia Busse/Lind). Treat it as an oral-history lead, not proof: https://www.mohscollege.org/UserFiles/file/Dr%20Frederic%20Mohs%20Speech%20at%20the%202011%20ACMS%20Annual%20Meeting.pdf
+### Henry / Heinrich Mohs, Sheboygan County
+- A 1912 Sheboygan County biography says **Henry Mohs**, born Germany in 1838, emigrated to the U.S. in 1850 and settled in Sheboygan County. His son Carl Mohs was born in Plymouth in January 1862. The family is documented in local census, marriage, cemetery, and church-history sources.
+- Biography: https://genealogytrails.com/wis/sheboygan/bios_pg4.html (section “CARL MOHS”)
+- 1880 Plymouth census index lists Henry Mohs (born 1838, Germany), Charles H. Mohs (son, 1862), and Gustave F. Mohs (son, 1867): https://www.usgenwebsites.org/WISheboygan/genealogy_html/1880ply.htm
+- Union Cemetery transcription identifies Heinrich Mohs (27 Jan 1838–14 Aug 1925) as “Vater,” wife Wilhelmine (27 Jun 1844–8 Nov 1913) as “Gattin; Mother,” and daughter Klara Knoll (1874–1901): https://www.usgenwebsites.org/WISheboygan/Cemetery/cem46a.htm
+- Sheboygan marriage index lists Louisa Mohs marrying Charles Froelich on 7 Mar 1880, and Emma Mohs marrying Johann Limberg on 12 Mar 1891: https://www.usgenwebsites.org/WISheboygan/genealogy_html/femmo.htm
+- St. John Lutheran Church, Plymouth 150th-anniversary book records Henry Mohs on the 1888 building committee, as assistant janitor in 1895, and as delegate to a synod meeting in 1905; its 1907 group photograph caption identifies “Heinrich Mohs.” This is a possible photograph of a same-surname relative, not yet established as Frederick's brother: https://thechurchco-production.s3.amazonaws.com/uploads/sites/5728/2024/08/150th-Anniversary-Book.pdf#page=17
+- Current exterior photo of St. John Lutheran Church, Plymouth (2020, Paul R. Burley, CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:St._John_Lutheran_Church_Plymouth_Wisconsin_2020-9596.jpg
+### Assessment
+- Augustus (b.1828), Frederick (b.1835), and Henry/Heinrich (b.1838) are chronologically plausible brothers or cousins from a broader German Mohs family, and their migration years (1850–1852 in contemporary local histories) are close. The oral history mentions an unnamed brother of Augustus. However, there is no record yet connecting any of these Wisconsin men to Cincinnati's Frederick.
+- The 1884 Augustus biography's birthplace “Anhalt” and 1852 immigration conflict with the 2011 oral-history account of Gdansk/1848. Frederick's “Province of Saxony, Prussia” is only a compiled-tree claim; his census says Germany. Do not merge or add these men as siblings until a primary record (church entry, passenger list, naturalization, family letter, or probate) establishes the relationship.
+- The 1907 Cincinnati death-notice entry for Herman Mohs and the 1890–1919 Cincinnati directory cluster (A.F., Herman, George F., Fritz, William) may be a separate local branch or part of the same wider family. The St. Paul church extraction volume with Mohs in its index is the next best Cincinnati-side source.
