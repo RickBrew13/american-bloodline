@@ -1,0 +1,9 @@
+# Eliza Smith — full investigation (18 Dec 2026)
+
+Eliza Smith Long (9 Jul 1849 Newtonsville Clermont Co. – 5 Aug 1946, age 97; FS tree). ORIGINALS READ: (1) 1850 census IMAGE dwelling 283 household: "William Smith 29 farmer Ohio / Louisa 34 Ohio / Mary E 8 / Sarah A 6 / Margaret 3 / Eliza C 1" — Eliza age 1 in William+Louisa Smith household (1850 no relationships stated). (2) Children\u2019s Ohio death certs IMAGES name mother Eliza Smith Ohio: Wm. S. Long 1945 (File 20574) + Etta Mae Doughman 1932 (File 61818, father John Long Pleasant Plains). (3) Daughter Mabel\u2019s 1909 marriage application IMAGE: mother maiden Eliza Smith. PARENTS: William Henry Smith Jr. (1816 Frederick MD – 1895 Clermont) + Louisa Frey (1816 Frederick MD – 1896) per FS tree, marriage 22 Oct 1840 — corroborated by 1850 household image above; working ID, no cert/baptism naming Eliza\u2019s parents read (her 1946 Ohio death cert exists — deciding pull: father/mother fields). Gen IX built. Their own parents William Henry Smith Sr./Ruth + John Frey/Elizabeth Stier per FS tree = Gen X NOT built. 1860 Goshen Twp residence per FS tree (image unread). Longevity 1849–1946 = 97 years per FS tree dates; death cert 1946 not read this pass (child certs read instead). No photo.
+
+Parents WORKING ID William Henry Smith Jr. + Louisa Frey (FS tree) corroborated by 1850 household IMAGE (William 29 farmer MD/Ohio hand / Louisa 34 / Eliza C 1). Deciding pull: Eliza own Ohio death cert 1946.
+Motherhood of Etta + William S. PROVEN by their Ohio death cert images (mother Eliza Smith both). Mabel application third.
+1840 marriage William×Louisa 22 Oct (FS tree) precedes Mary Ellen b.30 Jan 1842 — consistent. Eliza b.9 Jul 1849 Newtonsville (FS tree); 1850 age 1 fits.
+Smith parents will join existing Smith Side (Hiram Harrison Smith couple) as second card in Gen IX index.
+No photo.
