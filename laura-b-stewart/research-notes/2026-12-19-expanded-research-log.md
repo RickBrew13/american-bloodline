@@ -135,3 +135,18 @@ https://mail.kygenweb.net/clay/birth/1911h-k.htm
 
 ### Current assessment
 This is the first promising date-specific death-record lead for Laura herself and a possible route to her parents. It is still a candidate identification, not proof. The mother-surname conflict (Stewart vs Smart) must be resolved from original records before creating the parents' profiles.
+
+
+## Focused public-tree audit — 19 December 2026 (requested tree-first check)
+The public web-indexed compiled-tree searches were repeated specifically for the exact identity pair **Laura/Laura B. Stewart + Lee B. Mooney**, including variants "Laura Stewart Mooney," "Laura (Stewart) Mooney," "Laura B. Mooney," and "Lee Baker Mooney."
+
+### What the trees actually say
+1. **Thomas Rigg Descendants**: Laura B. Stewart, born 12 February 1895 and died 5 April 1939, daughter of James Foster Stewart (1858–1923) and Ellen Clevenger (1864–1944). The same tree explicitly gives her husband as Harry Eldon Allie and places her in Boyd County, Kentucky. This is a documented identity conflict with our subject, whose husband was Lee B. Mooney and whose daughter Violet's obituary identifies her mother as Laura (Stewart) Mooney. Source: https://www.number-one.org/~rigg/ThomasRigg/g1/p707.htm
+2. **Ancestry public tree/profile index**: Ellen Clevenger's compiled profile lists a daughter Laura B. Stewart, with inconsistent dates (about 1890 in the indexed page). It does not connect that Laura to Lee B. Mooney or Violet Mooney Brock. Source: https://www.ancestry.com.au/genealogy/records/ellen-clevenger-24-jcppy
+3. **FamilySearch public compiled profile for Laura Grace Mooney**: lists James A. Mooney and Mary Cole Nicholson as Laura Grace's parents and Lee Baker Mooney as one of Laura Grace's siblings. This is about Lee's possible birth family, not Laura Stewart's parents. Source: https://ancestors.familysearch.org/en/2MR4-14V/laura-grace-mooney-1903-1997
+
+### Result
+**No public compiled tree located in this focused search names parents for the specific Laura Stewart who married Lee B. Mooney and was mother of Violet Mooney Brock.** The only tree-returned Stewart parent couple is James Foster Stewart + Ellen Clevenger, but their Laura is explicitly married to Harry Eldon Allie. James A. Mooney + Mary Cole Nicholson belong to Lee's possible family of origin, not Laura's.
+
+### Profile-creation decision
+Do not create or publish James Foster Stewart and Ellen Clevenger as Laura Mooney's parents: that would merge two women based on a shared name while the tree itself distinguishes them by husband, county, and life dates. Do not create unnamed placeholder parents as if they were identified ancestors. The requested two parent profiles can be correctly created once a tree or record actually bridges a named couple to Lee's Laura. The best next route remains original Kentucky death certificate 1342351 (Laura Mooney, Laurel County, 10 August 1921, age 31), plus the original 1909/1913/1915 child birth records and 1910 census household.
