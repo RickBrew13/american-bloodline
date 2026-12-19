@@ -219,3 +219,19 @@ On 19 December 2026, the publisher's searchable online surname index was directl
 - Direct searchable location of the MOHS surname in the online index: https://familyrootspublishing.net/products/german-immigrants-in-american-church-records-vol-32-cincinnati-ohio-protestant-i (find MOHS near the M section).
 - Volume 33, Cincinnati Ohio Protestant II was also searched; **no MOHS surname hit** was found in its online index.
 - A copy of Vol. 32 or a targeted lookup is still needed to identify the actual Mohs entry and page reference. The online surname index is not sufficient to add parents or siblings.
+
+
+## New church-death index lead: six Mohs entries, including 1846
+HCGS's 2024 public abbreviated index for **Hamilton County, Ohio Church Death Records, 1811–1899** contains six Mohs entries:
+- Mohs, Gerhard Heinrich — 1846
+- Mohs, Friedrich — 1871
+- Mohs, Eduard Emil — 1873
+- Mohs, Friedricka — 1878
+- Mohs, Friedrich — 1879
+- Mohs, Wilhelm Gottlieb — 1898
+Public index PDF (L–R): https://hcgsohio.org/upload/Church_Deaths_1811-1899/AbbreviatedPublic03-L-R_1718830007.pdf
+The four 1871/1873/1878/1879 entries align with the known Mohs family timeline. **Gerhard Heinrich Mohs, 1846, is a new earlier Cincinnati Mohs record and a high-priority possible relative**; he could be a child of Frederick's parents or another close branch. Relationship is unknown. Wilhelm Gottlieb Mohs 1898 is consistent with son Wilhelm Gottlieb Andreas (d.1898), but the abbreviated index alone does not prove identity.
+- HCGS's full 1811–1849 church-death volume (240 pages) is described as including parents, surviving spouse, date of death, age, burial date, and church code. The abbreviated PDF only gives surname, given name, year, and a POB flag; none of the six Mohs entries has a POB asterisk. Full details have not been inspected.
+- HCGS database / index description: https://hcgsohio.org/cpage.php?pt=243
+- The 1846 entry may be in St. Paul's German Evangelical Church records, whose original register is on FamilySearch film **1514059** (1845–1879), but this church assignment is not yet confirmed. The full HCGS index should identify the church code; then the original record can be located.
+- Request the full entry for **Gerhard Heinrich Mohs (1846)** first, followed by Friedrich (1879), Friedricka (1878), Friedrich (1871), Eduard Emil (1873), and Wilhelm Gottlieb (1898). These entries may identify parents, spouses, age, burial date, and church.
