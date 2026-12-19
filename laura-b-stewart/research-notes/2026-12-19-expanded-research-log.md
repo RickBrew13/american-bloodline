@@ -101,3 +101,37 @@ Before creating any Generation IX parent pages for Laura, the existing site was 
 - These are not identified as Laura B. Stewart's parents. They must not be duplicated or relabeled as her parents merely because they are Lee's parents or because the FamilySearch tree for a different Laura Grace Mooney lists Lee Baker Mooney as her sibling.
 - The Generation IX directory is organized by surname-side couple entries; when Laura's actual parents are identified, their profiles should follow the same complete Homer Brewster profile format, have their own person folders, link to Laura as their child, and be added under the correct Stewart surname grouping. Laura's profile must reciprocally link to them.
 - No new parent profiles or Generation IX directory changes were made in this pass because Laura's father and mother remain unidentified. This avoids publishing false parentage or duplicating Lee's existing parents.
+
+
+## New original-record index leads — 19 December 2026 (Laurel/Clay KYGenWeb)
+### Possible death record for Laura Mooney
+The KYGenWeb transcription of Laurel County deaths for 1921 contains:
+- **MOONEY, LAURA**
+- Death: **10 August 1921**
+- Age: **31**
+- Volume 036, file 17921, Kentucky death certificate/index number **1342351**
+Source: https://mail.kygenweb.net/laurel/deaths/1921.htm
+
+This is a potentially strong candidate for Lee B. Mooney's wife: an age of 31 implies birth about 1890, which could fit a woman who had children beginning around 1909 and died before Lee's later household with stepmother Leota. However, the index entry alone does not identify her husband, parents, maiden name, or residence, so **do not yet treat this as proven to be Laura B. (Stewart) Mooney**. Obtain the actual death certificate no. 1342351; the informant, spouse, parents, birth place, and burial may resolve identity and reveal her parents.
+
+### Important conflicting Clay County birth-index entries
+The KYGenWeb Clay County 1915 births transcription lists **Edna F. Mooney**, born 27 February 1915, with mother's maiden surname **SMART** and given name **LAURA**:
+https://mail.kygenweb.net/clay/birth/1915i-m.htm
+This may be the same Edna Faye Mooney in the working child group, but the indexed mother's surname conflicts with the obituary-derived Stewart surname for Laura. It could reflect a different Laura, an indexing/transcription error, a previously married surname, or an incorrect working child identification. Do not ignore this discrepancy. Obtain the original birth record and compare with Edna's later records.
+
+The 1917 Clay County births transcription lists **Georgia E. Mooney**, born 20 July 1917, with mother's surname rendered **STUART** and given name **LAURA**:
+https://mail.kygenweb.net/clay/birth/1917l-o.htm
+This may be another child of a Laura Mooney/Stewart household, but it is not yet linked to Lee or to the subject. The spelling may be Stuart/Stewart, and the timing is consistent with the candidate Laura who died in 1921, but this is only a lead.
+
+A 1911 Clay County entry for Marinda Jackson gives mother Stewart, Laura (14 July 1911), which is likely an unrelated Laura Stewart and should not be connected without more evidence:
+https://mail.kygenweb.net/clay/birth/1911h-k.htm
+
+### Priority research tasks arising from these index leads
+1. Locate and inspect Kentucky death certificate **1342351** (Laurel County, Laura Mooney, died 10 Aug 1921, age 31). Determine whether the deceased was wife of Lee B. Mooney and transcribe all parent and informant fields.
+2. Locate original birth certificate for Edna F. Mooney (27 Feb 1915; mother Laura Smart) and determine whether the maiden name really is Smart.
+3. Identify Georgia E. Mooney (20 Jul 1917; mother Laura Stuart) through later census, marriage, death, and family tree records; test whether she belongs to Lee and Laura.
+4. Reconcile these records with Violet's obituary, which identifies her mother as Laura Stewart, and the existing working child list. Do not silently change names or parentage.
+5. If the 1921 Laura Mooney is confirmed as Lee's wife, use her death certificate as the lead to identify her own parents and then create the requested Generation IX parent profiles and reciprocal links.
+
+### Current assessment
+This is the first promising date-specific death-record lead for Laura herself and a possible route to her parents. It is still a candidate identification, not proof. The mother-surname conflict (Stewart vs Smart) must be resolved from original records before creating the parents' profiles.
