@@ -55,3 +55,11 @@ The HCGS public abbreviated 19th-century death-notice index contains two entries
 The place-of-birth indicator is blank for both. These are index hits, not the original notices; exact publication dates, age, relatives, and text still require the full index or original newspaper. HCGS says original notices are held on microfilm at the Cincinnati & Hamilton County Public Library and may be requested by email once the exact publication date is known.
 - Public index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%20and%20Obits/HCGS-19thCenturyDeathNotices-AbbreviatedIndex-M-O.pdf
 - HCGS instructions for acquiring notices: https://hcgsohio.org/cpage.php?pt=62
+
+
+## Church archive and contextual photograph leads
+- HCGS's German Evangelical church-history chart identifies German Evangelical St. Paul's Church at 15th and Race from 1851, with **Gustave Eisenlohr as pastor from 1857 to 1879**. This matches the G. W. Eisenlohr named on the 1862 marriage return and the HCGS marriage index's church attribution.
+- HCGS church-history chart / overview: https://hcgsohio.org/upload/files/Local%20Records/Church%20Records/Rau_GENEALOGY_OF_SOME_GERMAN_EVANGELICAL_Churches_in_Cincy_and_history.pdf
+- HCGS's *Churches of Cincinnati* guide identifies the Public Library of Cincinnati and Hamilton County as repository for St. Paul Evangelical Protestant Church records (1845–1948), at 15th and Race. A local history article reports CHPL call number **MF929.377178 S1494** for the St. Paul archive; verify exact reel/series with CHPL before ordering or requesting scans.
+- St. Paul's building was constructed in 1850 and the congregation occupied it until 1948. Current exterior photograph by Warren LeMay, taken 17 Sep 2017: https://www.flickr.com/photos/warrenlemay/41378929884. It documents the historic church, not Fredericka personally. A historic interior photograph is linked from https://www.pinterest.com/pin/deutsche-evangelishe-st-paulus-kirche-st-pauls-german-evangelical-church--290904457168577783/ (secondary image host; confirm original provenance before publication).
+- Church registers may reveal godparents/sponsors and kin; actual registers have not yet been examined.
