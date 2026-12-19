@@ -211,3 +211,11 @@ Source index: https://hcgsohio.org/upload/files/Local%20Records/Death%20Notices%
 - A full-text search of the 1882–83 Williams Cincinnati Directory found no Mohs entry. This is consistent with the younger children being in the orphan home and the older children not yet independently listed under Mohs; it does not prove they left Cincinnati.
 - Searches for Emma Mohs and Georg/George Mohs in the 1880 Cincinnati census have not yet produced a reliable indexed match. The 1880 orphan-home census names only Louisa, Wilhelm, and Fred. Emma (about 16) and George (about 14) may have been in service, with relatives, or enumerated under another household/name; do not assume their placement.
 - Priority: use the 2024 six-orphan-asylum index and Mss 1043 admission/dismissal registers to identify where each child went after Frederick and Friederike died.
+
+
+## Verification update — German Immigrants in American Church Records, Volume 32
+On 19 December 2026, the publisher's searchable online surname index was directly checked. **MOHS is present** at the M-section of the 5,631-surname index. Volume 32 contains ten Cincinnati/Hamilton County Protestant congregations, including St. Paul's German Evangelical Church and St. Paul's German Evangelical Protestant Church. The online index does **not** identify given names, pages, or which of the ten churches contains the Mohs entry. Therefore this is a strong research lead, but it does not yet prove the entry belongs to Frederick, Fredericka, their children, or the St. Paul congregation.
+- Vol. 32 publisher page, church list and description: https://familyrootspublishing.net/products/german-immigrants-in-american-church-records-vol-32-cincinnati-ohio-protestant-i
+- Direct searchable location of the MOHS surname in the online index: https://familyrootspublishing.net/products/german-immigrants-in-american-church-records-vol-32-cincinnati-ohio-protestant-i (find MOHS near the M section).
+- Volume 33, Cincinnati Ohio Protestant II was also searched; **no MOHS surname hit** was found in its online index.
+- A copy of Vol. 32 or a targeted lookup is still needed to identify the actual Mohs entry and page reference. The online surname index is not sufficient to add parents or siblings.
