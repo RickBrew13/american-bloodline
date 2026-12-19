@@ -88,3 +88,16 @@ Source: https://www.number-one.org/~rigg/ThomasRigg/g1/p707.htm
 
 The two compiled sources disagree on Laura's birth year (1890 vs 1895) but both associate a Laura B. Stewart with Ellen Clevenger. The Thomas Rigg page explicitly ties its Laura to Harry Eldon Allie, not Lee B. Mooney. No source found in this pass connects the Ancestry Laura B. Stewart entry to Lee B. Mooney, Violet Mooney Brock, or the Clay/Laurel County Mooney family. Therefore **Ellen Clevenger and James Foster Stewart remain an unverified name-collision / candidate lead, not Laura Mooney's established parents**. Do not create or publish them as Laura's parents, do not link them to her, and do not add them to the Mooney/Stewart Gen IX placement unless a record bridges the identities.
 The 1900 Boyd County census citation shown by the Thomas Rigg compilation (Cannonsburg, Boyd County, page 25A, ED 11) is a useful next check for the Allie-associated Laura and her birth household. The key identity test remains whether Lee and Laura Mooney appear in a record naming Laura's birthplace, parents, or prior household.
+
+
+## Website / Generation IX parent-profile audit — 19 December 2026
+Before creating any Generation IX parent pages for Laura, the existing site was inspected against the Homer Brewster Jr. profile structure and the Generation IX directory.
+
+- Laura's public profile is categorized Generation VIII and currently states that her own parents are unidentified.
+- The Generation IX directory already has a **Mooney Side** couple entry for James A. Mooney and Mary Nicholson Mooney.
+- The existing Lee B. Mooney profile links James A. Mooney (1862–1940) and Mary Nicholson Mooney (1862–1923) as **Lee's** parents. Their individual Generation IX profile pages already exist:
+  - https://rickbrew13.github.io/american-bloodline/generation-9/james-a-mooney/
+  - https://rickbrew13.github.io/american-bloodline/generation-9/mary-nicholson-mooney/
+- These are not identified as Laura B. Stewart's parents. They must not be duplicated or relabeled as her parents merely because they are Lee's parents or because the FamilySearch tree for a different Laura Grace Mooney lists Lee Baker Mooney as her sibling.
+- The Generation IX directory is organized by surname-side couple entries; when Laura's actual parents are identified, their profiles should follow the same complete Homer Brewster profile format, have their own person folders, link to Laura as their child, and be added under the correct Stewart surname grouping. Laura's profile must reciprocally link to them.
+- No new parent profiles or Generation IX directory changes were made in this pass because Laura's father and mother remain unidentified. This avoids publishing false parentage or duplicating Lee's existing parents.
