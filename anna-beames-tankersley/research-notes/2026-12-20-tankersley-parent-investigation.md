@@ -108,3 +108,53 @@ Search leads checked:
 - FamilySearch 1830 Jesse Beams record: https://www.familysearch.org/ark:/61903/1:1:XHPZ-QDP
 - Ancestry 1830 Beams search: https://www.ancestry.com/search/categories/cen_1830/?name=_beam
 - Whitley County marriage transcription: https://genealogytrails.com/ken/whitley/mar-book1-groomA-L.html
+
+## Expanded Jesse Beams and surrounding-state pass
+
+This pass broadened the search to earlier Kentucky and Tennessee records, Wilkes County, North Carolina, and the Campbell/Claiborne border region.
+
+### Jesse Beams and Catherine/Katherine Lay
+
+The strongest Jesse evidence now located is a cluster of linked records and compiled research:
+
+- WikiTree identifies Jesse Beams as born about 1800, with conflicting later census birthplaces (North Carolina, Kentucky, and Tennessee), resident in Whitley County by 1819, and taxed on Indian Creek, initially for 50 acres and later for as much as 300 acres.
+- The same profile cites the 1830 Whitley census, where Jesse is listed near his father-in-law, the 1840 Whitley census, the 1860 Whitley census, and the 1870 mortality schedule. The indexed 1870 household reads Jesse Brans/Beams, age 52, Catherine/Katharine, age 50, and James, age 15.
+- Catherine’s WikiTree profile identifies her cautiously as Catherine (Lay) Beams, wife of Jesse, probably married about 1815 in Knox County, and places the couple on Indian Creek near her parents. It names her parents as Jesse “Valley” Lay and Hannah Lay, but explicitly labels the Beams surname connection as “thought to be” rather than proven by a marriage record.
+- A FamilySearch/RootsWeb-derived reconstruction gives Jesse as a son of James Beams and Nancy Lay. This is consistent with the local land and census chronology, but the parentage is derivative rather than a newly read original record.
+
+### James Beams and Nancy Lay — strengthened exclusion for Anna’s parentage
+
+The James/Nancy family is now better documented than in the earlier pass. FamilySearch’s public person page lists 11 children: Hannah Nancy, Susannah, William, Jesse, Alcy, Anna (born 1803), Jane, Elizabeth, Samuel, Fielden, and Michel Lucinda. Find a Grave and WikiTree independently list the same recognizable sibling cluster, including Anna Beams Cox (1803–1876), Elizabeth Beams Cooper (1810–1897), Samuel Beams (1814–1885), Fielden Beams (1819–1900), and Michel Lucinda Beams (1826–1895).
+
+This makes James and Nancy even less likely to be Anna Tankersley’s parents: their documented 11-child family has an Anna born in 1803 who married Matthew Cox, and no second daughter born about 1821 is identified. The possibility of an omitted child cannot be mathematically disproved from compiled trees, but it is not supported by the available family reconstruction and should not be used as a parent assignment.
+
+### Earlier and neighboring-state context
+
+James Beams and Jesse Lay appear together in a 1795 Washington County, Southwest Territory (now Tennessee) tax-list reference. James later appears in Knox County, Kentucky, from 1807 and in Whitley County tax lists from 1819 onward. Jesse Lay’s family lived along Indian Creek near the Kentucky–Tennessee line, with documented Campbell County, Tennessee connections. This explains why a Tennessee marriage for Anna is geographically plausible, but it does not identify Anna’s Beams parents.
+
+The accessible 1820 Whitley census index records Jesse Beams as a household of five, coded `200100 10100`, on the indexed page. The code indicates a young household with a male aged 26–45, a female aged 16–26, two males under 10, and one female under 10. Anna’s estimated birth around 1821 means she would not yet be present in that 1820 household, so this entry neither proves nor excludes her as a later daughter. The 1830 image viewer was again unusable in the public browser: it returned an empty shell rather than a readable census page. No claim is made about the 1830 age columns.
+
+A 2001 Beams-family discussion also reports Jesse on Indian Creek, James on Clear Fork, and William, Samuel, and Fielden Beams in Whitley tax lists. It offers a tentative James/Nancy child list but explicitly says the Beams relationships remain sketchy. It is useful as a lead map, not as proof.
+
+### Current assessment
+
+Jesse Beams is now a better-documented local candidate than before, and his marriage to a probable Catherine Lay explains his proximity to the same Whitley/Campbell network. However, no record yet connects him to Anna/Annie Beams Tankersley, no readable 1830/1840 household image has been obtained, and no marriage, probate, deed, or family record names Anna as his daughter. **Jesse remains below 50% confidence and is not added as Anna’s father.**
+
+Sources checked in this pass:
+
+- Jesse Beams, WikiTree: https://www.wikitree.com/wiki/Beams-130
+- Catherine (Lay) Beams, WikiTree: https://www.wikitree.com/wiki/Lay-1031
+- Jesse “Valley” Lay, WikiTree: https://www.wikitree.com/wiki/Lay-531
+- James Beams, WikiTree: https://www.wikitree.com/wiki/Beams-78
+- James Beams, FamilySearch public profile: https://ancestors.familysearch.org/en/LH1G-TYF/james-beams-1767-1861
+- Michel Lucinda Beams Hicks, FamilySearch public profile: https://ancestors.familysearch.org/en/KGSH-TFX
+- Samuel Beams, Find a Grave: https://www.findagrave.com/memorial/106414428/samuel-beams
+- Nancy Lay Beams, Find a Grave: https://fr-ca.findagrave.com/memorial/159845532/nancy-beams
+- Elizabeth Beams Cooper, WikiTree: https://www.wikitree.com/wiki/Beams-111
+- James Beams family reconstruction: https://freepages.rootsweb.com/~jrichmon/genealogy/stfdfam/bems0514.htm
+- 1820 Whitley County census index: https://www.brandywinecrucible.org/archive/ky,%20whitley%20co%201820%20census%20index.pdf
+- 2001 Beams family discussion: https://www.genealogy.com/forum/surnames/topics/beams/41/
+- Whitley County land-record guide: https://ldsgenealogy.com/KY/Whitley-County-Land-Records.htm
+- Whitley County Clerk records page: https://whitleycountyclerk.ky.gov/records/
+- 1830 Jesse Beams indexed record: https://www.familysearch.org/ark:/61903/1:1:XHPZ-QDP
+- 1840 Jesse O. Beams indexed record: https://www.familysearch.org/ark:/61903/1:1:XHTP-VY2
