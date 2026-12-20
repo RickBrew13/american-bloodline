@@ -58,3 +58,19 @@ Sources:
 ## Status
 
 Anna’s parents and siblings remain unconfirmed. No candidate has been added to her profile because no candidate currently exceeds 50% confidence.
+
+
+## Additional tested lead — James and Nancy Lay Beams
+
+A substantial eastern Kentucky Beams family was identified through Find a Grave memorials for their children Samuel Beams, Anna Beams Cox, and Elizabeth Beams Cooper. The family’s parents were James Beams (1765/1767–1861) and Nancy Lay (1768–1860), who married in Wilkes County, North Carolina, in 1793 and migrated to the Knox/Whitley County Kentucky area.
+
+Their documented daughter **Anna Beams Cox was born 1 June 1803 and died 15 November 1876**. Her spouse was Mathew Cox, and her siblings included Hannah Nancy, Susannah, Elizabeth, Samuel, Fielden, and Michel Lucinda. This is a real Beams family in the correct general region, but it is not the Tankersley wife: the dates, spouse, and life course are different, and the documented sibling list does not provide a second Anna born about 1821.
+
+**Conclusion:** James Beams and Nancy Lay are rejected as Anna Tankersley’s parents. The evidence is useful as an exclusion and as proof that the surname existed locally, but it does not identify the subject’s family. Jesse Beams remains a separate, weak regional lead below 25% confidence.
+
+Sources:
+
+- Samuel Beams memorial, https://www.findagrave.com/memorial/106414428/samuel-beams
+- Anna Beams Cox memorial, https://www.findagrave.com/memorial/53823187/anna-cox
+- Elizabeth Beams Cooper memorial, https://fr-ca.findagrave.com/memorial/149167337/elizabeth-cooper
+- Nancy Ellen Lay Beams memorial, https://nb.findagrave.com/memorial/159845532/nancy_ellen-beams
