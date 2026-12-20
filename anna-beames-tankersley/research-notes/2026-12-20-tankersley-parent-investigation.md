@@ -90,3 +90,21 @@ Additional source:
 
 - Whitley County, Kentucky Marriage Book 1, 1818–1850, marriages by groom A–L: https://genealogytrails.com/ken/whitley/mar-book1-groomA-L.html
 - MyHeritage public index result for Annie Beams/Tankersley, surfaced in search results but original record not exposed: https://www.myheritage.nl/names/annie_beams
+
+
+## Tennessee marriage and census pass
+
+The Tennessee search was expanded around the reported 1842 marriage and the Kentucky border counties: Campbell, Claiborne, Scott, Union, and Anderson. Public web indexes and genealogy searches produced no original marriage entry or image naming William Tankersley and Anna/Annie Beams, and no census transcription placing Anna in a Beams/Beames household.
+
+The only repeatable result was the MyHeritage-derived claim that **Annie Beams married William Nathaniel Tankersley in Tennessee in 1842**, at about age 21. The underlying county, bond, consent note, and record image were not exposed. It therefore confirms a research direction, not Anna’s parents.
+
+The public FamilySearch/Ancestry census routes remained technically unusable: FamilySearch’s indexed Jesse Beams record redirected to a cookie/sign-in error, while Ancestry’s public 1830 search rendered an empty JSON shell. No household age counts were extracted and no parent candidate was attached.
+
+The next manual-image targets are Tennessee marriage books around 1842 and 1830/1840 census pages in the border counties. **Anna’s parents remain unknown; no candidate is above 50% confidence.**
+
+Search leads checked:
+
+- MyHeritage Annie Beams index: https://www.myheritage.nl/names/annie_beams
+- FamilySearch 1830 Jesse Beams record: https://www.familysearch.org/ark:/61903/1:1:XHPZ-QDP
+- Ancestry 1830 Beams search: https://www.ancestry.com/search/categories/cen_1830/?name=_beam
+- Whitley County marriage transcription: https://genealogytrails.com/ken/whitley/mar-book1-groomA-L.html
