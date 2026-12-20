@@ -1,0 +1,60 @@
+# Anna Beames Tankersley — parent investigation
+
+Research date: 20 December 2026
+
+## Identity being investigated
+
+The profile subject is Anna/Annie Beames Tankersley, wife of William Tankersley and mother of the Knox County, Kentucky Tankersley children. The profile records an estimated birth around 1817–1821, usually Kentucky, and death in April/May 1880 in the Knox County area. Her worn cemetery memorial gives the name Anna Beames Tankersley and the date 17 February 1821–8 May 1880, while the 1880 mortality schedule gives death in April 1880.
+
+The spelling varies between Beames, Beams, and Beams/Beames in the records and compiled trees. Eliza Helton’s 1914 Kentucky death certificate names her mother as Annie Beams, born Tennessee, but other records and the family memorial tradition place Anna’s birth in Kentucky. This conflict must remain explicit.
+
+## What is established
+
+The following records and memorial pages consistently connect Anna to William Tankersley and their children:
+
+- 1850 Knox County, Kentucky census: William Tankisly, age 33, Ann, age 29, and children Martha A., Michael, Eliza, James, and Manuel.
+- Eliza Helton’s 1914 Kentucky death certificate: father William Tankesley, born Tennessee; mother Annie Beams, born Tennessee.
+- Find a Grave memorial 14520222: Anna Beames Tankersley, 1821–1880, with William Tankersley and the later children Martha, Michael, Eliza, Nancy, Sarah, Jesse, Charity, and John W.
+- Daughter memorial pages for Eliza, Martha, and Charity repeat William and Anna as the parents.
+
+## Parent search and candidate assessment
+
+No reliable record naming Anna’s parents has been found.
+
+A possible regional lead is **Jesse Beams**, who appears in Whitley County tax/census-related material from about 1819 through 1850. Whitley County was formed from Knox County in 1818, making the geography plausible. However, no record found so far connects Jesse Beams to Anna, and no household or age evidence proves that a daughter of the right age was Anna Beames Tankersley. Other Beams families in eastern Kentucky are also possible.
+
+**Confidence in Jesse Beams as Anna’s father: below 25%.** He should not be attached to Anna’s profile unless an original census, marriage, probate, land, Bible, or other identity-linked record is found.
+
+The search also found later Beams families in Whitley/Knox counties, but they are too late or too weakly connected to identify Anna’s parents. A 19th-century family-tree page that identifies William as William Nathaniel Tankersley and Anna as Annie Beams does not name Anna’s parents.
+
+## Siblings and other family
+
+Anna’s siblings are not established. The known children attributed to her and William are:
+
+- Martha A. Tankersley Trosper, 1842–1934;
+- Michel/Michael Tankersley Harris, about 1844–1880;
+- Eliza Tankersley Helton, 1845–1914;
+- Nancy Catherine Tankisley Sturgill, 1851–1949;
+- Sarah A. Tankersley Thompson, 1854–1912;
+- Jesse Tankersley, 1857–1934;
+- Charity Jane Tankersley Andrew, 1858–1937;
+- John W. Tankersley, 1866–1945.
+
+The memorial-page family links are useful for identifying the children but are derivative and should not be treated as proof of Anna’s parentage.
+
+## Next records to seek
+
+The most promising next steps are page-by-page review of 1830 and 1840 census households in Knox and Whitley Counties under Beams, Beames, and similar spellings; Kentucky marriage records before about 1842; and probate, land, church, or cemetery records for Jesse Beams and other adult Beams men in the region.
+
+Sources:
+
+- Find a Grave memorial 14520222, https://es.findagrave.com/memorial/14520222/anna-tankersley
+- Find a Grave memorial 48833034, https://es.findagrave.com/memorial/48833034/eliza-helton
+- Find a Grave memorial 42411666, https://es.findagrave.com/memorial/42411666/martha_a-trosper
+- Find a Grave memorial 28033400, https://es.findagrave.com/memorial/28033400/charity_jane-andrew
+- Existing profile sources: 1850 Knox County census; Eliza Helton Kentucky death certificate, 1914; 1880 Knox County mortality schedule; Anna’s cemetery memorial.
+- Regional lead: Jesse Beams, WikiTree, https://www.wikitree.com/wiki/Beams-130
+
+## Status
+
+Anna’s parents and siblings remain unconfirmed. No candidate has been added to her profile because no candidate currently exceeds 50% confidence.
