@@ -74,3 +74,19 @@ Sources:
 - Anna Beams Cox memorial, https://www.findagrave.com/memorial/53823187/anna-cox
 - Elizabeth Beams Cooper memorial, https://fr-ca.findagrave.com/memorial/149167337/elizabeth-cooper
 - Nancy Ellen Lay Beams memorial, https://nb.findagrave.com/memorial/159845532/nancy_ellen-beams
+
+
+## Census and marriage-record pass
+
+The accessible Whitley County, Kentucky Marriage Book 1 transcription for 1818–1850 was checked. It contains **Sam Beams and Elizabeth Tye, 30 March 1840**, with the note that Elizabeth was the daughter of Joshua Tye. It does not contain a William Tankersley–Anna/Annie Beams entry in the accessible groom A–L section, and searches of the available index did not produce a Tankersley/Beams marriage.
+
+This is not proof that no Whitley marriage existed, because the remaining index pages and original bonds may require separate access. It does, however, make a Whitley marriage less likely. A MyHeritage-derived tree repeatedly reports that Annie Beams married William Nathaniel Tankersley in **1842 in Tennessee**, at about age 21. The result does not expose an original county, bond, consent note, or image, so it is a lead only.
+
+The accessible indexed 1830 FamilySearch record for Jesse Beams could not be read because FamilySearch redirected to a sign-in/cookie error, and the Ancestry public search page rendered only an empty JSON shell. No household age counts were therefore extracted from the original image. The 1820 Whitley index confirms a James Beams household, but the documented James/Nancy family’s daughter Anna is the separate Anna Beams Cox, born 1803.
+
+**Current verdict:** Anna’s parents remain unknown. The best next target is the Tennessee marriage index/original bond around 1842, followed by 1830/1840 census images in Tennessee counties bordering Knox County Kentucky.
+
+Additional source:
+
+- Whitley County, Kentucky Marriage Book 1, 1818–1850, marriages by groom A–L: https://genealogytrails.com/ken/whitley/mar-book1-groomA-L.html
+- MyHeritage public index result for Annie Beams/Tankersley, surfaced in search results but original record not exposed: https://www.myheritage.nl/names/annie_beams
