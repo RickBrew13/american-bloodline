@@ -4,7 +4,9 @@ Note added 21 December 2026. All leads in this note remain open.
 
 ## What was read
 
-The Work Programs Administration typescript for Bullock County held in the Internet Archive item wpafilesbullock02 ("W.P.A. files, marriage records ... Bullock County"; the volume is labelled "Volume 4, W.P.A. Book says Volume 3 BLACK", covering 1868 to 1873) is a typed "Marriage License Index, Black, Volume 3, 1868-1873". Its page images were read on 21 December 2026. Three index entries carry Pugh and Pou names, and each appears twice, once in the groom half and once in the bride half of the index:
+The Work Programs Administration typescript for Bullock County held in the Internet Archive item `wpafilesbullock02` ("W.P.A. files, marriage records ... Bullock County"; the volume is labelled "Volume 4, W.P.A. Book says Volume 3 BLACK", covering 1868 to 1873) is a typed "Marriage License Index, Black, Volume 3, 1868-1873". Its page images were read on 21 December 2026.
+
+Three index entries carry Pugh and Pou names, and each appears twice, once in the groom half and once in the bride half of the index:
 
 - Groom index, POU section: "Pou, Elie - Thomas, Josephine - 1/9/1870 - 108 - Jesse Weems, MG".
 - Groom index, POU section: "Pou, Vicy - Western, William - 3/20/1873 - 446 - W. C. Smith, JP".
@@ -33,7 +35,7 @@ The page-by-page pass of volume 3 on 20 December 2026 recorded no Pugh or Pou en
 
 ## Open leads
 
-- Peggie Pugh, paired with James Howard by licence of 31 December 1873, remains an open candidate for a Pugh connection to Ben Pough. No record yet names her parents or ties her to Ben.
+- Peggie Pugh, paired with James Howard by licence of 31 December 1873, remains an open candidate for a Pugh connection to this line. No record yet names her parents or ties her to it.
 - Vicy Pou and Elie Pou remain open candidates within the same Pou family of Bullock County. The index names both halves of each pair but states no parents, age or colour notation, so neither marriage is tied to our line yet.
 - Elijah Pou married Sarah Paschal by licence of 9 November 1867, married 26 November 1867, volume 1A, p. 131, image 165, officiant Solomon Derry MG, read from the original 20 December 2026. He is an open candidate relative, unproved.
 - B. A. Pugh married Mrs. L. A. Fuzzell by licence of 19 February 1868, married 20 February 1868, volume 1A, p. 40, image 71. Race is not stated in the entry and it may be a white entry. It is not Benjamin, and it stays open only as a look-alike.
