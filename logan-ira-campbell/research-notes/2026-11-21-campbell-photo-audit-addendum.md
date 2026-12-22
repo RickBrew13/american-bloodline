@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>2026-11-21-campbell-photo-audit-addendum.md</title></head><body><p>Copy of the Drive note <b>2026-11-21-campbell-photo-audit-addendum.md</b> (personal archive copy, made 22 December 2026; original remains in Drive untouched).</p><pre># Campbell photo/document audit addendum — 21 Nov 2026
+
+This addendum updates the 20 Nov image audit. All FamilySearch source-card thumbnails and all Photos and Memories thumbnails visible on Logan Ira, Ora, James, and Maude&#x27;s published FamilySearch profile pages have been fetched at the source&#x27;s offered thumbnail size and archived. The exact original thumbnails remain in the Gen VII James × Maude couple Pictures folder; copies are also present in the personal profile archives where they concern that individual. The website galleries show enlarged display derivatives and explicitly state that upscaling adds no detail.
+
+## Photos/clippings on the four public profiles
+
+- Logan: shared Campbell marker photo from Find a Grave memorial 18113403 is now a locally hosted profile/hero image. The 250px memorial image was accessible through an image-rendering route after the direct host returned 403; local copy retained at source resolution and enlarged for the page. The visible Logan inscription appears to read 26 May 1897–30 May 1970, whereas FamilySearch gives 9 May 1897–30 March 1970. This is a visible source conflict; the image is identified as a family/couple marker attached to Logan’s memorial, not a proven exact-date transcription. Gallery also includes Sam’s obituary clipping naming Logan and Ora as his parents, all two retrievable FamilySearch source-card images for Logan, and the related James/Maude marker thumbnail.
+- Ora: shared Campbell marker photo is also the hero image, explicitly as a couple/family marker rather than an individual portrait. Gallery contains her own memorial photo URL, Logan&#x27;s linked marker photo, Sam&#x27;s two associated memorial photos and obituary clipping, both retrievable Ora source-card thumbnails and the FamilySearch parent-marker thumbnail. Find a Grave’s photo-hosted image URLs return 403 directly from this workspace; her memorial page/photo remains linked.
+- James: Find a Grave marker is the profile hero; gallery also has the Casey County News clipping, two FamilySearch Photos and Memories attachment thumbnails, the three visible source-card thumbnails, and both related parent-marker thumbnails. The 1930 census/marriage/death source images shown by FamilySearch were archived as thumbnails, not original full records.
+- Maude: Find a Grave marker is the hero, and her full visible Find a Grave photo list is represented: marker, death-certificate image and funeral clipping. Her five FamilySearch Photos and Memories thumbnails and the two available source-card thumbnails are included, as well as both related parent-marker thumbnails. The visible FamilySearch Kentucky Marriages source-card image request returned 404, so that thumbnail could not be saved. Find a Grave’s source image URLs return 403 directly here; source pages remain linked.
+
+## Open conflicts preserved
+
+- FamilySearch lists Logan and Ora&#x27;s eldest daughter as Nelma Campbell (1920–deceased); their Find a Grave child links list Naomi Campbell Reeves (1919–1985). Whether those names identify the same daughter remains unresolved.
+- Maude&#x27;s Find a Grave memorial burial field says Raney Cemetery; attached 2013 Casey County News clipping says Williams Cemetery on Tennessee Ridge/Rainwater Cemetery.
+- James&#x27;s profile/memorial heading gives 1864 birth; attached indexed death-record text gives 23 Sep. 1863.
+- Maude&#x27;s FamilySearch profile names mother Elizabeth Williams; her Find a Grave memorial names Elizabeth (Edward) Edwards Combs.
+
+The full inventory of public FamilySearch cards/attachments, memorial pages, contributors, dates, gaps and image endpoints is in the prior `2026-11-20-campbell-gen6-image-document-audit.md` and `2026-11-20-campbell-full-familysearch-image-and-record-audit.md` files. No Google Docs were changed.
+</pre></body></html>
