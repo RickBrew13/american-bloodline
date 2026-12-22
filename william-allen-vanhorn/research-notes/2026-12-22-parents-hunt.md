@@ -15,3 +15,13 @@ No parent couple can be named for William Allen VanHorn from sources found. Pare
 - Robert's birth certificate jurisdiction/number (may give William's age/birthplace/residence).
 - Hamilton County/Cincinnati marriage index for William VanHorn × Eva Luft (c.1956-1962).
 - 1960 census / Cincinnati city directory for a William A. VanHorn household.
+
+
+## Additional spellings / records checked 22 Dec 2026 (second pass)
+- "William Allen Van Horn" / "William A VanHorn" Ohio/Kentucky/WWII draft — returned William Allen Van Horn (1873-1935, Poplar Fork Cemetery, Licking County, Ohio), too early to be Robert's father; and unrelated modern officers. Not merged.
+- "Robert Vanhorn" 1962 Eva Luft — OSU 1960 yearbook Robert VanHorn only; no link.
+- Workspace/memory checked: only Robert's birth-certificate parentage is documented; no named parents for William anywhere on file.
+- Spelling variants to keep trying: Van Horn (two words), VanHorn, Vanhorne, Van Horn(e) in census/draft/city-directory indexes for Hamilton County OH and Northern Kentucky, c.1930-1962.
+
+## Rule applied
+William's folder now exists (standard subfolders). His parents will get Gen VI profiles + folders and Gen 6 listing linked both ways ONLY when a record names them for THIS William. Until then Parents = Unknown; no speculative parent profiles.
