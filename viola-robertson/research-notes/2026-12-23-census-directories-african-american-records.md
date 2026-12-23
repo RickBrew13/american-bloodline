@@ -99,3 +99,13 @@ The roster’s record description states that the underlying service cards could
 **Assessment:** this military-source comparison adds four named Robertson/Roberson men but proves no parent, sibling, maiden identity, spouse, or additional child for Viola. The profile remains: **parents unknown; siblings unknown; Pansy the only proven child**.
 
 Source: [South Carolina World War I colored roster, Newberry County entries](https://genealogytrails.com/scar/newberry/wwi_colored.htm).
+
+## WWI draft-index and service-card search
+
+The public Newberry County WWI draft transcription was searched under Robertson, Roberson, and likely spelling variants. It contains no female registrant and therefore cannot directly identify Viola or her mother. It does list male Robertson/Roberson community leads—including Samuel E. Robertson, Olie Robertson, Ernest Roberson, and John Andrew Roberson—but none is connected by the index to Viola Wirth, Nelson Wirth, Been Wirth, or Ned.
+
+The actual FamilySearch draft-card collection remains useful for testing male relatives and collateral lines because the cards may provide birth date and place, residence, occupation, dependents, nearest relative, and sometimes the father’s birthplace. The accessible public index/transcription does not expose those fields, and FamilySearch’s record images require the collection’s image-browse route and account/session access. No parent, sibling, maiden identity, or spouse link is created from the index alone.
+
+**Assessment:** the draft-index pass adds collateral-line names but does not identify Viola’s mother or father and does not connect the Wirth candidate to Ned. Parents, siblings, and additional children remain unproven.
+
+Sources: [Newberry County World War I draft transcription](https://genealogytrails.com/scar/newberry/wwi_draft.htm); [FamilySearch World War I Draft Registration Cards, 1917–1918](https://www.familysearch.org/en/search/collection/1968530); [FamilySearch collection description and record fields](https://www.familysearch.org/en/wiki/United_States,_World_War_I_Draft_Registration_Cards_-_FamilySearch_Historical_Records).

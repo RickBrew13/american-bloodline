@@ -103,3 +103,13 @@ The roster’s record description states that the underlying service cards could
 **Assessment:** this military-source comparison adds four named Robertson/Roberson men but proves no parent, sibling, spouse, or additional child for Ned. The profile remains: **parents unknown; siblings unknown; Pansy the only proven child**.
 
 Source: [South Carolina World War I colored roster, Newberry County entries](https://genealogytrails.com/scar/newberry/wwi_colored.htm).
+
+## WWI draft-index and service-card search
+
+The public Newberry County WWI draft transcription was searched under Robertson, Roberson, Nedd, Ned, and likely spelling variants. It does **not** list Ned Robertson/Roberson. It does list **Samuel E. Robertson** of Newberry, **Olie Robertson** of Newberry Route 4, **Ernest Roberson** of Newberry, **John Andrew Roberson** of Newberry R.F.D., and additional Robertson/Roberson men in Whitmire, Little Mountain, Pomaria, and nearby districts. These entries are not evidence that any man was Ned’s relative.
+
+The actual FamilySearch draft-card collection is the next record-level target because the cards may provide birth date and place, residence, occupation, dependents, nearest relative, and sometimes the father’s birthplace. The accessible public index/transcription does not expose those fields, and FamilySearch’s record images require the collection’s image-browse route and account/session access. No parent or sibling link is created from the index alone.
+
+**Assessment:** the draft-index pass excludes Ned from the accessible Newberry transcription but does not exclude a card filed under a neighboring board or variant spelling. Parents, siblings, and additional children remain unproven.
+
+Sources: [Newberry County World War I draft transcription](https://genealogytrails.com/scar/newberry/wwi_draft.htm); [FamilySearch World War I Draft Registration Cards, 1917–1918](https://www.familysearch.org/en/search/collection/1968530); [FamilySearch collection description and record fields](https://www.familysearch.org/en/wiki/United_States,_World_War_I_Draft_Registration_Cards_-_FamilySearch_Historical_Records).
