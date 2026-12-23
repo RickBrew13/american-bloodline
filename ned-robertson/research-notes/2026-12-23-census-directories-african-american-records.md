@@ -116,8 +116,8 @@ Sources: [Newberry County World War I draft transcription](https://genealogytrai
 
 ## Freedmen’s Bureau lead — Edmund Roberson, 1866
 
-The Smithsonian’s National Museum of African American History and Culture database identifies **Edmund Roberson** in a Newberry, South Carolina, Freedmen’s Bureau field-office record dated **28 February 1866**. The record belongs to NARA publication M1910, roll 93, Newberry labor-contract records. The indexed entry gives no age, spouse, children, former enslaver, residence within the district, or relationship to Ned.
+The Smithsonian’s National Museum of African American History and Culture database identifies **Edmund Roberson** in a Newberry, South Carolina, Freedmen’s Bureau field-office record dated **28 February 1866**. The original contract image identifies him as **age 25**, paid **$18 per month**, and marks the signature field “his mark.” That places his estimated birth around 1840–1841. The contract page gives no spouse, children, former enslaver, or relationship to Ned.
 
-Edmund is now the earliest county-level African American Roberson lead found in this pass. He is a possible community or ancestral-line subject for further record-by-record tracing, but the single indexed appearance does not prove that he was Ned’s father, grandfather, or any other relative.
+Edmund is now the earliest county-level African American Roberson lead found in this pass and a plausible parent-generation or older collateral relative. The image still does not prove that he was Ned’s father, grandfather, or any other relative.
 
-Source: [NMAAHC Freedmen’s Bureau record for Edmund Roberson](https://nmaahc.si.edu/freedmens-bureau/record/fbs-1662423774659-1662424794029-0); [NMAAHC Newberry Freedmen’s labor-contract index](https://iaamuseum.org/center-for-family-history/blog/newberry-district-sc-freedmens-labor-contracts-1866-1867-and-1868-2/).
+Sources: [NMAAHC Freedmen’s Bureau record for Edmund Roberson](https://nmaahc.si.edu/freedmens-bureau/record/fbs-1662423774659-1662424794029-0); [original contract image](https://ids.si.edu/ids/deliveryService/id/NMAAHC-007492089_01176); [NMAAHC Newberry Freedmen’s labor-contract index](https://iaamuseum.org/center-for-family-history/blog/newberry-district-sc-freedmens-labor-contracts-1866-1867-and-1868-2/).
