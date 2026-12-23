@@ -1,0 +1,18 @@
+GEN VII FARMER — parents (Gen8, existing) + grandparents (Gen9) note, 23 Dec 2026
+
+CHARLEY TIPTON FARMER (20 Aug 1880-1972 exact date/place unknown) — parents Stephen Farmer (4 May 1848-19 Feb 1936) + Mary Frances Cook Farmer (27 Nov 1857-1943, m.4 Mar 1875 Jackson Co):
+- EXISTING root pages verified live: /stephen-farmer/ + /mary-frances-cook-farmer/; Gen8 Farmer Side card links both, count 1 each. Stephen's Children box lists Charley Tipton Farmer (20 Aug 1880-1972) and links him. Gen7 box now links both.
+- TIER (story prose): compiled Genealogy of the Farmer family (CHPL 929.2 F233, printed p.29/scan p.32) + FS compiled Stephen profile (K2SP-M6P). No original birth/marriage/census/death record reviewed for Charley's link this pass. Stephen's parents John Jackson Farmer (1812-1908) + Lucinda Icy Jane Frost (1812-1854) Gen9 on his page (memory farmer-side-gen9); Mary Frances Cook's parents Marcus/Elizabeth Hamilton Cook Gen9 same memory.
+- Charley siblings plain (11 named of book's 16): Sarah Elizabeth (1876-1884), John Marshall (1878-1973), Sophia (b.1879), Emily Belle (1883-1901), James Boyd (1885-1929), William Simpson (1888-1930), Hugh Daniel (1890-1930), Samuel Houston (1892-1923), Mattie Jane (1895-1985), Myrtle Ellen (1897-1994), Icy Frances (1902/03-1995).
+
+DEBORAH SUE "DEBBY" WYRICK FARMER (24 Dec 1882 Jackson Co KY - 7 Aug 1968 Jackson Co, Farmer Cem Tyner) — parents William A. "Billy" Wyrick (Mar 1841-22 Aug 1905) + Martha Patsy Simpson Wyrick (1843-1921):
+- EXISTING root pages verified live: /william-a-wyrick/ + /martha-patsy-simpson-wyrick/; Gen8 Wyrick Side card links both ("William A. "Billy" Wyrick • Martha Patsy Simpson"), count 1 each (Martha root slug). Billy's Children box lists Deborah Sue "Debby" Wyrick Farmer (1882-1968) and links her. Gen7 box now links both.
+- TIER (story prose): FG memorials 5350233 (Debby) + 5350181 (brother George Washington Wyrick) derivative; family book for marriage/children. No originals reviewed. Billy's parents Jeremiah Wyrick (1818-1880) + Anna Coffman Wyrick (1823-1863) Gen9 on his page (memory wyrick-side-build: William parents Jeremiah+Anna Coffman census-proven). Martha Patsy Simpson's parents at Gen9 run (John Simpson III + Jane Browning per same memory - verify on her page).
+- Debby siblings plain: George Washington (1871-1944), Anna Jane "Annie" Farmer (1872-1965), Silas Buren (1880-1962), Mary Ellen York (1885-1968), Malinda "Lindy" Davis (1886-1972).
+
+MARRIAGE: 6 Mar 1901 per family book (compiled); no civil record inspected. Do NOT confuse with Clarence+Mae 29 Nov 1928 (next generation).
+CHILDREN (7 both boxes): Clarence C. Farmer (29 Apr 1902-28 May 1974) LINKED root /clarence-c-farmer/ (Parents box lists Charley + Deborah Sue, verified; spouse Anna Mae Hamilton). Others plain: Earsie (1904-1985), Lizzie B. (1906-), Robert (1909-), Lillian Pearl (1910-1934), Arlie Jane (1913-), Ruford Daniel (1915-).
+
+PHOTOS (never-remove): BOTH heroes = shared grave marker FG image images.findagrave.com/photos/2007/146/5350233_118032452992.jpg (lejackman 27 May 2007, Farmer Cem) carried VERBATIM external as before - marker not portrait, told in stories. Galleries Homer .gal with the marker figure. No portrait of either; old page note about media unidentified superseded by gallery caption identifying the marker (kept in saves).
+
+DECIDING ORIGINALS: Steamboat/Jackson Co marriage record 6 Mar 1901; 1900 census Stephen household (Charley present) + 1910 Charley/Debby household; Charley death record 1972 (exact date/place); Debby death cert 1968; Farmer family book scan pages vs OCR (CHPL record 201339/201340).
