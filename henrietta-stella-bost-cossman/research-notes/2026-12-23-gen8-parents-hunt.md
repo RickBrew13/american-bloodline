@@ -1,0 +1,17 @@
+GEN VII COSSMAN — parents (Gen8, existing) + grandparents (Gen9) note, 23 Dec 2026
+
+JOHN ADAM COSSMAN (7 Jan 1884 Cincinnati - 25 Aug 1958 Cincinnati) — parents John Adam Cossmann (reported 30 Mar 1844-7 May 1916) + Sophia Bischoff Cossmann:
+- EXISTING root pages verified live: /john-adam-cossmann-sr/ + /sophia-bischoff/; Gen8 Cossmann Side card links both. Sr page Children box lists John Adam Cossman (born 7 Jan 1884 Cincinnati) and links /john-adam-cossman/. Gen7 box now links both.
+- Evidence (in old page saves): Cincinnati Health Dept birth-register IMAGE attached to John's FG memorial, transcribed naming parents "John Adam" + "Sophia Bischoff"; public Ancestry profile gives fuller father name John Adam Cossmann. Parents marriage lead: HCGS abbreviated index John A. Kohsmann + Sophia Bischoff 1879 St Louis Catholic Church (likely, not confirmed - spelling Kohsmann variant kept). Working assignment, supported - register image was attached, not a directly inspected original certificate.
+- Sr's parents (Gen9): Adam Cossmann (born in Germany) + Katherine Puttchen (born in Germany) - his Parents box.
+- Cabinet maker per birth-register transcription (odd for a newborn - likely father's trade carried on register; kept in Quick Facts as transcribed, old page wording preserved in saves).
+
+HENRIETTA STELLA BOST COSSMAN (1887-1969) — parents Peter Bost (b.1855 per Census Tree) + Theresa (Preschle per Gen8 card) Bost:
+- EXISTING root pages verified live: /peter-bost/ + /theresa-bost/; Gen8 Bost Side card links both (Theresa displayed Theresa Preschle). Gen7 box now links both - CANDIDATE tier kept visible in her Life Story in plain prose ("a generated tree pairing, about six chances in ten" - percentages live in folder): FS Computer-Generated Census Tree only; underlying schedule not inspected; 1950 census original confirms only her married identity. NOT removed (standing never-remove-parents rule).
+- Peter/Theresa parents (Gen9): hunt at Gen8 run (1900 census Henrietta household with parents would decide).
+
+CHILDREN (5, both boxes): Stanley Peter Cossman (18 Jul 1920-15 Nov 2018) LINKED root page - his Parents box lists John Adam Cossman + Henrietta Stella Bost (verified; his FG memorial narrative names mother Henrietta Stella Bost; Carl J among his siblings). Carl J. Cossman (1908 Census Tree / Ancestry profile names John+Henrietta) plain - no page (/carl-j-cossman/ 404). Theresa M. (1907), Harold G. (1911), Florence (1925) plain - directory/address + Census Tree leads only, relationships unproved, birth years vary by source (Stanley 1920 page vs 1921 tree). George Cossman (b.1892, in one Ancestry family group) EXCLUDED from children in notes - impossible son of John b.1884; he is John Sr's son George J. (b.c.1891-93) on Sr's page. Do not merge.
+
+PHOTOS (never-remove rule applied): BOTH old heroes carried verbatim - John hero FG image 107149979_789f985f (his memorial marker image) and Henrietta hero 107149977_8e16385c (her headstone). Galleries rebuilt Homer .gal: John = marker FG + birth-register scan FG 107149979_81a702ee + local 1950 census scan; Henrietta = headstone FG + local 1950 census scan. Captions trimmed name+credit.
+
+DECIDING ORIGINALS: Cincinnati birth register original page for John (1884) + parents marriage record St Louis Catholic 1879; 1900/1910/1920/1930 census schedules for John+Henrietta household (children + Henrietta parentage); Henrietta birth/baptism c.1887 Ohio; Stanley/Carl birth records naming parents; John 1958 + Henrietta 1969 death records.
