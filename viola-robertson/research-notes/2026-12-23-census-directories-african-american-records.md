@@ -63,3 +63,18 @@ The University of South Carolina Digital Collections compound object for the **N
 Daphne Roberson is a chronologically plausible older-generation Newberry lead for Ned (born about 1888) or Viola (born about 1892), but no later census, directory, marriage, death, or other record has yet connected Daphne to either person. It must remain a candidate only and is not promoted to a parent or sibling.
 
 Source image: [Newberry County 1868 voter abstract, Newberry C.H. Election Precinct, page pointer 1417](https://digital.tcl.sc.edu/iiif/2/voterreg:1417/full/full/0/default.jpg); collection record: [CONTENTdm compound object 1461](https://digital.tcl.sc.edu/digital/collection/voterreg/id/1461).
+
+
+## Additional older-generation leads and exclusions
+
+The Newberry Observer surname abstracts include **Emmaline Robertson**, identified as colored, married, age 35, who died of pneumonia at her home in **Mendenhall Township in April 1870**. She is chronologically an older-generation Newberry Robertson and is worth tracing in the 1870 census, but the mortality entry gives no spouse, children, or parental information. She is not currently linked to Viola.
+
+A WikiTree profile for **John W. Robertson/Roberson (about 1833–1863)** places him in Newberry County and documents a wife, Caroline Duckett, and children who moved to Alabama. Its cited census material identifies that family as white, so it is not treated as a parent or sibling candidate for African American Viola. The profile’s unsourced suggestion that John’s father was another John Roberson is also not evidence for Viola’s line.
+
+Sources: [Newberry Observer Roberson/Robertson abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ro.htm); [John W. Robertson/Roberson WikiTree profile](https://www.wikitree.com/wiki/Robertson-8800).
+
+## Shared Floyd Township identity anchor — 1904
+
+The Newberry Observer abstract reports that **Dick Martin, colored, shot Ned Robertson, colored**, in an incident dated 13 November 1904. A related abstract places the shooting at Fred Harmon’s place in Floyd Township. Because the 1910 census places Viola with Ned in Floyd Township, this helps anchor the couple’s local identity and residence before 1910. The incident does not name Viola, her parents, or any other family member and therefore does not resolve her maiden name or parentage.
+
+Source: [Newberry Observer Martin and Harmon abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ma.htm); [Newberry Observer Roberson/Robertson abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ro.htm).
