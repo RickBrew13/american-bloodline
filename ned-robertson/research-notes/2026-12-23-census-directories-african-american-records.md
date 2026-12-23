@@ -93,3 +93,13 @@ Other Floyd households were excluded by age or identity: the Ned in Matt Roberso
 A Newberry County compilation of **colored schools, 1868–1870** indexes additional African American Robertson/Roberson names, including Hamp Roberson; Della, Delsey, Eliza, Elizabeth, Hampton, James, Jane, Malison, Manerva, Maranda, Marshall, Mary, Minerva, Nancy, Pearce/Pierce, Phallys, Phillip, Richmond, Sarra, Scott, and Secorria Robertson. The index points to school-register pages but does not state parent-child relationships. These are locality and community leads only, not proven relatives.
 
 Sources: FamilySearch census identifiers and image notes preserved in [the 25–26 November 2026 FamilySearch pass](../2026-11-25-ned-viola-robertson-familysearch-pass-round2.md); [Newberry County Colored Schools, 1868–1870](https://genealogytrails.com/scar/newberry/schools_colored1868to70.html).
+
+## World War I colored-veteran roster comparison
+
+The published South Carolina World War I roster lists four Newberry-area men with Robertson/Roberson spellings: **James Roberson**, resident of Little Mountain, born about 1894; **John Andrew Roberson**, resident of Newberry, born 15 February 1896; **James P. Robertson**, resident of Newberry, born 3 August 1896; and **Samuel E. Robertson**, resident of Newberry, born 4 February 1895. Their ages make them younger than Ned and their listed residences do not identify a Floyd Township household. The roster supplies no parent or sibling relationship to Ned. They are retained as searchable community and collateral-line leads, not attached relatives.
+
+The roster’s record description states that the underlying service cards could include a person notified, relationship, and address, but the public tabular entry for these men does not provide such a next-of-kin field. It therefore cannot bridge any of them to Ned or to Sam, Jim, or Plear Roberson.
+
+**Assessment:** this military-source comparison adds four named Robertson/Roberson men but proves no parent, sibling, spouse, or additional child for Ned. The profile remains: **parents unknown; siblings unknown; Pansy the only proven child**.
+
+Source: [South Carolina World War I colored roster, Newberry County entries](https://genealogytrails.com/scar/newberry/wwi_colored.htm).
