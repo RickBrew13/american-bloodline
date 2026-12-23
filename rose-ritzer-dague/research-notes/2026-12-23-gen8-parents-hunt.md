@@ -1,0 +1,22 @@
+GEN VII DAGUE — parents (Gen8, existing) + grandparents (Gen9) note, 23 Dec 2026
+
+MILES DAGUE (3 Oct 1893 Gahanna - 8 Aug 1935 Columbus, Dague Cem Row 7 Plot 10) — parents Daniel B. Dague (about 1853-1908) + Mary Devore Dague (died 1908):
+- EXISTING root pages verified live: /daniel-b-dague/ + /mary-devore-dague/; Gen8 Dague Side card links both, count 1 each. Daniel's Children box lists Miles Dague (born 1893) and links him. Gen7 box now links both.
+- TIER (story prose): 1938 Dague family history pp120-121 (compiled from family submissions, scanned pages reviewed prior pass) names Daniel+Mary (Mary his 2nd wife; 1st Melissa McGuire) with 7 children incl Miles. CONFLICT kept: Miles Ohio death index (file 48181, image unread) names parents "David Dague" + "Mary Dimore"; county copy/FG say Daniel/Devore. Birth year varies: 1893 death cert / 1892 draft / Oct 1891 in 1900 census - death-cert 1893 carried, variants in timeline. Mary Devore's OWN parents remain Unknown per her page (established Dec 2026 hunt; Gen9 run).
+- Daniel's parents (Gen9): Edmund Spenser Dague + Sarah "Sallie" Cook (his Parents box, dates unknown).
+- Miles siblings: full (Daniel+Mary, 1938 history): Roxie, Matthias "Matts" (1890-1931), Sadie Crown (1891-1930), Elizabeth "Ollie" Strait, Nelson B. (died 1941), Eva Myers; half (Daniel+Melissa): Carrie, Edwin, Edward Garfield - plain in box. Obituary (Columbus Dispatch 9 Aug 1935 p6A, cited not retrieved) names Rose, son Woodrow Wilson, brother Nelson, sisters Ollie Strait, Eva Meyers, Roxie.
+- Miles story tone: old story said "died by suicide at home" - death cert cause per prior pass; kept factual in timeline ("died at home, aged 41") without sensational wording; full cause detail stays in folder saves (death cert details in saved Sources).
+
+ROSE RITZER DAGUE YOUNG (18 Mar 1895 - 21 Apr 1986 Columbus, Eastlawn Cem) — parents William Ritzer (1867-1939) + Katie Ritzer (1873-1942; displayed Katie Ott on Gen8 card):
+- EXISTING root pages verified live: /william-ritzer/ + /katie-ritzer/; Gen8 Ritzer Side card links both ("William Ritzer • Katie Ott"), count 1 each. William's Children box lists Rose Ritzer Dague Young (1895-1986) and links /rose-ritzer-dague/ (box text carries old "PAGE UNTOUCHED" tag on William's page - Gen8-run cleanup item, not this turn). Gen7 box now links both.
+- Evidence: 1910 census Columbus Ward 12 (index read; image not inspected this pass) Rose 15 daughter of William 42 + Katie 38, both Germany-born, Rose Ohio-born, 8 siblings in household; 1945 Newport KY marriage record (index cited prior pass, FS sign-in blocked on recheck) names her parents William Ritzer + Catherine. Katie=Catherine likely same woman (no maiden asserted here).
+- Rose birthplace conflict kept: 1910 Ohio vs 1920 Germany. Quick Facts: "probably Ohio".
+- William's parents (Gen9): William Ritzer (b.Germany, dates unknown) + mother Unknown (his box: "mother unknown on both death certs"). Katie Ott's parents at Gen9 run.
+- Rose siblings plain: Paul, Mary, Anna, Katie/Katherine, William J., Sophie, John, Helen (+James, Bertha, Woodrow W., Louise on William page - box keeps old 8 + note).
+- Rose 2nd husband William F. Young (1898-1982, m.23 Jul 1945 Newport KY) plain - no page (/william-f-young/ 404). One tree's 1895-1960 dates for Rose are WRONG (SSDI/Ohio death index cert 027587: 21 Apr 1986).
+
+CHILD (1, both boxes): Woodrow W. Dague (29 Nov 1915-6 Mar 2001) LINKED root /woodrow-w-dague/ (his Parents box lists Miles + Rose Ritzer Dague, verified; 1936 Franklin Co marriage record to Ruth Kevelder names Miles+Rose as parents). 1938 history gives his birth 1916 - conflict in folder.
+
+PHOTOS (never-remove rule): BOTH old heroes carried verbatim - Miles hero img/miles-dague-headstone.jpg (local file, Dague Cem headstone, Gustafson 2006) and Rose hero img/rose-dague-young-headstone.jpg (local file, shared William F. + Rose Dague Young stone, Eastlawn). Galleries rebuilt Homer .gal with each headstone figure + caption. NO portrait exists for either (marker-only galleries) - told in stories/folder, heroes kept as-is.
+
+DECIDING ORIGINALS: Miles death certificate IMAGE (file 48181 - settles David/Daniel + Mary Dimore/Devore + cause wording); Franklin Co marriage books 1913-15 unindexed (Miles-Rose); 1910 census William Ritzer household image; 1920 census Rose birthplace line; Daniel+Mary burials/certs 1908 Franklin Co; Rose 1986 Columbus Dispatch obituary (22 Apr 1986 cited, unread).
