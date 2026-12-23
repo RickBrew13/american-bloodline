@@ -16,3 +16,4 @@ All files below were downloaded from the repo copies, checked byte-for-byte, and
 - img/family-photos/roscoe-and-unidentified-woman-photo.jpg — unidentified man/woman (gallery, unassigned; same image as Roscoe's couple photo) — 43,798 bytes true JPEG
 
 Note: the couple photo is the same file in both folders (463 bytes? no — 43,798). Kept in both, as it was attached to both memorials.
+## Update 23 Dec 2026 (Rick identified sitters): the couple photograph IS Roscoe Carman and Lucy Jane Price Carman Estes together. It is now BOTH of their profile (hero) pictures, leads Roscoe's gallery, and both gallery captions name them. Marker photos remain in their galleries.

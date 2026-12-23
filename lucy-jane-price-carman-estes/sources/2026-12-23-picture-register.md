@@ -12,3 +12,4 @@ All files below were downloaded from the repo copies, checked byte-for-byte, and
 - img/family-photos/roscoe-memorial-unidentified-couple-photo.jpg — identical 43,798-byte file, attached to Roscoe memorial 17419340. Kept in both folders.
 - img/headstones/roscoe-carman-salyers-cemetery-marker-2007.jpg — 182,885 bytes true JPEG (fixed same commit)
 - documents/record-images/roscoe-carman-kentucky-death-certificate-1939.jpg — 709,640 bytes true JPEG (fixed same commit)
+## Update 23 Dec 2026 (Rick identified sitters): the couple photograph IS Roscoe Carman and Lucy Jane Price Carman Estes together. It is now BOTH of their profile (hero) pictures, leads Roscoe's gallery, and both gallery captions name them. Marker photos remain in their galleries.
