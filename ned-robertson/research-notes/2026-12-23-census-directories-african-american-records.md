@@ -78,3 +78,18 @@ Sources: [Newberry Observer Roberson/Robertson abstracts](https://genealogytrail
 The Newberry Observer abstract reports that **Dick Martin, colored, shot Ned Robertson, colored**, in an incident dated 13 November 1904. The related surname abstract places the shooting at Fred Harmon’s place in Floyd Township. This is significant because Ned’s 1910 census household is also in Floyd Township, and the 1896 court abstract separately records a Ned Robertson in Newberry County. These entries do not prove that every reference is the same man, but together they provide a stronger local identity trail than the surname alone. They still provide no parent, sibling, spouse, or child information.
 
 Source: [Newberry Observer Martin and Harmon abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ma.htm); [Newberry Observer Roberson/Robertson abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ro.htm).
+
+
+## Candidate matrix from the earlier census-image pass
+
+The earlier FamilySearch image review identified three Floyd Township Roberson men who deserve continued testing but are not proven relatives:
+
+- **Sam Roberson**, born about April 1863 in South Carolina, widowed in 1900, head of household in Floyd, with son Odie Henry Roberson. His age makes him chronologically possible as Ned’s father, but Ned was not in the household and no record links them.
+- **Jim Roberson**, born about March 1880 in South Carolina, married Corrie Roberson in 1900. He is an age-plausible older brother or cousin, but no relationship to Ned is documented.
+- **Plear Roberson**, about 60 and single in Floyd in 1920, is of the parent generation and remains a possible older relative, but the record supplies no family connection.
+
+Other Floyd households were excluded by age or identity: the Ned in Matt Roberson’s 1920 household was an infant born about 1918, and George Roberson in 1900 was born in Virginia rather than South Carolina. These exclusions prevent same-surname errors.
+
+A Newberry County compilation of **colored schools, 1868–1870** indexes additional African American Robertson/Roberson names, including Hamp Roberson; Della, Delsey, Eliza, Elizabeth, Hampton, James, Jane, Malison, Manerva, Maranda, Marshall, Mary, Minerva, Nancy, Pearce/Pierce, Phallys, Phillip, Richmond, Sarra, Scott, and Secorria Robertson. The index points to school-register pages but does not state parent-child relationships. These are locality and community leads only, not proven relatives.
+
+Sources: FamilySearch census identifiers and image notes preserved in [the 25–26 November 2026 FamilySearch pass](../2026-11-25-ned-viola-robertson-familysearch-pass-round2.md); [Newberry County Colored Schools, 1868–1870](https://genealogytrails.com/scar/newberry/schools_colored1868to70.html).

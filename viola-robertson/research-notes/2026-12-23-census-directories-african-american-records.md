@@ -78,3 +78,14 @@ Sources: [Newberry Observer Roberson/Robertson abstracts](https://genealogytrail
 The Newberry Observer abstract reports that **Dick Martin, colored, shot Ned Robertson, colored**, in an incident dated 13 November 1904. A related abstract places the shooting at Fred Harmon’s place in Floyd Township. Because the 1910 census places Viola with Ned in Floyd Township, this helps anchor the couple’s local identity and residence before 1910. The incident does not name Viola, her parents, or any other family member and therefore does not resolve her maiden name or parentage.
 
 Source: [Newberry Observer Martin and Harmon abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ma.htm); [Newberry Observer Roberson/Robertson abstracts](https://genealogytrails.com/scar/newberry/observer/1878-1905Ro.htm).
+
+
+## Candidate matrix for Viola’s maiden family
+
+The earlier FamilySearch image review identified a same-township 1900 candidate: **Viola Wirth**, born about July 1892 in Floyd Township, Newberry County, daughter of **Nelson Wirth** and **Been Wirth**, with brother Robert L. Wirth. This is the strongest geographic candidate found for Viola’s maiden identity, but no 1910 record, marriage record, obituary, or other document currently links Viola Wirth to Ned Robertson. She must not be attached as Viola’s birth family without that bridge.
+
+Other same-age candidates were excluded or left unresolved: Viola Ruff of Caldwell, Newberry County, was the daughter of John and Hattie Ruff but is not linked to Ned; a Clarendon Viola Roberson was the daughter of Morgan and Martha Roberson but lived far from Newberry; and several Darlington/Floyd candidates were either stepchildren or had garbled surnames. These are separate people unless future evidence connects them.
+
+A Newberry County compilation of **colored schools, 1868–1870** indexes African American Robertson/Roberson names, including Hamp Roberson; Della, Delsey, Eliza, Elizabeth, Hampton, James, Jane, Malison, Manerva, Maranda, Marshall, Mary, Minerva, Nancy, Pearce/Pierce, Phallys, Phillip, Richmond, Sarra, Scott, and Secorria Robertson. The index points to school-register pages but does not state parent-child relationships. These are community leads only and do not establish Viola’s maiden family.
+
+Sources: FamilySearch census identifiers and image notes preserved in [the 25–26 November 2026 FamilySearch pass](../2026-11-25-ned-viola-robertson-familysearch-pass-round2.md); [Newberry County Colored Schools, 1868–1870](https://genealogytrails.com/scar/newberry/schools_colored1868to70.html).
