@@ -43,3 +43,23 @@ The most promising next records are the 1868/1869 Newberry voter and census reco
 ## Conclusion
 
 No parent or additional child was proven in this pass. The Newberry directories and birth abstracts strengthen the case that Robertson/Roberson families were present locally, but they do not bridge the identity gap to Ned and Viola. The correct status remains: **parents unknown; siblings unknown; Pansy the only proven child**.
+
+
+## Reconstruction-era Newberry census pass — 1869 and 1875
+
+A public transcription of the **1869 South Carolina state population census, Newberry Township No. 11** lists **Rob Roberson** as a colored household head. The row reports two colored male children ages 6–16, one colored female child ages 6–16, one colored male over age 21, five colored males of all ages, and three colored females of all ages. Because the 1869 schedule names only the head of household—not the other household members—it cannot identify Ned, who was born about 1888, or establish that Rob was his father.
+
+The available public transcriptions of the **1875 Newberry state/territorial census** were reviewed county-wide for the spelling forms Robertson and Roberson. They contain candidate households headed by Joseph Robertson, George Robertson, Frances Robertson, Tim Roberson, Harry Robertson, Bluford Robertson, Dave Robertson, James Robertson, William Robertson, and other same-surname entries. The transcriptions are household-count schedules rather than individual enumerations, and none supplies a relationship to Ned. They are therefore research leads only, not siblings or parents.
+
+The International African American Museum explains that the 1869 census is available through FamilySearch’s catalog and that it names only household heads; the South Carolina Department of Archives and History identifies the 1868 voter-registration abstracts, 1869 census, 1865–1867 tax records, and county probate/deed/court records as the next relevant record groups. The DPLA catalog confirms that the 1868 Newberry voter abstract records names and race by polling precinct, but a name-level image search has not yet been completed.
+
+**Assessment:** the 1869/1875 pass adds several Newberry Robertson/Roberson leads but proves no parent, sibling, spouse, or additional child for Ned. The profile remains: parents unknown; siblings unknown; Pansy the only proven child.
+
+
+## 1868 Newberry voter-registration image review
+
+The University of South Carolina Digital Collections compound object for the **Newberry County 1868 voter-registration abstract** was inspected at the page-image level. In the Newberry C.H. Election Precinct register, image/page pointer **1417** (printed register page 45), the colored section includes the surname-first entry **“Roberson Daphne.”** The register records voters, not family groups, and this entry supplies no age, household, spouse, residence beyond the precinct, or parent/child relationship.
+
+Daphne Roberson is a chronologically plausible older-generation Newberry lead for Ned (born about 1888) or Viola (born about 1892), but no later census, directory, marriage, death, or other record has yet connected Daphne to either person. It must remain a candidate only and is not promoted to a parent or sibling.
+
+Source image: [Newberry County 1868 voter abstract, Newberry C.H. Election Precinct, page pointer 1417](https://digital.tcl.sc.edu/iiif/2/voterreg:1417/full/full/0/default.jpg); collection record: [CONTENTdm compound object 1461](https://digital.tcl.sc.edu/digital/collection/voterreg/id/1461).
