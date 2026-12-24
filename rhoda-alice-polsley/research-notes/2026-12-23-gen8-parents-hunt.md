@@ -1,0 +1,22 @@
+GEN VII FISHER — parents (Gen8, existing) + conflicts, 23 Dec 2026
+
+VIRDIE LEE FISHER (25 Feb 1884 Fairplain - 9 Dec 1963 Mt State Hospital Charleston, Fairplain Cem) — parents James M. Fisher (1858-27 Sep 1919) + Nancy Jane Casto (about 1860-1918, m.12 Jun 1878):
+- EXISTING root pages verified: /james-m-fisher/ + /nancy-jane-casto/; Gen8 Fisher Side card links both, count 1 each. James Children lists Virdie Lee Fisher (25 Feb 1884-9 Dec 1963) linked. Gen7 box now links both.
+- PROOF: WV death certificate IMAGE read names both parents. Birth-year conflict told in story: stone + 1939 genealogy + both draft cards = 25 Feb 1884 (working date); death cert birth-year field 1881 but age 79y9m fits 1884; old compiled 29 Mar 1882 kept in folder. 1910 census IMAGE: James 52/Nancy 49, son Virdie 25 + wife Alice 21 in their household.
+- James parents William Fisher Jr. + Susanna Crites Koontz (1817-1898) Gen9 on his page. Nancy Casto parents = Gen9 run (Casto Side not on Gen8 index - she is under Fisher Side).
+- Siblings box OPEN conflict plain: Okey L. (about 26 Jul 1881-23 Sep 1881, James box), Edward Otmer, Bida (Geni leads). Compiled county history calls Virdie one of two children; stone implies three. NOT a confirmed complete list - told in story.
+
+RHODA ALICE POLSLEY FISHER (15 May 1886 Letart Mason Co - 9 Nov 1961 Mt State Hospital Charleston, Fairplain Cem shared stone) — parents Walter W. ("Weston") Polsley (10 Dec 1862-11 Feb 1948) + Caroline (Nancy Caroline) Ridenour (18 Feb 1868-28 Jul 1894):
+- EXISTING root pages verified: /walter-w-polsley/ (slug W. not Weston - Gen8 Polsley Side card "Walter W. Polsley • Caroline Ridenour", count 1 each) + /caroline-ridenour/. Walter Children lists Rhoda Alice Fisher (15 May 1886) linked; Caroline Children lists Rhoda Alice Fisher (15 May 1886). Gen7 box now links both /walter-w-polsley/ + /caroline-ridenour/.
+- PROOF: WV death cert (WVVRR Id 5587538) names Walter Weston Polsley + Caroline Ridenour. Full-surname form "Nancy Caroline Ridenour" in Walter story - box uses Caroline Ridenour per her page title.
+- Walter parents Weston Polsley + Harriet Sophia Rine Gen9 on his page (grandfather Weston was the 1861 Wheeling Convention delegate/Lt Gov/Congress slaveowner - story keeps that plainly). Caroline parents Benjamin Franklin Ridenour (1845-1932) + Emaline Mazella Smith (1847-1930) Gen9 on her page.
+- Siblings: full (Ollie d.infancy, Edna Vella Rollins about1892, Verna Valeria Casto 24 Feb 1893) plain; half-siblings by Esther Donie Skeen (m.25 Dec 1895, 8 children per genealogy/Walter box: Weston Hobart, Myrtle Esther, Mayme Adrian, Virginia Mae, Edgar Warren, William Wirt, Harry Denver, Mary Belle) plain in Half-siblings section.
+
+MARRIAGE: 4 Jun 1905 at bride's residence Jackson Co, license 2 Jun 1905, minister T.M. Casto - record IMAGE read. Virdie 21 Jackson Co, Rhoda 19 Mason Co.
+CHILDREN (8 both boxes): Velma Alice (1907-1999), Georgia Mae (1909-1988) - m. Arvel Lawrence Shamblen (GEN6 side; NO page found /georgia-mae-fisher-shamblen/ /georgia-shamblen/ /georgia-mae-shamblen/ all 404 - plain this pass, link at Gen6 Shamblen run; Cliff Shamblen autobiography is the carpenter source), Virdie Burton Fisher II (1911-1974), James Weston (1914-1992), Paul Carroll (1916-1921), Wilma Faye (1918-2016), Edwin Polsley (1923-death disputed), Kermit Winfred (1926-1978). ALL PLAIN - no child page verified this pass; do not link-guess. Dates per 1939 genealogy roster; several conflict across Geni/FS/Ancestry (folder).
+
+PHOTOS (never-remove): BOTH heroes = local couple portrait img/s_virdie_rhoda.jpg carried VERBATIM (same file in both folders' img paths - hero in each own folder? site-relative img/ resolves per-page folder; keep verbatim src). Gallery figure = shared headstone img/s_virdie_rhoda_stone.jpg Homer .gal. Verify both files exist live post-deploy (magic bytes).
+
+OCCUPATION: Virdie "Farmer; family account also remembers him as a carpenter" (death cert + 1918 draft = farmer; grandson Cliff Shamblen = carpenter who taught Arvel). Rhoda "None recorded in the reviewed records". Religion Unknown both - CARRIED.
+
+DECIDING ORIGINALS: Jackson Co birth records 1884 (Virdie) / Mason Co 1886 (Rhoda) if extant; 1900 census James household + Walter household; Edwin Polsley Fisher death record (disputed); Georgia Mae Shamblen placement page (Gen6 run); Rhoda burial field reading (Shiloh vs Gideon on death cert vs Fairplain stone) - image re-read.
