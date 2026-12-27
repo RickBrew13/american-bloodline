@@ -21,7 +21,11 @@ Generation VI. Probable mother of Ruth Lee Scott (b. about 1 Jan 1946, Jersey Ci
 | 1954 | ark:/13960/t6p046r0h | n232 | Scott, Evelyn | Bates, Wilbur | 08885 | 09301 | 04/1954 |
 - Kingcade/Bates share file no., place and date: one marriage, two cards.
 - 1947 has no Grooms index. Gilliam: NUMIDENT names Wyatt T Gilliam and Evelyn Scott parents of Wyatt Tyree Gilliam b. 13 Sep 1948 Elizabeth NJ (6K96-H1PR). Wyatt T Gilliam b. 21 Dec 1921, d. 22 Aug 2012.
-- Place codes not yet decoded; decoding them (Jersey City?) would show which marriage, if any, is this Evelyn's.
+- Place codes decoded 26 Dec 2026 (evening) with the free NJ vital-records place-code key (bringoutyerdead.com, NJ-Vital-Records-Codes.pdf; first four digits = place): 0756 = Newark; 0108 = Atlantic City; 0930 = Jersey City.
+  - 1953 Evelyn Scott × Walter Hill: Newark.
+  - 1953 Evelyn R. Scott × Eugene M. Carr: Atlantic City.
+  - **1954 Evelyn Scott × Wilbur Kingcade (also carded as Wilbur Bates): Jersey City, April 1954, state file no. 08885.** The only one of the three in Jersey City, so the strongest candidate for this Evelyn. Not proven.
+  - Next: the 1954 Grooms index for Kingcade/Bates; the marriage certificate (state file 08885, 1954) would give her age, birthplace and parents' names and settle it — NJ State Archives copy is a paid order, so not pulled (only-if-free rule).
 - No Ruth Gilliam b. 1944–48 in the 1950 census, NJ or NY.
 
 ## Open
