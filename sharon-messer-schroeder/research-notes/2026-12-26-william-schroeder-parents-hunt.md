@@ -59,3 +59,8 @@ Parents: UNKNOWN. Documented negative after exhaustive surname/web search. Next:
 - Pushed to GitHub: commit ca1c1a6e92699e9c21c835a6f66ad8edbf1ce643 on base_tree 497ec6f1 (head 03f9df66). Verified raw + live root/Gen8/William profile 200.
 - New web negatives: "Sharon Burch" "William Schroeder" Ohio — no match (hits are a different Sharon Burch of Lawrence KS in Burden/Houser obits). "Sharon Caudill" "William Schroeder" — no results. "Robert Messer" "Marjorie Matthews" marriage — only SortedByName snippet repeats.
 - BLOCKERS this pass: browser quota exhausted; FS record-search API 403. Deciding originals (Hamilton Co marriages, Ohio 1997 death cert, Michelle birth) require browser/FS search or county index PDFs — resume when browser quota resets.
+
+## Update 2026-12-26 21:12 pass (Rick: anything?)
+- Memory cap fixed: merged carpenter-cemetery-burials into brewster-application-rejection, saved william-schroeder-parents-hunt memory (200 cap).
+- New web negatives: Loveland Apr 1945 William — no tie to Sharon/Michelle found; only unrelated hits (Robert William Schroeder m. Sharon Y. Kelly 1949; Douglas William Schroeder 1942-2021 MI). Sharon Lee 1947-1997 — only SortedByName Numident repeats (SS-5 60656027482, death rec 17 Sep 1997). Hamilton Co marriages — probatect.org index PDFs exist, no Sharon/William entry in snippets; FamilySearch Hamilton Co marriages collection exists but record search still blocked.
+- Still blocked: browser quota + FS record-search 403. Parents UNKNOWN.
