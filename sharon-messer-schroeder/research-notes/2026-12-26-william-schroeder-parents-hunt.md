@@ -54,3 +54,8 @@ Parents: UNKNOWN. Documented negative after exhaustive surname/web search. Next:
 - Web search: Hamilton County probate marriage indexes exist at probatect.org (tif PDFs, e.g. 1979-1983 case index lists Messer names Charles/Claude/Eleanor etc., no Sharon/William Schroeder match in snippet). Ohio Deaths 1854-1997 collection exists on FamilySearch (collection 1681000) but record search blocked 403/browser quota.
 - People-search alias confirmed in snippet: "Michelle Schroeder Gray" linked to Dennis A Gray (Spokeo). Still alias-tier only.
 - Saved this hunt file locally at william-schroeder/research-notes/2026-12-26-william-schroeder-parents-hunt.md — PENDING push to GitHub repo RickBrew13/american-bloodline (needs tree build with base_tree per site-wipe safeguards memory; workspace is not a git clone, use GitHub API tree like other sides). Do NOT claim pushed until verified live at https://rickbrew13.github.io/american-bloodline/william-schroeder/research-notes/
+
+## Update 2026-12-26 20:19 pass 2
+- Pushed to GitHub: commit ca1c1a6e92699e9c21c835a6f66ad8edbf1ce643 on base_tree 497ec6f1 (head 03f9df66). Verified raw + live root/Gen8/William profile 200.
+- New web negatives: "Sharon Burch" "William Schroeder" Ohio — no match (hits are a different Sharon Burch of Lawrence KS in Burden/Houser obits). "Sharon Caudill" "William Schroeder" — no results. "Robert Messer" "Marjorie Matthews" marriage — only SortedByName snippet repeats.
+- BLOCKERS this pass: browser quota exhausted; FS record-search API 403. Deciding originals (Hamilton Co marriages, Ohio 1997 death cert, Michelle birth) require browser/FS search or county index PDFs — resume when browser quota resets.
