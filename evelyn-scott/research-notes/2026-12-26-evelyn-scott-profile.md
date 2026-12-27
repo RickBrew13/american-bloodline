@@ -30,3 +30,8 @@ Generation VI. Probable mother of Ruth Lee Scott (b. about 1 Jan 1946, Jersey Ci
 
 ## Open
 - Is she Ruth's mother; Ruth's father; which marriage (if any); later life and death; Althea's maiden name and Richard Scott's death.
+
+## Son Wilbur Richard Kingcade (added 26 Dec 2026 evening)
+- SortedByName (free index of NUMIDENT/SS-5 and NJ death index): "SCOTT, EVELYN (mother); and WEBER KINGCADE, had a son, WILBUR R KINGCADE ... born 27 October 1952, in Jersey [City], Hudson ... died 30 March 2005"; NJ death index entry 20050023193 "KINGCADE, WILBUR RICHARD, b. 27 Oct 1952, d. 30 Mar 2005".
+- Born 18 months before the April 1954 Jersey City marriage; fits Evelyn Scott × Wilbur (Weber) Kingcade being one couple. Strengthens Kingcade as this Evelyn's husband (still not proven to be the 1930–1950 Evelyn).
+- If Evelyn is Ruth's mother, Wilbur R. is Ruth's half-brother. Ruth's father remains unnamed.
