@@ -1,0 +1,4 @@
+LOUIS EGBERT + MARIE SCHALK EGBERT (new GenVI, Egbert Side) hunt 27 Dec 2026.
+Sole source: daughter Anna Mae Egbert Carrington published obituary (Brater Winter FH obId 48801988): parents named Louis Egbert + Marie (Schalk) Egbert, both predeceased Anna (d.2026); Anna grew up Colerain Twp farm off Blue Rock Road, parents later New Baltimore next door to Anna; brothers Robert, Raymond, Louis Jr.
+No dates/places of birth/death, no marriage record, no parents for Louis or Marie found in web dig (exact Louis+Marie Schalk searches = Anna obit only). Children box: Anna LINKED root (only child carried — brothers named in story/hunt, no pages built for them, no dates). Parents boxes Unknown plain both. Occupation/Religion Unknown.
+DECIDING: Hamilton Co marriage Louis Egbert+Marie Schalk; 1930/1940 Colerain Twp census (Anna b.1928 household); Ohio death records both; Louis Jr./Robert/Raymond obituaries (may name parents' dates).
