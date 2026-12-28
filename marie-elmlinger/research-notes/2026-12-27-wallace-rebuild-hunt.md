@@ -1,0 +1,1 @@
+Marie Elmlinger — built GenVI 27Dec2026 (new Elmlinger Side card). Evidence: Donna obituary read full (Colligan FH) naming Marie as mother. Maiden name unrecorded there. No dates found. Own parents Unknown. Deciding: same census/marriage/death pulls as Elmer.
