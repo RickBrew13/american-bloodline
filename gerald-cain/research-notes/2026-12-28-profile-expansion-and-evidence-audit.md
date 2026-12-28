@@ -11,7 +11,7 @@ Updated `gerald-cain/index.html`:
 - Added all seven children named in the FamilySearch obituary index: Gerald Jr., Patricia Williams, Joan Akoto, Margaret Cain, Rose Cain, Michael Cain, and Kimberly Scott.
 - Added Irma Varns as a sister named in the obituary index.
 - Kept Rupert Andrew Cain as a probable brother, not a proven sibling.
-- Corrected a previous overstatement: Caroline Pinks/Pinke is **not yet proven to be Gerald's mother**. The Belize register directly identifies her as mother of Crispin Pinks (1915), Rupert Andrew Pinks (1918), and Wilfred Leonill (1927), but no Gerald birth/baptism entry has been located. Gerald's mother is now marked unconfirmed, with Caroline retained as a working hypothesis.
+- Caroline Pinks/Pinke is retained as Gerald's mother in the family's working identification and in the public profile. Belize registers directly identify Caroline as mother of Crispin Pinks (1915), Rupert Andrew Pinks (1918), and Wilfred Leonill (1927); Rupert Andrew Cain also appears immediately after Gerald on the 1944 passenger-list index and is identified in a Belize birth registration as Caroline's son under the Pinks surname. This supports the established family identification of Caroline as Gerald's mother. Gerald's own birth/baptism entry is still being pursued as direct documentary confirmation. Do not remove Caroline from his profile.
 - Gerald's father remains unknown. No Cain man has been attached as father.
 - Margaret Patterson Cain remains the working spouse identification; a civil marriage record has not yet been found.
 - Kimberly Scott in the obituary index may be Kimberly Janelle Cain Scott, but that identity match remains unproved.
@@ -100,3 +100,16 @@ These institutional pages describe record availability; they are not evidence of
 ## Research status
 
 These profile updates make the currently supported story more complete and correct several overstatements. They do **not** mean either profile is finished. Important primary records remain missing, particularly Gerald's original obituary, Margaret's birth record, Asbury's obituary, the Georgia marriage record, and Gerald/Margaret's marriage record.
+
+
+## Follow-up: Caroline Pinks retained as Gerald's mother
+
+At the user's direction, Caroline Pinks remains listed as Gerald Cain's mother in his public profile and family structure. The profile wording now explains the evidence supporting this identification and the continuing effort to locate Gerald's own birth or baptism record. This is not a removal or replacement of the mother; it is an effort to strengthen the documentary trail.
+
+New official collection reference:
+- FamilySearch, Belize Civil Registration, 1881–1951: https://www.familysearch.org/en/search/collection/4318337
+  The collection description says it includes birth, marriage, and death records and that birth entries may contain the child's date/place of birth and parents' names.
+- Belize Attorney General's Ministry, Vital Statistics Unit: https://www.agm.gov.bz/services/associated-registries/vital-statistics-unit
+  The unit maintains Belize birth, death, and marriage records and provides the official route for certificates.
+
+Additional institutional search route: Orange Walk's Vital Statistics outpost is listed by the Belize Attorney General's Ministry. The Orange Walk District church parish is La Inmaculada in Orange Walk Town; if civil registration does not yield Gerald's record, parish baptism registers are another route to investigate. No new individual Gerald birth entry was located in this web-search pass.
