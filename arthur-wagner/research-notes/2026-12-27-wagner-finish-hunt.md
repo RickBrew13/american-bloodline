@@ -1,0 +1,1 @@
+arthur-wagner Gen6 Wagner-finish rebuild 27Dec2026 (Rick: finish the Wagner side): live root page read full (old-template Gen6 parked page). Parents Unknown Unknown on old page — standing, no dates/places found in records read. Children links carried verbatim from old box (Robert Edwin Wagner / Bonita Wagner). No photos existed. No kid Doc on this page.
