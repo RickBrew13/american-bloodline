@@ -1,1 +1,3 @@
 Virginia VorDemesche Newton Gen5 Newton rebuild 27Dec2026: live root page read full. Spelling: page/stories use VorDemesche; parents Joseph F./Mildred H. Vordem Esche already Gen6 Vordem Esche Side (root pages old-template parked). Kid Deborah Doc verbatim carried linked (never opened). Maiden Vordem Esche stated in story. Dig still owed: Virginia/Joseph/Mildred dates, marriage records.
+
+Spelling note 2026-12-27: Virginia's surname is Vordem Esche (two words, lowercase d), matching her parents Joseph F. and Mildred H. Vordem Esche and the Gen 6 Vordem Esche Side. Heading/box updated; URL slug virginia-vordemesche-newton unchanged. Verbatim saves keep old spelling.
