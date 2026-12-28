@@ -1,0 +1,1 @@
+Mary Crescenthia Cordy Maher 1900-1984 GenVI hunt 27Dec2026 PASS3: same Ancestry evidence as husband (mother of Raymond/Donald/Catherine/Rose Ann). Maiden Cordy per profile. Own parents not named in any record read. Deciding: marriage record to John D Maher (names her parents), 1900/1910 Cordy census household Brown Co area, birth record.
