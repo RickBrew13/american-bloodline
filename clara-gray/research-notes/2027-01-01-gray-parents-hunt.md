@@ -9,3 +9,13 @@
 No readable original names Sr.'s parents, Clara's parents (maiden name), or either set of dates. Rebuild Homer-clean: family-account birthplaces in facts/stories (Sr b. West Virginia, Clara b. about 1911 Ohio — from Jr page account, stated as such), Edna Louise Evans added plain to both Children boxes (obit-proven sibling of Jr), Parents Unknown, no Gen7 build.
 ## Deciding pulls
 Harry Jr 1929 Norwood (Hamilton Co) birth record — Ohio format names both parents with ages/birthplaces, may give Clara maiden; Sr+Clara Hamilton marriage record c.1925-29 (probate index, browser quota); 1930 Norwood census image (household w/ infant Harry); Edna Louise Evans birth/death records (parents fields); Sr WV birth/draft/death records once county known (WWII draft card for Sr if b.~1900-1910; WV deaths index).
+
+## Pass 2 (1 Jan 21:34 order "come on man.. find their parents")
+- Legacy Harry Jr obituary READ FULL (Enquirer 26Jun2016): short-form duplicate of FH obit; adds nothing on parents (Edna sister confirmed again).
+- Edna Louise Evans: exact searches nil (only mention = Harry Jr obits); FS Evans/Edna + Gray/Edna probes return fixed unrelated clusters.
+- **Ancestry compiled Harry Grays enumerated**: Harry E Gray b.24Mar1892 Hardin Co OH d.26Aug1975 Lima OH father Andrew (different man, excluded); Harry Joshua Gray profile = same cluster. No Norwood/WV Harry+Clara in first-25 compiled results.
+- 1930/1940 Norwood census exact searches: nil readable (census images behind Ancestry/FS login; index snippets no match).
+- FG searches Harry/Clara Norwood, Gate of Heaven Clara: nil (Clara Gray obits found are other women 2019/2026).
+- Clara maiden-name searches (OH 1911): nil.
+## Verdict pass 2
+Still NO readable original names Sr.'s parents, Clara's parents/maiden name, or either set of dates. Every open door now requires an interactive login/search session: Ancestry census images (1930 Norwood household), Hamilton Probate marriage index (Turnstile), Ohio birth/death record portals. Browser quota exhausted tonight. PASS 3 = browser-driven: (1) Ancestry 1930+1940 Norwood ED household images for Harry+Clara+Harry infant+Edna; (2) probatect Marriage License Index William/Harry Gray x Clara c.1925-29; (3) Harry Jr 1929 OH birth record; (4) Edna Evans obit/burial hunt with dates once found. Do NOT invent parents from the excluded same-name men.
