@@ -1,34 +1,21 @@
-# Maher Side pass2 — John D. Maher (1891-1973) + Mary Crescenthia Cordy Maher (1900-1984)
-Gen VI, /generation-6/john-d-maher/ + /generation-6/mary-crescenthia-cordy/
-Parents of Raymond George Maher (Gen V, b.26Mar1932 Saint Martin - d.24Apr2017 Fayetteville)
+# Maher Side pass3 — Mary Cordy's parents FOUND + built; John D. Maher parents hunt continues
 
-## Live state at pass2 start (1 Jan 2027 ~21:55 ET)
-Both pages checker-OK, Homer STD headings, Occupation+Religion Unknown rows present, fonts present.
-Placeholder heroes (no photo ever found). Children box listed Raymond only; Siblings box carried Catherine/Donald/Rose Ann (Dec 2026 build artifact).
-Parents boxes: Unknown. Buried: Unknown (now corrected from FG, see below).
+## Mary Crescenthia Cordy parentage (found 1 Jan 2027, pass after Rick order)
+- Ancestry profile Mary Crescenthia Cordy 2q68ym READ FULL: b.3Aug1900 Ohio, d.27Nov1984 Brown Co OH; Father George Cordy, Mother Amelia Emma Culp; spouse John D. Maher 1891-1973; children Ellen 1924-1994, Donald J 1929-1997, Katherine Honora Pfieffer 1925-1995, Raymond G 1932-2017.
+- George Cordy 1872-1916 + Amelia Emma Culp 1875-1940 (same compiled profile family block).
+- Marriage snippet (MyHeritage/Ancestry record text): 19Oct1899 Georgetown, Brown Co OH — "George Cordy 27, and Amelia Culp 25."
+- FS Cordie family walked (context, NOT Mary's direct proof): Francois Joseph Cordie 1840-1909 (M974-3DN, public page READ) m. Mary Baun 1844-1905; 8 children incl. George Cordy 1873-1916 (timeline), Joseph Nicholas Cordy L8QL-W43 m.15Feb1899 Mary E Wright / marriage image READ Ella E. Apple 1900 — Joseph NOT Mary's father; 1900 census IMAGE READ (Perry Twp ED28 sh17A): Francois Joseph head 59 Belgium, Mary wife 55 Belgium, 7 children/6 living, NO children at home. Mary b.Aug1900 was newborn that census — absence from grandfather's household proves nothing either way; her father George is placed in this Brown Co Cordy family by the compiled records, stated as consistent placement on George's page, not as census-proven.
+- Tier: compiled-profile parentage (same tier already used for John/Mary as Raymond's parents). Deciding originals: Mary 1900 Ohio birth/baptism record naming George+Amelia; George+Amelia 1899 Brown Co marriage record full image; 1900/1910 census household image George Cordy family; Mary Ohio death certificate 1984 (parent fields); George 1916 Ohio death cert (parents).
 
-## New reads this pass
-1. Raphael Thomas "Whitey" Maher FG 306947949 READ FULL (Davis-Turner FL obit 10Sep2024):
-   b.11Jun1939 Saint Martin, Brown Co OH, son of late John and Mary Cordy Maher; d.6Sep2024 Seaman Adams Co OH age85.
-   Predeceased: wife Mildred Burns (m.1965), sisters Ellen Walker + Kate Pfeffer, brothers John Maher Jr., Donald Maher, Earl Maher, Raymond Maher.
-   Survived by two sisters. Burial St Martin Catholic Cemetery per obit text.
-   => Corroborates John+Mary as parents of Raphael; full sibling set Ellen/Kate/John Jr/Donald/Earl/Raymond.
-2. John D Maher FG 159371393 READ FULL: 1891-1973, Saint Martins Cemetery Saint Martin Brown Co; spouse Mary Cordy Maher 1900-1984; listed children Ellen 1924-1994, Raymond George 1932-2017, Earl W. 1935-2021, Raphael Thomas 1939-2024.
-   Ancestry record links on memorial (links only, images NOT read): 1900/1930/1940/1950 censuses, Ohio Deaths.
-3. Mary Cordy Maher FG 159371439 READ FULL: 1900-1984, Saint Martins Cemetery Saint Martin; same children list.
-   => Buried field updated to Saint Martins Cemetery, Saint Martin, Brown County, Ohio on both pages.
-4. Ancestry Raymond results p.3-element read: Raymond G Maher profile confirms father John D. Maher, mother Mary Crescenthia Cordy (same compiled tier as Dec 2026 build).
-5. FS published Maher/Cordy probes: fixed unrelated clusters (Australia/Ireland etc.), no published profile for John D/Mary of Brown Co. Detail reads were Australian Mahers, excluded.
-6. Exact web searches nil for: John D Maher Ohio death cert 1973; Mary Maher 1900-1984 death; John+Mary Brown Co marriage c.1923; Ellen Walker obituary; John Maher Brown Co 1900 census parents; Mary Cordy Brown Co 1900 census parents.
+## Built this pass (Gen VII)
+- /generation-7/george-cordy/ (1872-1916) + /generation-7/amelia-emma-culp/ (1875-1940), Cordy Side Gen7 index card.
+- Mary page rebuilt: Parents box linked both ways, Born 3Aug1900 Ohio, Died 27Nov1984 Brown Co.
+- George/Amelia own parents: Father/Mother unknown plain. Occupation/Religion Unknown. Placeholder heroes (none existed).
 
-## Parents verdict
-John D. Maher's parents: NOT FOUND in records read. Mary Cordy Maher's parents: NOT FOUND in records read.
-No Gen VII build (no supported parent names to build).
-Deciding originals: 1900 census household image Saint Martin Twp Brown Co for John (child, b.1891) and for Mary Cordy (child, b.1900); John+Mary marriage record Brown/Hamilton Co c.1922-24; Ohio death certificates John D. Maher d.1973 and Mary Maher d.1984 (parent fields); Saint Martins Cemetery burial records; Raymond 1932 Ohio birth record.
-
-## Page changes this pass
-- Buried: Saint Martins Cemetery, Saint Martin, Brown County, Ohio (was Unknown)
-- Children boxes: Ellen Maher Walker 1924-1994, Catherine Maher Pfeffer, Donald Maher, John Maher Jr., Raymond George Maher linked 1932-2017, Rose Ann Maher, Earl Maher 1935-2021, Raphael Thomas Maher 1939-2024 (plain except Raymond)
-- Siblings boxes: Unknown (own siblings not found; Catherine/Donald/Rose Ann moved to Children where they belong)
-- Stories/timelines updated with Raphael obituary corroboration + FG burial. Parents Unknown kept plain, no build.
-- Photos: none exist in reads (FG photo thumbnails exist on memorials but downloads 403/not promoted without Rick order; placeholders carried per never-remove rule - admins: do NOT promote FG photos to hero without Rick say-so)
+## John D. Maher parents — hunt (pass3, continuing)
+- Ancestry results John Maher b.1891-filter READ (first 25): no Brown Co John D. (Louisiana/Texas, NY, IL, KS men — all excluded by place). His own Ancestry profile exists only via Mary's spouse link (1891-1973, no parents exposed in results snippets).
+- FS published Maher probes (JohnD/D given names): fixed unrelated cluster (Australia/Ireland etc.), no Brown Co John.
+- Exact searches nil: John D Maher Ohio death 1973; John Maher Saint Martin 1900 census.
+- Note trap: SortedByName John D Maher b.1953 Kentucky / John Donald Maher SSN 067 = different men.
+- Deciding pulls: John D Maher Ancestry profile page direct (parent lines if tree-linked); 1900 census household image Saint Martin Twp Brown Co (John age ~9); 1900/1910 Maher households Brown Co; Ohio death cert John D. Maher d.1973 (parent fields); John+Mary marriage record c.1923 Brown/Hamilton Co (groom parents); WWI/WWII draft cards (birthplace + nearest relative).
+- Verdict: John D. Maher's parents remain UNNAMED in records read. Page stays Parents Unknown. Do NOT attach Daniel Maher (Madison Co IL snippet) or any same-name man.
