@@ -1,0 +1,23 @@
+# Fowler Side (Gen V root) — Michael Fowler Sr. + Nancy Fowler; Gen VI parents Charles L. Fowler Jr. + Lois Jean Reynolds Fowler
+Pages: /michael-fowler-sr/ + /nancy-fowler/ (root Gen5); index Gen5 Fowler Side between Marcum Side and Geiger Side.
+Children (no pages): Michael Lee "Mike" Fowler b.1981 deceased, Jonathan Fowler deceased, Jennifer Fowler b.5Oct1985 living.
+
+## Live state read 2 Jan 2027
+Michael/Nancy checker FAIL: CSS not Homer exact; removed sections live: Sources and Evidence + Research Notes and Open Questions (non-Homer headings). Heroes EXIST: michael img/1000051963_6_4ggm.jpg (1 fig), nancy img/1000051962_5_o0tg.jpg (1 fig) — carried verbatim by builder.
+Old boxes: Michael Parents Charles "Chuck" L. Fowler Jr. (1927-21May2020) + Lois Jean (Reynolds) Fowler (19Feb1937-12May2026) PLAIN (no pages exist 404 at root and /generation-6/); Spouse Nancy linked; Children 3 Doc-linked (NEVER open Docs); Siblings Linda Mullucey, Bonnie Barnette, Stephen Fowler plain.
+Nancy Parents "Not recorded" (maiden unknown).
+Marcum neighbor names Richard L. Marcum + Connie C. Marcum are a DIFFERENT couple (Fields stepfamily) — untouched.
+
+## Obituaries READ FULL 2 Jan
+Charles L. Fowler Jr. (Megie Funeral Home, megiefuneralhome.com/obituaries/charles-fowler-jr): Charles "Chuck" L. Fowler Jr., 92, of Terrace Park OH, d. Thu 21May2020. Preceded by mother Fern Kramer, father Charles Fowler Sr., brothers Dawson "Buck" Maupin + Ronald Maupin. Survived by wife Lois (Reynolds) Fowler, children Michael and Nancy Fowler, Linda+Sean Mullucey, Bonnie+George Barnette, Stephen+Irene Fowler. Grandchildren Michael, Jonathon, Jennifer Fowler etc. Retired City of Cincinnati Health Dept; Korean War veteran; follower of Christ 60+ yrs. Funeral Craver Riggs Milford OH 26May2020; burial private.
+Lois Jean Fowler (Megie, /obituaries/lois-fowler): b.19Feb1937 Madisonville OH, d.12May2026 Terrace Park age 89. Parents Theodore + Mildred Reynolds (preceded in death). Married Chuck 57 years; caregiver last 8 yrs. Children Michael, Linda (Sean) Mullucey, Bonnie (George) Barnette, Stephen (Irene) Fowler. Grandchildren incl Jennifer Fowler (surviving), predeceased: daughter-in-law Nancy Fowler, grandchildren Michael Lee + Jonathan Fowler. Funeral Eastside Christian Church Milford 16May2026.
+
+## Parents hunts
+- Michael Sr. parents: PROVEN by both obituaries (Charles Jr. + Lois Reynolds). BUILT Gen VI this pass.
+- Charles Jr. parents: Charles Fowler Sr. + Fern Kramer (obituary). Plain on Charles page (no Gen VII build — grandchildren tier, story/hunt only).
+- Lois parents: Theodore Reynolds + Mildred Reynolds (obituary). Plain on Lois page.
+- Nancy parents/maiden: NOT FOUND. Exact obit/marriage searches nil/unrelated. Deciding: Hamilton Co marriage Michael x Nancy c.1978-81, Nancy obituary/death record 2020-26, Jennifer 1985 OH birth record (mother maiden).
+- FS published probes Fowler/Charles, Fowler/Michael (identical 8-cluster), Reynolds/Lois — no profiles for this family.
+
+## Rebuild this pass
+Homer-clean Michael+Nancy (Sources/Research saved verbatim bs0/bs1); NEW Gen6 pages charles-l-fowler-jr (heading Charles L. Fowler Jr., dates 1927-2020 from old box — obit gives age 92/d.2020 consistent, birth year tree/box tier stated) + lois-jean-reynolds-fowler. Link Michael Parents both ways; Charles/Lois Children link Michael + list other 3 children plain; Gen6 index Fowler Side card inserted alphabetical (fetch repo index fresh at deploy).
