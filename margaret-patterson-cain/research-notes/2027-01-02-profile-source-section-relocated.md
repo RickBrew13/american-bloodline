@@ -83,3 +83,22 @@ No sibling has been identified with enough evidence to add to the family tree. T
 
 ### Public-profile decision
 Do not list “only child,” and do not add speculative siblings. Keep siblings as unknown until a household record, obituary, vital record, or other reliable evidence identifies them.
+
+
+## Follow-up status, life status and occupation — 2 January 2027
+
+### Alive/deceased and occupation
+- No trustworthy record found in this search pass that establishes whether Margaret is living or deceased, and no reliable occupation record surfaced. Keep both facts unknown on the public profile.
+- A people-search result again displays a Margaret P. Cain with the alternate names “Margaret Cain Patterson” and “Margaret Patterson Cain,” located in Dearborn, Michigan, with a stated age of 99. This conflicts with the reported July 1930 birth (age 96 in January 2027), and the site is a commercial people-search aggregator. It is not adequate evidence to identify this person as Margaret or to claim she is living: https://peoplewin.com/Mamie-Cain
+- A separate reverse-address aggregator again associates a Margaret Cain, estimated born in 1927, with 190 Bergen Avenue, Jersey City, and lists possible relatives. This estimated birth year conflicts with the reported 1930 birth, and the site does not establish that this is Margaret Patterson Cain: https://searchportal.information.com/reverse-address-lookup/9-Freedom-Place--Jersey_City-NJ/
+- LocateFamily repeats Margaret Cain at 190 Bergen Avenue in data it says was acquired in 2001, 2011, and 2024. This is not independent confirmation of life status; it may be stale or recycled directory data: https://www.locatefamily.com/C/CAI/CAIN-1882.html
+- No obituary or death notice attributable to our Margaret was located in this pass. Search results for other Margaret Cains were unrelated and excluded.
+
+### Census / newspaper research routes checked
+- The National Archives 1950 Census search interface was examined. A broad surname search result page includes a Gerald Cain indexed in Boston, Suffolk County, Massachusetts, Enumeration District 15-81, but the page is a broad Cain result and does not establish that this is the Gerald who married Margaret. It does not identify Margaret or a Patterson household. The online interface requires JavaScript for full record inspection: https://1950census.archives.gov/search/?name=Cain
+- Rutgers' New Jersey genealogy guide confirms that 1940 and 1950 federal census records are searchable through FamilySearch and the National Archives; it does not itself provide Margaret's household: https://libguides.rutgers.edu/c.php?g=337082&p=9336114
+- Jersey City Library's genealogy guide confirms its digitized Jersey Journal and Star-Ledger archive access is available to library card holders and that the New Jersey Room staff can assist with searches. This is the most promising newspaper route for the reported Asbury Patterson and Gerald Cain obituaries, but no full obituary text was obtained in this pass: https://jclibrary.libguides.com/c.php?g=1120137&p=8168975
+- The Hudson County Genealogical & Historical Society explains that its free Jersey Journal obituary index project was discontinued after NewsBank acquired the digitization rights. The full newspaper archive is therefore the correct next route, rather than assuming the free partial index is complete: https://www.hudsoncountynjgenealogy.org/databases/db-jj.html
+
+### Current conclusion
+Margaret's life status and occupation remain unverified. Do not mark her deceased, living, retired, or employed in any particular occupation based on these directory aggregators. The strongest next steps remain obtaining the full 1940/1950 household and the original Jersey Journal obituary notices, then checking later vital records against the established identity.
