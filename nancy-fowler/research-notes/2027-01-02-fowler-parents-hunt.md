@@ -53,3 +53,8 @@ Deciding: Hamilton marriage Michael R x Nancy c.1978-81 (would name her maiden +
 Facebook profile fetch READ: "Nancy Rice Fowler (@nancy.ricefowler.7)" — login wall, no about/work/school content readable. Rick states maiden name is Rice.
 Rice-angle dig this pass: exact "Nancy Rice Fowler" web nil; "Nancy Rice" Fowler obituary nil (hits are other Nancy Rices: Fostoria Nancy Lee Rice 1947-2020, Canton/Youngstown/Dayton people-search); Michael x Nancy Rice marriage nil; FS Rice/Nancy + Fowler/Nancy probes fixed unrelated clusters; Ancestry Nancy Rice results READ FULL 25/1577 — Ohio entries (Nancy Ellen 1942 Belmont, Nancy Sylvania Coshocton etc.) none ties to Michael/Deer Park, NOT attached.
 Status: Rice is Rick-supplied maiden name (family/Google lead), NOT yet corroborated by a readable record naming Nancy Rice as Michael's wife. Do NOT publish Rice as proven maiden on page until a record (marriage/death/obit/birth of child) confirms. Deciding pull now targeted: Hamilton Co marriage Michael Fowler x Nancy Rice c.1978-81; Nancy Rice Fowler death record/obituary 2021-26; Jennifer Fowler 1985 OH birth (mother Nancy Rice).
+
+## Nancy Rice parents dig (Rick: gold lead, keep digging)
+- "Nancy Rice" Cincinnati/Hamilton/b.1956 searches: nil for our Nancy (hits: Linda Hoskins nee Fowler goddaughter Marquetta Rice — different family; Steven Parker son of James+Nancy Rice Parker — different).
+- Ancestry Nancy Rice re-read same 25/1577 (birth param ignored) — no 1956 Hamilton Nancy.
+- Rice parents NOT FOUND readable. Next targeted pulls unchanged: Hamilton marriage Michael x Nancy Rice (names her parents), her OH death cert/obit, Jennifer 1985 birth record, 1960/1970 Rice household Hamilton Co census images once signed in.
