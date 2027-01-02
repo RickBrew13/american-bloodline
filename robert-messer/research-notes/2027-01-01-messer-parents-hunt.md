@@ -19,3 +19,11 @@ Deciding pulls: Hamilton Co marriage Robert Messer x Marjorie/Margery Matthews c
 
 ## Rebuild this pass
 Homer-clean both pages (sections saved verbatim first): Quick Facts w/ Occupation+Religion Unknown; Parents Unknown; Spouses linked; Children Sharon linked /sharon-messer-schroeder/; Siblings Unknown; stories state numident parentage + spelling variants honestly. Placeholder heroes carried (no photo ever existed). Top link generation-6.
+
+## Pass 2 (Rick 22:42 order) — exhaustive dig, still unnamed
+- SortedByName Caudill page READ FULL: Sharon L Caudill entry names only Robert Messer + Margery Mathews/Marjorie Matthews as parents; birth variants 27May1947 / 27Apr1947 Cincinnati; alias chain Caudill/Burch/Schroeder/Messer; SS-5 filings Cincinnati North 1964-86. No grandparents anywhere in the entry.
+- Ancestry results READ FULL: Marjorie Messer 22 profiles — none ours (Ohio entries = Marjorie P b.24Nov1912 Canton Christian Friedrich/Lillian Mauter; Marjorie Pauline Miller 1922 Hamilton — both excluded). Robert Messer first 25 of 404 — none Hamilton Co / Margery (KY, NC, NY, MN, SC, IA, England men enumerated).
+- Web nil: Robert Messer Cincinnati 1940 census; Margery/Marjorie Messer Cincinnati born; Sharon Messer Caudill/Burch exact; Margery Matthews Messer Ohio Ancestry.
+- FS published surname-only probes: Messer 10 persons (fixed cluster, no Robert/Marjorie/Sharon of Hamilton); Matthews 6; Mathews 7 (Margery probe same 7) — no Marjorie/Margery Matthews published.
+- Verdict unchanged: Robert Messer parents + Marjorie Matthews parents NOT FOUND in any record read. No build (no names to build).
+- Deciding originals (only route left): Hamilton Co marriage Robert Messer x Margery/Marjorie Matthews c.1940-47; Sharon 1947 Ohio birth record; 1950 Hamilton Co household image; their Ohio death certs; Cincinnati directories 1943-55. Browser quota-blocked Hamilton Probate interactive search remains the door.
