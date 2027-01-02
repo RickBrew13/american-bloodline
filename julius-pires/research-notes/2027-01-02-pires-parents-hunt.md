@@ -17,3 +17,10 @@ Deciding pulls: 1930/1940 New Bedford census household images (parents' birthpla
 ## Rebuild this pass
 Homer-clean both (sections saved verbatim): headings Julius B. Pires / Louise Santos Pires (B proven by multiple records); metaline Pires/Santos line · New Bedford Massachusetts; Children: Don linked + William J. 1923- , Bertha L. 1924-2021, Malcolm J. 1926-1972, Roger W. 1932-2003 plain (no pages exist, no hrefs invented); Parents Unknown honest. Placeholder heroes.
 Note Don/Janet pages carry "Julius B. Pires" already — boxes there stay as-is (pages untouched this pass).
+
+## Pass 2 (Rick: Pires! find their parents)
+- Ancestry Julius Pires results READ FULL: only 3 profiles — Julius b.1905 Cape Verde/Azores d.1938 (parents Not Available, x2 duplicate) + Julius Bernard no dates. NONE is our Julius B. Sr. (father of William 1923; a 1938 death with that birth fits no record read; excluded, not attached). No Louise profile.
+- MyHeritage names page Incapsula-blocked on fetch (633b) — snippet tier only: Charles Louis Pires c.1932, 1950 census 245 Purchase St New Bedford; William Julio Pires 25 Navy 245 Purchase St marriage intention to Estelle Oliveira Valles (Bourne town report snippet corroborates marriage notice). 245 Purchase St = family address 1950, snippet-tier, not published as record read.
+- FS published probes Pires/William + Santos/Louise: fixed unrelated clusters (Pires 4 Portuguese; Santos 11 incl Massemiano Correia dos Santos 1869-1921 — no tie shown, excluded).
+- Julius/Louise MA death index web search nil; Julius draft card search nil; Julius x Louise marriage c.1922 search nil.
+- Verdict unchanged: Julius B. Pires parents + Louise Santos parents NOT FOUND in readable records. Deciding signed-in MA originals: 1930/1940/1950 New Bedford census household IMAGES (245 Purchase St), Julius WWII draft card, MA marriage c.1921-22, William 1923 MA birth record, Julius/Louise death certs.
