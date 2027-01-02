@@ -29,3 +29,10 @@ Homer-clean Michael+Nancy (Sources/Research saved verbatim bs0/bs1); NEW Gen6 pa
 - Hamilton marriage Michael x Nancy search nil readable. FS Fowler probes identical 8-cluster, no Nancy profile.
 - People-search snippet (Michael/Nancy Fowler Cincinnati) = hunt-only tier, never publish; no maiden.
 - Verdict: Nancy maiden name + parents NOT FOUND in readable records. Deciding: Hamilton Co marriage record c.1978-81, Nancy death record/obituary 2021-26, Jennifer 1985 OH birth record.
+
+## Nancy parents pass 2 (Rick: keep digging)
+- Ancestry Michael Fowler results READ FULL (25/606): none is Michael Sr. (Ohio entries: Michael H 1854 William S/Maria Beaver, Michael Wayne b.1977 Zanesville father Michael/mother Joyce Tabler — later generation, excluded).
+- Ancestry Nancy Fowler results READ FULL (25/1104): Ohio Nancy Belle b.1932 Cincinnati (William/Mabel Willis Fields) d.1994 — different woman, excluded; no profile ties to Michael/Deer Park.
+- Legacy Nancy A. Fowler d.19Feb2025 Toledo age86 + Nancy L. Fowler d.16Nov2025 Waynesville age84 — snippets only, no Michael/Deer Park tie shown, NOT attached.
+- Deer Park TX/MD Nancy Fowlers in web results = different states, excluded.
+- Verdict pass2 unchanged: Nancy maiden/parents NOT FOUND readable. Deciding signed-in originals unchanged (Hamilton marriage, OH death cert 2021-26, Jennifer birth record, 1980/1990 census household images).
