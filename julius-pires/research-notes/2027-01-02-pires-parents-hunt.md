@@ -24,3 +24,8 @@ Note Don/Janet pages carry "Julius B. Pires" already — boxes there stay as-is 
 - FS published probes Pires/William + Santos/Louise: fixed unrelated clusters (Pires 4 Portuguese; Santos 11 incl Massemiano Correia dos Santos 1869-1921 — no tie shown, excluded).
 - Julius/Louise MA death index web search nil; Julius draft card search nil; Julius x Louise marriage c.1922 search nil.
 - Verdict unchanged: Julius B. Pires parents + Louise Santos parents NOT FOUND in readable records. Deciding signed-in MA originals: 1930/1940/1950 New Bedford census household IMAGES (245 Purchase St), Julius WWII draft card, MA marriage c.1921-22, William 1923 MA birth record, Julius/Louise death certs.
+
+## Pass 3 (Rick out of Muse tokens — stay here)
+- Ancestry Louise Santos results READ FULL (25 of 27): MA candidates enumerated/excluded — Louise b.24Aug1919 Taunton d.2007 Raynham (Manuel/Rose Candida — no Pires tie shown, NOT attached); Louise abt1920 MA (Maximianio Dos Santos/Joaquina Luiza — no tie); Louise b.21Jun1943 New Bedford (too young, parents NA). None names husband Julius Pires. Do NOT attach any.
+- Julius x Louise MA marriage search nil; 1930 Purchase St census search snippet-tier only (family at 245 Purchase St 1950 per MyHeritage snippet).
+- Verdict unchanged after pass 3: Julius B. Pires parents + Louise Santos parents NOT FOUND in readable records. Signed-in MA originals remain the door (census images, draft, marriage, birth, death certs).
