@@ -17,3 +17,9 @@ Anne page: same shape. Ronald page: Parents Elmer+Anne linked, Spouse Ann linked
 Elmer S. Miller parents: NOT FOUND. Anne G. Miller parents: NOT FOUND (maiden name also unrecorded). No Gen VII build.
 Deciding pulls: Ronald Miller birth record (parents ages/birthplaces); Elmer x Anne marriage record; Ronald x Ann (Belen Gonzalez) marriage record; 1940/1950 census household images Elmer Miller family; Elmer/Anne Ohio death certs; Cincinnati directories.
 Pages left byte-unchanged (already STD/checker-OK); hunt saved both folders.
+
+## Pass 2 (Rick: find their parents)
+- Ancestry Elmer Miller first 25 of 2886 READ FULL: Ohio entries enumerated/excluded — Elmer Henry b.1915 Peru IN d.1986 Cincinnati (Henry H/Ruby Stoughton, different man); Elmer Rollin 1882 Ohio (Owen Jacob/Clara Becker); Elmer Jones 1887 Cincinnati (James/Catherine); Elmer Edward 1923 Lawrence OH (William F/Clara Ludwig); Elmer John 1907 Scioto (Arch/Cora Yates); Elmer K 1914 Holmes Co. None carries wife Anne + son Ronald. Our Elmer S. not in first 25.
+- Ronald Miller x Belen Gonzalez marriage search nil; Ronnielle Miller Gonzalez obituary search nil; Anne G Miller Cincinnati maiden search nil; Elmer S Miller Hamilton marriage search nil.
+- SortedByName Ronald-son-of-Elmer-Anne numident search nil (only unrelated Ronald Millers).
+- Verdict unchanged: no record read names Elmer S. Miller's parents or Anne G. Miller's parents/maiden name. Deciding signed-in originals unchanged.
