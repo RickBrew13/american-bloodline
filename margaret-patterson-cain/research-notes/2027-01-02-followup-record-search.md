@@ -66,3 +66,21 @@ Updated `margaret-patterson-cain/index.html`:
 
 ## Current evidence status
 Still no new primary record has been located for Margaret herself. Her July 1930 birth, proposed parents, marriage to Gerald, child link, death, burial, occupation, and siblings all remain in need of direct records. The research is ongoing; this note is not a completion report.
+
+
+## New candidate identity lead: Michigan / Dearborn directory cluster
+A broad commercial people-search page returned a Margaret P Cain in Dearborn, Michigan, with the exact alternate-name strings “Margaret Cain Patterson” and “Margaret Patterson Cain”:
+https://peoplewin.com/Mamie-Cain
+
+This is worth preserving as a lead because the alternate name exactly matches the subject's name order, but it is **not verified**:
+- The page estimates her age as 99, which does not match the working July 1930 birth lead (age 96 in January 2027).
+- The page supplies no documentary birth date, parents, spouse, or marriage evidence.
+- Its listed possible relatives are not independently established as Margaret's family.
+- Searches for an obituary or independent Michigan record under “Margaret P Cain,” “Margaret Cain Patterson,” and “Margaret Patterson Cain” in Dearborn did not produce a confirming record.
+- No Michigan address, contact detail, or possible relative has been copied to the public profile or linked to Margaret.
+
+There are credible local record repositories if this candidate is ever corroborated: the Dearborn Public Library offers an obituary/death-notice search service, and FamilySearch has a Michigan Obituaries collection (1820–2006) with indexed records and images:
+https://dearbornlibrary.org/obituary-requests/
+https://www.familysearch.org/en/search/collection/2215693
+
+**Decision:** keep this as a separate candidate only. Do not merge it with the Jersey City Margaret, do not mark Margaret deceased or living based on this aggregator, and do not change the public profile.
