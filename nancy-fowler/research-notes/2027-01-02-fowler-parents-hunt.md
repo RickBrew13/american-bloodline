@@ -36,3 +36,9 @@ Homer-clean Michael+Nancy (Sources/Research saved verbatim bs0/bs1); NEW Gen6 pa
 - Legacy Nancy A. Fowler d.19Feb2025 Toledo age86 + Nancy L. Fowler d.16Nov2025 Waynesville age84 — snippets only, no Michael/Deer Park tie shown, NOT attached.
 - Deer Park TX/MD Nancy Fowlers in web results = different states, excluded.
 - Verdict pass2 unchanged: Nancy maiden/parents NOT FOUND readable. Deciding signed-in originals unchanged (Hamilton marriage, OH death cert 2021-26, Jennifer birth record, 1980/1990 census household images).
+
+## Nancy parents pass 3 (Rick Googling too)
+- Kids/church angles: Michael Lee mother, Jennifer wedding, Eastside Christian Church searches return ONLY Charles/Lois obits naming Nancy — no maiden, no own obit.
+- Ancestry filtered re-read (birth=1950 param ignored by site, same 25/606) — no Michael Sr.
+- Newspapers.com/Enquirer search nil for Nancy obituary.
+- Verdict pass3 unchanged. Next door remains signed-in Hamilton marriage + OH death cert + Jennifer birth record + census images. Rick to share any Google hit and it gets read/checked same pass.
