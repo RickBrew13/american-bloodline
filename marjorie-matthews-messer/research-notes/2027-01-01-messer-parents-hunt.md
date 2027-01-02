@@ -27,3 +27,10 @@ Homer-clean both pages (sections saved verbatim first): Quick Facts w/ Occupatio
 - FS published surname-only probes: Messer 10 persons (fixed cluster, no Robert/Marjorie/Sharon of Hamilton); Matthews 6; Mathews 7 (Margery probe same 7) — no Marjorie/Margery Matthews published.
 - Verdict unchanged: Robert Messer parents + Marjorie Matthews parents NOT FOUND in any record read. No build (no names to build).
 - Deciding originals (only route left): Hamilton Co marriage Robert Messer x Margery/Marjorie Matthews c.1940-47; Sharon 1947 Ohio birth record; 1950 Hamilton Co household image; their Ohio death certs; Cincinnati directories 1943-55. Browser quota-blocked Hamilton Probate interactive search remains the door.
+
+## Pass 3 (Rick: stay on Messer, do not move on)
+- Fresh: Robert+Margery/Marjorie Matthews marriage search nil; Sharon Lee Messer 1947 birth record search nil; FG Robert/Marjorie/Sharon nil; 270-44-4681 search nil.
+- MyHeritage 1950 census Messer page READ FULL: 556 records, 9 Robert Messers nationally, Ohio not broken out in free tier; names index only, no household structure readable. Hamilton Co household image remains signed-in pull.
+- NARA catalog API: JS shell only from sandbox (no record data returned).
+- FS published re-probes identical fixed clusters (Messer 10 / Matthews 6) — session cookie set, still no Robert/Marjorie/Sharon profile.
+- Verdict unchanged after 3 passes: no readable record names either set of parents. Pages stay Parents Unknown; deciding signed-in originals unchanged (Hamilton marriage c.1940-47, Sharon 1947 birth record, 1950 household image, Ohio death certs).
