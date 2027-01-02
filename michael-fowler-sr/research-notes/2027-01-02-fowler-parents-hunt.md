@@ -20,4 +20,12 @@ Lois Jean Fowler (Megie, /obituaries/lois-fowler): b.19Feb1937 Madisonville OH, 
 - FS published probes Fowler/Charles, Fowler/Michael (identical 8-cluster), Reynolds/Lois — no profiles for this family.
 
 ## Rebuild this pass
-Homer-clean Michael+Nancy (Sources/Research saved verbatim bs0/bs1); NEW Gen6 pages charles-l-fowler-jr (heading Charles L. Fowler Jr., dates 1927-2020 from old box — obit gives age 92/d.2020 consistent, birth year tree/box tier stated) + lois-jean-reynolds-fowler. Link Michael Parents both ways; Charles/Lois Children link Michael + list other 3 children plain; Gen6 index Fowler Side card inserted alphabetical (fetch repo index fresh at deploy).
+Homer-clean Michael+Nancy (Sources/Research saved verbatim bs0/bs1); NEW Gen6 pages charles-l-fowler-jr (heading Charles L. Fowler Jr., dates 1927-2020 from old box — obit gives age 92/d.2020 consistent, birth year tree/box tier stated) + lois-jean-reynolds-fowler. Link Michael Parents both ways; Charles/Lois Children link Michael + list other 3 children plain; Gen6 index Fowler Side card inserted alphabetical (fetch repo index fresh at deploy). DEPLOYED 2 Jan commit b90adb5005e0, live-verified all 4 + Gen6 Fowler Side x1.
+
+## Nancy parents pass (Rick order 2 Jan 11:56)
+- Nancy obituary search: none found (only Lois/Charles obits name her). FG Nancy Anne Frances Shea Fowler 1948-2012 = different woman excluded.
+- Michael Lee Fowler memorial READ: b.6Sep1981 d.12Mar2021 Loveland OH; page states "An obituary is not available at this time" — no parent names.
+- Jonathan Fowler obituary search nil. Jennifer birth/mother-maiden search nil.
+- Hamilton marriage Michael x Nancy search nil readable. FS Fowler probes identical 8-cluster, no Nancy profile.
+- People-search snippet (Michael/Nancy Fowler Cincinnati) = hunt-only tier, never publish; no maiden.
+- Verdict: Nancy maiden name + parents NOT FOUND in readable records. Deciding: Hamilton Co marriage record c.1978-81, Nancy death record/obituary 2021-26, Jennifer 1985 OH birth record.
