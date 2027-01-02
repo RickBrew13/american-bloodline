@@ -42,3 +42,9 @@ Homer-clean Michael+Nancy (Sources/Research saved verbatim bs0/bs1); NEW Gen6 pa
 - Ancestry filtered re-read (birth=1950 param ignored by site, same 25/606) — no Michael Sr.
 - Newspapers.com/Enquirer search nil for Nancy obituary.
 - Verdict pass3 unchanged. Next door remains signed-in Hamilton marriage + OH death cert + Jennifer birth record + census images. Rick to share any Google hit and it gets read/checked same pass.
+
+## Rick's Google hit READ (2 Jan 12:36) — ohioresidentdatabase Nancy Lee Fowler
+Page READ FULL: Nancy Lee Fowler, age 70, DOB December 02 1956 (people-search tier), Cincinnati 45236, Deer Park Community City Sd precinct, voter reg 17Jul1989 Hamilton Co, "Michael R Fowler (70) as possible relative." Companion page READ: Michael R Fowler DOB January 07 1956, same site/address cluster, Nancy Lee as possible relative.
+UNTESTED identity: fits our locus/ages (Michael Sr. + Nancy, Deer Park, kids 1981/1985 → Nancy b.1956 plausible), BUT people-search tier only — never publish addresses/DOB as fact, never identity proof. CONFLICT to resolve: Lois obituary (May 2026) names Nancy predeceased, while voter listing shows Nancy Lee as of the site's current data — either stale listing OR different Nancy. Do NOT publish Dec 1956 as Nancy's birth date without a record.
+New angle if identity holds: maiden name may be Lee (middle name Nancy Lee) — searches "Nancy Lee Fowler" Cincinnati obituary + parents nil so far.
+Deciding: Hamilton marriage Michael R x Nancy c.1978-81 (would name her maiden + parents), OH birth record Dec 1956, death record if deceased 2021-26.
